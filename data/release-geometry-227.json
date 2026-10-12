@@ -1,0 +1,1124 @@
+{
+  "schemaVersion": 1,
+  "records": [
+    {
+      "path": "natives/face-runtime-data.bin",
+      "size": 1945936,
+      "sha256": "ff20b014a2295dfa5df5620ebea2c42729ec7e7ffaf454187d2a54a7a7c7c60b",
+      "part": "fg_a_0100",
+      "source": "parts/fg_a_0100.partsbnd.dcx",
+      "sourceSha256": "06a5a27a7302ebb70c3e5698f25bcba8b2f5faa33e67685366ca74035a0dd028",
+      "meshCounts": [
+        488,
+        115,
+        144,
+        496,
+        214,
+        392,
+        234,
+        210,
+        1894,
+        601,
+        466,
+        324,
+        1502,
+        822,
+        648,
+        517,
+        128
+      ],
+      "selected": [
+        13,
+        14,
+        15,
+        16
+      ]
+    },
+    {
+      "path": "natives/brow-runtime-data.bin",
+      "size": 992648,
+      "sha256": "f70443c8f373e8012d76e2a02609d0f0c02f8124a7d3f29cb1a71fec0047d86d",
+      "part": "fg_a_2003",
+      "source": "parts/fg_a_2003.partsbnd.dcx",
+      "sourceSha256": "ca62e4b918cd12d18d36091c8b3a9f632db4e8a804b9d588c90867316e419c14",
+      "meshCounts": [
+        114,
+        912
+      ],
+      "selected": [
+        0,
+        1
+      ]
+    },
+    {
+      "path": "natives/lash-runtime-data.bin",
+      "size": 2880612,
+      "sha256": "0fc9f0287ae70a736183b4e77638732ca945d744f4e710b7f39cdd511e186df4",
+      "part": "fg_a_7002",
+      "source": "parts/fg_a_7002.partsbnd.dcx",
+      "sourceSha256": "89df6adf168b96aba5bbd4c8b780a245b142d5b9a30c62ac37c40d3a0dc9795f",
+      "meshCounts": [
+        2944
+      ],
+      "selected": [
+        0
+      ]
+    },
+    {
+      "path": "natives/faces/fg_a_0100.bin",
+      "size": 1909520,
+      "sha256": "7c2c0a27503a3129bc38f6abccc14187fd5a87bc42f2798eb308a4ab12523779",
+      "part": "fg_a_0100",
+      "source": "parts/fg_a_0100.partsbnd.dcx",
+      "sourceSha256": "06a5a27a7302ebb70c3e5698f25bcba8b2f5faa33e67685366ca74035a0dd028",
+      "meshCounts": [
+        488,
+        115,
+        144,
+        496,
+        214,
+        392,
+        234,
+        210,
+        1894,
+        601,
+        466,
+        324,
+        1502,
+        822,
+        648,
+        517,
+        128
+      ],
+      "selected": [
+        13,
+        14,
+        15,
+        16
+      ]
+    },
+    {
+      "path": "natives/faces/fg_a_0101.bin",
+      "size": 1909536,
+      "sha256": "d7a32ebdd98f71dd21d02fa2a09d8ca9d2bf2537c702be852c710ba07d5a4cbf",
+      "part": "fg_a_0101",
+      "source": "parts/fg_a_0101.partsbnd.dcx",
+      "sourceSha256": "4925b8b1e60c10a8cc30b6da6ee31f7f5663e803336b25ba791403b17ac81a6e",
+      "meshCounts": [
+        822,
+        652,
+        518,
+        128,
+        1549
+      ],
+      "selected": [
+        0,
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "path": "natives/faces/fg_a_0102.bin",
+      "size": 1909552,
+      "sha256": "ad0c742ac38b376681de2940b966c502dd58f9e77a36c70d7bf6e04bc338bc76",
+      "part": "fg_a_0102",
+      "source": "parts/fg_a_0102.partsbnd.dcx",
+      "sourceSha256": "95d5c18734722cfb0e69f2f077ed26464cac1ab5d9b4f4426e4bb92986e0ac3d",
+      "meshCounts": [
+        822,
+        654,
+        518,
+        128
+      ],
+      "selected": [
+        0,
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "path": "natives/faces/fg_a_0110.bin",
+      "size": 1929568,
+      "sha256": "aca5bbca4fa2b561a78d073656d35d435ec2776b02a4d5efb8ec20d4de2b4238",
+      "part": "fg_a_0110",
+      "source": "parts/fg_a_0110.partsbnd.dcx",
+      "sourceSha256": "fe20036792d014ab13371765a803b9c71684a07f513aa8206c92feef98957e75",
+      "meshCounts": [
+        822,
+        676,
+        547,
+        128
+      ],
+      "selected": [
+        0,
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "path": "natives/faces/fg_a_0111.bin",
+      "size": 1929376,
+      "sha256": "3f09403fc27ae1a5f211ced01915b745f97dad320cd1ee52b541873a92064f2b",
+      "part": "fg_a_0111",
+      "source": "parts/fg_a_0111.partsbnd.dcx",
+      "sourceSha256": "866d2e8deca37e029b78e775c7371b4e209894750bcf58e0228734a1ce92af4f",
+      "meshCounts": [
+        822,
+        651,
+        525,
+        128
+      ],
+      "selected": [
+        0,
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "path": "natives/faces/fg_a_0112.bin",
+      "size": 1929376,
+      "sha256": "524a5a3ee3ad91c266015722e399d64613d250f154777d986c53caaf0bcca31d",
+      "part": "fg_a_0112",
+      "source": "parts/fg_a_0112.partsbnd.dcx",
+      "sourceSha256": "7bf986cb17f18c7bf214879b69f5257ff780c9efc970847779f465a2a1cade7e",
+      "meshCounts": [
+        822,
+        653,
+        525,
+        128
+      ],
+      "selected": [
+        0,
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "path": "natives/faces/fg_a_0120.bin",
+      "size": 1939440,
+      "sha256": "d54b9e882a31038cd1eda99d5fa8d26709065665819ee28db2035f351e03b92c",
+      "part": "fg_a_0120",
+      "source": "parts/fg_a_0120.partsbnd.dcx",
+      "sourceSha256": "d82410ea75d355fc8d999c013ec76374693ac2331f824b2740cb0ed132e9af5c",
+      "meshCounts": [
+        826,
+        641,
+        540,
+        128
+      ],
+      "selected": [
+        0,
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "path": "natives/faces/fg_a_0121.bin",
+      "size": 1939424,
+      "sha256": "3fccb7db1a99b389bad5c35bd64593ed953f135cf08489fa82fce64487820db8",
+      "part": "fg_a_0121",
+      "source": "parts/fg_a_0121.partsbnd.dcx",
+      "sourceSha256": "151ad5d448cf43f5b485885d2bce5f7e6dd9dd38339b7f3811361fdf7a3a24cb",
+      "meshCounts": [
+        822,
+        639,
+        540,
+        128,
+        349
+      ],
+      "selected": [
+        0,
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "path": "natives/faces/fg_a_0122.bin",
+      "size": 1939424,
+      "sha256": "2a9720d3e8f7394b25459d7c8806c81d1d0085a39ed71ac19c4cc08e499010cf",
+      "part": "fg_a_0122",
+      "source": "parts/fg_a_0122.partsbnd.dcx",
+      "sourceSha256": "a1b720604c98e5cc510ff358a878bf90b8fdbdf790a4deefa7946759c99e035a",
+      "meshCounts": [
+        822,
+        642,
+        540,
+        128
+      ],
+      "selected": [
+        0,
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "path": "natives/faces/fg_a_0130.bin",
+      "size": 1909552,
+      "sha256": "8335bfe340b43b7b9b5aad0b6a8185deeaa61b24a92d77044ab638f4096ce54f",
+      "part": "fg_a_0130",
+      "source": "parts/fg_a_0130.partsbnd.dcx",
+      "sourceSha256": "b4ebd2408ba6bdf067260baac439096b84e0feb8b17397c5963b0388af681bae",
+      "meshCounts": [
+        828,
+        655,
+        512,
+        128,
+        349
+      ],
+      "selected": [
+        0,
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "path": "natives/faces/fg_a_0131.bin",
+      "size": 1939520,
+      "sha256": "31752a7c99d53d539f80aed4984ccd31d14994ec2ead23402c5fb01f6ea1fd35",
+      "part": "fg_a_0131",
+      "source": "parts/fg_a_0131.partsbnd.dcx",
+      "sourceSha256": "25b2d33c8ab42c6191496c57cd2e7db5d568e898159e45a9d044d0cd6176707e",
+      "meshCounts": [
+        828,
+        688,
+        558,
+        128
+      ],
+      "selected": [
+        0,
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "path": "natives/faces/fg_a_0132.bin",
+      "size": 1909440,
+      "sha256": "357928fee6356552f3aad8a55bd2e2c1cd013110f35a773b5b76409b64c9dbd8",
+      "part": "fg_a_0132",
+      "source": "parts/fg_a_0132.partsbnd.dcx",
+      "sourceSha256": "5a7e87330c5d26559269ec346865e59ffa35b4775609ccc3745f530a5794d273",
+      "meshCounts": [
+        828,
+        627,
+        512,
+        128
+      ],
+      "selected": [
+        0,
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "path": "natives/faces/fg_a_0140.bin",
+      "size": 1909440,
+      "sha256": "e146cb3c7028c452c54e125c1e8d9f9d2eb91cfc8c8866f65ae266755f1ba094",
+      "part": "fg_a_0140",
+      "source": "parts/fg_a_0140.partsbnd.dcx",
+      "sourceSha256": "792cef0e7911f0ad8548e5df6666bc93bec5850fb5bf6e6870a588ea659134bf",
+      "meshCounts": [
+        822,
+        621,
+        522,
+        128
+      ],
+      "selected": [
+        0,
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "path": "natives/faces/fg_a_0141.bin",
+      "size": 1909440,
+      "sha256": "3624946e64f37502551c8fc3d6b074202e4cc50f2bde83a55e722bc31a7cee59",
+      "part": "fg_a_0141",
+      "source": "parts/fg_a_0141.partsbnd.dcx",
+      "sourceSha256": "eb911e62f3945eae745e9c3f19f4de9e50c6a0cffafbe5a36d95bf4d4aa792e6",
+      "meshCounts": [
+        822,
+        623,
+        522,
+        128
+      ],
+      "selected": [
+        0,
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "path": "natives/faces/fg_a_0142.bin",
+      "size": 1909456,
+      "sha256": "e4f22231f6c10356f21216967c55d6b30b04296e8ac877dc45a2700fe770b619",
+      "part": "fg_a_0142",
+      "source": "parts/fg_a_0142.partsbnd.dcx",
+      "sourceSha256": "953654ef6597a5c07f4f9db2ce1850584af81e098584a46efacbd5e17301375e",
+      "meshCounts": [
+        820,
+        628,
+        523,
+        128
+      ],
+      "selected": [
+        0,
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "path": "natives/faces/fg_a_0150.bin",
+      "size": 1939504,
+      "sha256": "5eb8dd5cc3ea7a1777df9cf1216f9bc0b964392bcbeda2f9b5daa48b2c503055",
+      "part": "fg_a_0150",
+      "source": "parts/fg_a_0150.partsbnd.dcx",
+      "sourceSha256": "22f4fbfc2eafef1507cbe0f0f12064903a589d456eca0e7418695daaff39cb24",
+      "meshCounts": [
+        822,
+        687,
+        561,
+        128
+      ],
+      "selected": [
+        0,
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "path": "natives/faces/fg_a_0151.bin",
+      "size": 1939536,
+      "sha256": "c6d0c7e2961b0f42cb467bae04a1b03ce1c8640d58f2b4cd07688f853765eacf",
+      "part": "fg_a_0151",
+      "source": "parts/fg_a_0151.partsbnd.dcx",
+      "sourceSha256": "a8bfef37aa40003e5736e68b6da5419133eef47cbc26e16b7264ef3e81b3ebbe",
+      "meshCounts": [
+        829,
+        696,
+        555,
+        128
+      ],
+      "selected": [
+        0,
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "path": "natives/faces/fg_a_0152.bin",
+      "size": 1939536,
+      "sha256": "0469dc2046e9117a3fe9bf3e24412bd26695e44e448d5ee387abc1f708e8e636",
+      "part": "fg_a_0152",
+      "source": "parts/fg_a_0152.partsbnd.dcx",
+      "sourceSha256": "71e93c29323d04aaae11b622dfb904c13259071cc2fcb61bc70a33a72339916a",
+      "meshCounts": [
+        829,
+        694,
+        556,
+        128
+      ],
+      "selected": [
+        0,
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "path": "natives/styles/fg_a_1500.bin",
+      "size": 1144536,
+      "sha256": "20ccde0fbf830b5dfcbb7dadb6c0cdfbdb84c10c0f36ce65794e8c021518db9b",
+      "part": "fg_a_1500",
+      "source": "parts/fg_a_1500.partsbnd.dcx",
+      "sourceSha256": "939569694312e8dc4c65e5a0ae40e58daa4954e0c0082813d5e1d42bcba3af04",
+      "meshCounts": [
+        577,
+        577
+      ],
+      "selected": [
+        0,
+        1
+      ]
+    },
+    {
+      "path": "natives/styles/fg_a_2001.bin",
+      "size": 603064,
+      "sha256": "746b4af5e32e8c5bba350a3168c1967d2c9c37ffefb8930112835584e7719c16",
+      "part": "fg_a_2001",
+      "source": "parts/fg_a_2001.partsbnd.dcx",
+      "sourceSha256": "4d391106e819a2187a84031d3e59d84a1caa66e6cc688b8f7b9a704aa0adfc51",
+      "meshCounts": [
+        90,
+        524
+      ],
+      "selected": [
+        0,
+        1
+      ]
+    },
+    {
+      "path": "natives/styles/fg_a_2002.bin",
+      "size": 506488,
+      "sha256": "62ab8487a599e52fd29fc2a4a3f1624ca2c15c54ac294e2bf104ddc73beea31c",
+      "part": "fg_a_2002",
+      "source": "parts/fg_a_2002.partsbnd.dcx",
+      "sourceSha256": "99c8887f4f98b5d7ac1f363ca714cc116e54eb342d8c2e3c86aab1f669d64bed",
+      "meshCounts": [
+        90,
+        426
+      ],
+      "selected": [
+        0,
+        1
+      ]
+    },
+    {
+      "path": "natives/styles/fg_a_2003.bin",
+      "size": 992648,
+      "sha256": "f70443c8f373e8012d76e2a02609d0f0c02f8124a7d3f29cb1a71fec0047d86d",
+      "part": "fg_a_2003",
+      "source": "parts/fg_a_2003.partsbnd.dcx",
+      "sourceSha256": "ca62e4b918cd12d18d36091c8b3a9f632db4e8a804b9d588c90867316e419c14",
+      "meshCounts": [
+        114,
+        912
+      ],
+      "selected": [
+        0,
+        1
+      ]
+    },
+    {
+      "path": "natives/styles/fg_a_2004.bin",
+      "size": 924312,
+      "sha256": "7a56b2d88e93f299f02a26b95099a8362be7dbe5e392982580ab3fa85f0d0f18",
+      "part": "fg_a_2004",
+      "source": "parts/fg_a_2004.partsbnd.dcx",
+      "sourceSha256": "35f414aa2d0a2aabd290b532019146c3af899e21633b50e447d5a949f5e4db8f",
+      "meshCounts": [
+        90,
+        852
+      ],
+      "selected": [
+        0,
+        1
+      ]
+    },
+    {
+      "path": "natives/styles/fg_a_2005.bin",
+      "size": 559960,
+      "sha256": "a6bee57943dd6b3d737f9d76dbe79ec7f8063980a6b800137a64134aa03fa14d",
+      "part": "fg_a_2005",
+      "source": "parts/fg_a_2005.partsbnd.dcx",
+      "sourceSha256": "7f19f2f6a40d25b2e69cee0837bff707870802dd5fca148794328889e781a53c",
+      "meshCounts": [
+        90,
+        480
+      ],
+      "selected": [
+        0,
+        1
+      ]
+    },
+    {
+      "path": "natives/styles/fg_a_2006.bin",
+      "size": 1057224,
+      "sha256": "1f8180238bc310ffc12f93019eca2da446808e369f80d12f7829c1312681a23d",
+      "part": "fg_a_2006",
+      "source": "parts/fg_a_2006.partsbnd.dcx",
+      "sourceSha256": "d47402ee2522adb1fe965ca4ee87041349cd61ab6fe1cb4fb95d885e498aadbc",
+      "meshCounts": [
+        90,
+        988
+      ],
+      "selected": [
+        0,
+        1
+      ]
+    },
+    {
+      "path": "natives/styles/fg_a_2007.bin",
+      "size": 1099704,
+      "sha256": "e08b14845ba87c0236697938a698e04829c5bb49ebc706f14bd8ea2b3b182e5c",
+      "part": "fg_a_2007",
+      "source": "parts/fg_a_2007.partsbnd.dcx",
+      "sourceSha256": "9b79d27495f883031d0a3034c1f3a58be7dfb061c0724b98496d3b97692f680f",
+      "meshCounts": [
+        90,
+        1032
+      ],
+      "selected": [
+        0,
+        1
+      ]
+    },
+    {
+      "path": "natives/styles/fg_a_2008.bin",
+      "size": 1078104,
+      "sha256": "14b930ee14ecef3e40c900fda66275a5a2afbac6fa6a32dfa19a413d2f572d74",
+      "part": "fg_a_2008",
+      "source": "parts/fg_a_2008.partsbnd.dcx",
+      "sourceSha256": "55a071699d14032b7e3daf7afc8661c321c7b99123dd0b3707aa1d0cf99c6791",
+      "meshCounts": [
+        90,
+        1008
+      ],
+      "selected": [
+        0,
+        1
+      ]
+    },
+    {
+      "path": "natives/styles/fg_a_2009.bin",
+      "size": 1007448,
+      "sha256": "0fcfe5ca1ce6183254f1695502e69bf3aeb96a8ea4b2ee0f72988cbd3b4aa520",
+      "part": "fg_a_2009",
+      "source": "parts/fg_a_2009.partsbnd.dcx",
+      "sourceSha256": "919b4fff83be7df09c79f4e621d4e71b4c2140a05518d33c8f72436667d8b3fa",
+      "meshCounts": [
+        90,
+        936
+      ],
+      "selected": [
+        0,
+        1
+      ]
+    },
+    {
+      "path": "natives/styles/fg_a_2010.bin",
+      "size": 1513768,
+      "sha256": "1db540fed40528b9d8e09f5e3a994eafabada007a2743c0f8958b8340b575661",
+      "part": "fg_a_2010",
+      "source": "parts/fg_a_2010.partsbnd.dcx",
+      "sourceSha256": "e49cb51f2148c35d1c88bbc3e817fe2e8b4560024e8d1ed1fdd01948f4f3d907",
+      "meshCounts": [
+        114,
+        1444
+      ],
+      "selected": [
+        0,
+        1
+      ]
+    },
+    {
+      "path": "natives/styles/fg_a_2011.bin",
+      "size": 597672,
+      "sha256": "90aa6b8a98910c0ccc9797daa74e959e5b8fd699caff96083cfb5acf0bb1ce55",
+      "part": "fg_a_2011",
+      "source": "parts/fg_a_2011.partsbnd.dcx",
+      "sourceSha256": "f7447404d909caaf9c1b292de1c80d7959ba846310dc2dd229c87fc83a891c54",
+      "meshCounts": [
+        90,
+        520
+      ],
+      "selected": [
+        0,
+        1
+      ]
+    },
+    {
+      "path": "natives/styles/fg_a_2012.bin",
+      "size": 673144,
+      "sha256": "6cf7902a52dca42c31e46dee86c1dd88d179242c84cf0f4861e770e786299e77",
+      "part": "fg_a_2012",
+      "source": "parts/fg_a_2012.partsbnd.dcx",
+      "sourceSha256": "538165fce007a361c0ad5d52fa367e26dd2849adb7a0b8878c59cd265f3449b7",
+      "meshCounts": [
+        90,
+        596
+      ],
+      "selected": [
+        0,
+        1
+      ]
+    },
+    {
+      "path": "natives/styles/fg_a_2013.bin",
+      "size": 807256,
+      "sha256": "a1f0e4dfeff13efa340742c55ba962f14607b9dcf3bd9983e04c8ac0e49d4bc2",
+      "part": "fg_a_2013",
+      "source": "parts/fg_a_2013.partsbnd.dcx",
+      "sourceSha256": "81140965e0a1cb284edcdbb1a84761717761528d08cb710aa829c67abeede2db",
+      "meshCounts": [
+        90,
+        732
+      ],
+      "selected": [
+        0,
+        1
+      ]
+    },
+    {
+      "path": "natives/styles/fg_a_2014.bin",
+      "size": 1007448,
+      "sha256": "89dd05cdd26a273e892d4b990844b2c0de03a7bec92a41d6e51f1a5882cd78f8",
+      "part": "fg_a_2014",
+      "source": "parts/fg_a_2014.partsbnd.dcx",
+      "sourceSha256": "ed9c3fb994b877cc38e12cad73dd00d63b42be56582e4faba7c784f44154a1ef",
+      "meshCounts": [
+        90,
+        936
+      ],
+      "selected": [
+        0,
+        1
+      ]
+    },
+    {
+      "path": "natives/styles/fg_a_2015.bin",
+      "size": 245752,
+      "sha256": "ac85c7e39704d8b9fa6dbcf4e4a60e380797617cf45cbcca130583fc5318eb1b",
+      "part": "fg_a_2015",
+      "source": "parts/fg_a_2015.partsbnd.dcx",
+      "sourceSha256": "0e4a8ba78493b50c1159fba069565f269953d2cc97a17664400e8efe2eb53bd3",
+      "meshCounts": [
+        90,
+        160
+      ],
+      "selected": [
+        0,
+        1
+      ]
+    },
+    {
+      "path": "natives/styles/fg_a_2016.bin",
+      "size": 406872,
+      "sha256": "e36c6d1e99a4b9c7af9f7bba92500e0da9d5f6d3ffe947fc85ebd63e73697727",
+      "part": "fg_a_2016",
+      "source": "parts/fg_a_2016.partsbnd.dcx",
+      "sourceSha256": "ff34a07b49a2030221f13672e6abdd9988ccf93ffb9c44b0a38e5db17e84abbf",
+      "meshCounts": [
+        324,
+        90
+      ],
+      "selected": [
+        0,
+        1
+      ]
+    },
+    {
+      "path": "natives/styles/fg_a_3001.bin",
+      "size": 3865352,
+      "sha256": "d9c30897011c7aa2d20fa01fdd2305420f8a18c23a5fe22082389c12f695e762",
+      "part": "fg_a_3001",
+      "source": "parts/fg_a_3001.partsbnd.dcx",
+      "sourceSha256": "a6ea6f70f1bc814179d32ca4b1fe07739d173185a39e40052c56fb9d5841ff16",
+      "meshCounts": [
+        3456,
+        529
+      ],
+      "selected": [
+        0,
+        1
+      ]
+    },
+    {
+      "path": "natives/styles/fg_a_3002.bin",
+      "size": 8303264,
+      "sha256": "9697326e54dc85143531944e6c9cce46a90369f40e8f0954397ad87f31b72a91",
+      "part": "fg_a_3002",
+      "source": "parts/fg_a_3002.partsbnd.dcx",
+      "sourceSha256": "d031c288f4ce8b4c6493d4ca14d22d1f5b0ce8bdfc81b4d3f0ae97f24d5a5d46",
+      "meshCounts": [
+        1500,
+        347,
+        3786,
+        2840
+      ],
+      "selected": [
+        0,
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "path": "natives/styles/fg_a_3003.bin",
+      "size": 8088632,
+      "sha256": "771c8029112872176639d340cfe09b3f9be832c404c75a4e86b9c92faba53217",
+      "part": "fg_a_3003",
+      "source": "parts/fg_a_3003.partsbnd.dcx",
+      "sourceSha256": "57668f2eb5b649ea27218c888a29d787b2ec8f3cfec5a02f980a1b49a9911a07",
+      "meshCounts": [
+        7724,
+        529
+      ],
+      "selected": [
+        0,
+        1
+      ]
+    },
+    {
+      "path": "natives/styles/fg_a_3004.bin",
+      "size": 4976192,
+      "sha256": "0d2634ce685afd1145fdcbc791a02965ba1e433e28cf46f6f8b9187789109a25",
+      "part": "fg_a_3004",
+      "source": "parts/fg_a_3004.partsbnd.dcx",
+      "sourceSha256": "d5c812189935a0b2cd39b041fed8037f9a6d33c34298de22425ad313441836d0",
+      "meshCounts": [
+        1592,
+        529,
+        1616,
+        1340
+      ],
+      "selected": [
+        0,
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "path": "natives/styles/fg_a_3005.bin",
+      "size": 6310016,
+      "sha256": "53d29df2ac30b56e3cb721ef18cb2e71517bbcf1db905cb140c76d95579edf4f",
+      "part": "fg_a_3005",
+      "source": "parts/fg_a_3005.partsbnd.dcx",
+      "sourceSha256": "6465c4776ac883126e698e7880012b1b7c0efa8fbbd0cd88f4b86b41913180e0",
+      "meshCounts": [
+        2886,
+        529,
+        1556,
+        1472
+      ],
+      "selected": [
+        0,
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "path": "natives/styles/fg_a_3006.bin",
+      "size": 4930412,
+      "sha256": "4268314002ac2a64bef332ee57e02b449b89db992cbe0057563537b11fa82fc0",
+      "part": "fg_a_3006",
+      "source": "parts/fg_a_3006.partsbnd.dcx",
+      "sourceSha256": "5e0f8d08409b72055c45bcf1f43574ceb4ca006ea238f870c60a011c86d1d157",
+      "meshCounts": [
+        2076,
+        529,
+        2460
+      ],
+      "selected": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "path": "natives/styles/fg_a_3007.bin",
+      "size": 3760012,
+      "sha256": "816cadfbd898f315f5d2551606ca3563c9dc03e08dd4b0d7b246c2256685f7a9",
+      "part": "fg_a_3007",
+      "source": "parts/fg_a_3007.partsbnd.dcx",
+      "sourceSha256": "6641c2ea815f889967008f7db2d9e5a0e2ff5fa32efbb97d278b7fa83e55cbc7",
+      "meshCounts": [
+        740,
+        529,
+        2568
+      ],
+      "selected": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "path": "natives/styles/fg_a_3008.bin",
+      "size": 1842312,
+      "sha256": "7ca38fbbea5641cbb890b6c3712b3fe4d7b5a26b0b67db94a5333680007fd609",
+      "part": "fg_a_3008",
+      "source": "parts/fg_a_3008.partsbnd.dcx",
+      "sourceSha256": "e5fd547d9c4afe03e274286a1909020d89579261f68bcee66863aabe798158d8",
+      "meshCounts": [
+        1354,
+        529
+      ],
+      "selected": [
+        0,
+        1
+      ]
+    },
+    {
+      "path": "natives/styles/fg_a_3009.bin",
+      "size": 7678112,
+      "sha256": "f3fa5733f878ebb544f37127a696840abd7a3bc00181619e6a9757014401de2b",
+      "part": "fg_a_3009",
+      "source": "parts/fg_a_3009.partsbnd.dcx",
+      "sourceSha256": "e632a681e73c22d80fb1cac4bf2f60fbb9f3d3c94fa43b4773a6a0b210d50d0f",
+      "meshCounts": [
+        1984,
+        529,
+        3214,
+        2112
+      ],
+      "selected": [
+        0,
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "path": "natives/styles/fg_a_3010.bin",
+      "size": 2044200,
+      "sha256": "533a8f6d3df59cb0e1233ba9f3798da0d1bb7511c8d3c5f2b1acda090969ed56",
+      "part": "fg_a_3010",
+      "source": "parts/fg_a_3010.partsbnd.dcx",
+      "sourceSha256": "2ccf1ddbe9c3d36af85a5d02042b026b3d963f11f1cc48cc803956ad7e22d584",
+      "meshCounts": [
+        1556,
+        529
+      ],
+      "selected": [
+        0,
+        1
+      ]
+    },
+    {
+      "path": "natives/styles/fg_a_3011.bin",
+      "size": 7494912,
+      "sha256": "6364eabfac3ddbc0b5da91fbbd46e7a25d0a5a222ce959f27c0af4c0bbe0df9c",
+      "part": "fg_a_3011",
+      "source": "parts/fg_a_3011.partsbnd.dcx",
+      "sourceSha256": "c66640a3a8e468ff10cf86a00b6348682ec37de6969505836b48a1ebba6ed0f8",
+      "meshCounts": [
+        1680,
+        529,
+        3340,
+        2108
+      ],
+      "selected": [
+        0,
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "path": "natives/styles/fg_a_5001.bin",
+      "size": 471524,
+      "sha256": "cc3d78a69c112349383d841d5e04381bacaf42775c16298c38f17f0cdff3bd15",
+      "part": "fg_a_5001",
+      "source": "parts/fg_a_5001.partsbnd.dcx",
+      "sourceSha256": "12b5d24837a9db2785ba66a442765cce9b5cdbc1df5bdc2e9a164f34878e9cc0",
+      "meshCounts": [
+        600
+      ],
+      "selected": [
+        0
+      ]
+    },
+    {
+      "path": "natives/styles/fg_a_5002.bin",
+      "size": 471524,
+      "sha256": "10c4f249edc4b7f81e47bbaefa143205f1bf7e9d160d0818559801ea7cd4d3e0",
+      "part": "fg_a_5002",
+      "source": "parts/fg_a_5002.partsbnd.dcx",
+      "sourceSha256": "93ffa5cdeeb55b703bcb80a0b5d50a038f797b1ca8d16f5c88fafdc32b4373e2",
+      "meshCounts": [
+        600
+      ],
+      "selected": [
+        0
+      ]
+    },
+    {
+      "path": "natives/styles/fg_a_5010.bin",
+      "size": 883844,
+      "sha256": "f8031c82d643a90d835001f75b73fca4ae38b30b9c761b71de4893e838c60f1b",
+      "part": "fg_a_5010",
+      "source": "parts/fg_a_5010.partsbnd.dcx",
+      "sourceSha256": "1e62f1f0ab5bd403c418ee32cb99a897fed7cd416bd9781751a87d2b8dbe2628",
+      "meshCounts": [
+        898
+      ],
+      "selected": [
+        0
+      ]
+    },
+    {
+      "path": "natives/styles/fg_a_7001.bin",
+      "size": 2780628,
+      "sha256": "abe1afbaf66662a4a5d180a92835b75903600e26fba81ca571f3d431ae039fde",
+      "part": "fg_a_7001",
+      "source": "parts/fg_a_7001.partsbnd.dcx",
+      "sourceSha256": "3b79f2d4cca550df828c4dae42169e401cf2b7b0191adb88984cb4a5d40db5a8",
+      "meshCounts": [
+        2848
+      ],
+      "selected": [
+        0
+      ]
+    },
+    {
+      "path": "natives/styles/fg_a_7002.bin",
+      "size": 2880612,
+      "sha256": "0fc9f0287ae70a736183b4e77638732ca945d744f4e710b7f39cdd511e186df4",
+      "part": "fg_a_7002",
+      "source": "parts/fg_a_7002.partsbnd.dcx",
+      "sourceSha256": "89df6adf168b96aba5bbd4c8b780a245b142d5b9a30c62ac37c40d3a0dc9795f",
+      "meshCounts": [
+        2944
+      ],
+      "selected": [
+        0
+      ]
+    },
+    {
+      "path": "natives/styles/fg_a_7003.bin",
+      "size": 3149476,
+      "sha256": "b646680c54041101b731accdfeeb94cc4cf8194b464d761bbdcf0ac65b7ff19f",
+      "part": "fg_a_7003",
+      "source": "parts/fg_a_7003.partsbnd.dcx",
+      "sourceSha256": "77bc8bf78e5ecb35aa44438ebd4473745fc91d3d8b8473b5cdbc13eff82ace57",
+      "meshCounts": [
+        3208
+      ],
+      "selected": [
+        0
+      ]
+    }
+  ],
+  "baseSourceLayout": [
+    [
+      0,
+      488,
+      16896,
+      0,
+      5856
+    ],
+    [
+      1,
+      115,
+      46464,
+      5856,
+      1380
+    ],
+    [
+      2,
+      144,
+      58384,
+      7248,
+      1728
+    ],
+    [
+      3,
+      496,
+      90544,
+      8976,
+      5952
+    ],
+    [
+      4,
+      214,
+      125936,
+      14928,
+      2568
+    ],
+    [
+      5,
+      392,
+      154672,
+      17504,
+      4704
+    ],
+    [
+      6,
+      234,
+      185776,
+      22208,
+      2808
+    ],
+    [
+      7,
+      210,
+      206560,
+      25024,
+      2520
+    ],
+    [
+      8,
+      1894,
+      276208,
+      27552,
+      22728
+    ],
+    [
+      9,
+      601,
+      403952,
+      50288,
+      7212
+    ],
+    [
+      10,
+      466,
+      460272,
+      57504,
+      5592
+    ],
+    [
+      11,
+      324,
+      498048,
+      63104,
+      3888
+    ],
+    [
+      12,
+      1502,
+      565072,
+      66992,
+      18024
+    ],
+    [
+      13,
+      822,
+      664016,
+      85024,
+      9864
+    ],
+    [
+      14,
+      648,
+      721776,
+      94896,
+      7776
+    ],
+    [
+      15,
+      517,
+      767632,
+      102672,
+      6204
+    ],
+    [
+      16,
+      128,
+      796704,
+      108880,
+      1536
+    ]
+  ],
+  "facegenSha256": "94b7af5d263d1ee893561b5206f846acee20e286528256df5ee17bfa0a840a17",
+  "rangeDefinitionSha256": "66eb9f37ee6d6a26736d78a2afba731b6929cab436b2ed3eaf10efe48ca7942e",
+  "erRegulationSha256": "766521f9508de3a3532df61c45a1c2d93340f1ff7ed8306ab20df761712ca2ab"
+}

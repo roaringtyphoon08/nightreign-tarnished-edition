@@ -1,0 +1,16 @@
+{
+  "data": [
+    "support/dotnet/dotnet.exe",
+    "support/tools/Chr.Release.dll"
+  ],
+  "bodies": [
+    "support/dotnet/dotnet.exe",
+    "support/tools/Chr.CreatorBodies.dll"
+  ],
+  "hair": [
+    "support/dotnet/dotnet.exe",
+    "support/tools/Chr.HairMask.dll"
+  ],
+  "erDefinitions": "vendor/Smithbox/src/Smithbox.Data/Assets/PARAM/ER",
+  "nrDefinitions": "vendor/Smithbox/src/Smithbox.Data/Assets/PARAM/NR"
+}

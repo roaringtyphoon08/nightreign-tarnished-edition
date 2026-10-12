@@ -1,0 +1,3318 @@
+{
+  "schema_version": 1,
+  "baseline_build": 224,
+  "legacy_preset_catalog": "armor004-loadout015",
+  "policy": "Preserve selection IDs permanently; missing content remains reserved. Unknown items require a reviewed catalog update. This catalog alone does not establish content availability or DLC entitlement.",
+  "armor": [
+    {
+      "slot": "head",
+      "entries": [
+        {
+          "selection_id": 1,
+          "row_id": 8160000
+        },
+        {
+          "selection_id": 2,
+          "row_id": 8161000
+        },
+        {
+          "selection_id": 3,
+          "row_id": 9250000
+        },
+        {
+          "selection_id": 4,
+          "row_id": 8210000
+        },
+        {
+          "selection_id": 5,
+          "row_id": 8870000
+        },
+        {
+          "selection_id": 6,
+          "row_id": 8860000
+        },
+        {
+          "selection_id": 7,
+          "row_id": 9550000
+        },
+        {
+          "selection_id": 8,
+          "row_id": 8250000
+        },
+        {
+          "selection_id": 9,
+          "row_id": 9125000
+        },
+        {
+          "selection_id": 10,
+          "row_id": 8561000
+        },
+        {
+          "selection_id": 11,
+          "row_id": 8650000
+        },
+        {
+          "selection_id": 12,
+          "row_id": 8651000
+        },
+        {
+          "selection_id": 13,
+          "row_id": 8330000
+        },
+        {
+          "selection_id": 14,
+          "row_id": 9620000
+        },
+        {
+          "selection_id": 15,
+          "row_id": 8560000
+        },
+        {
+          "selection_id": 16,
+          "row_id": 8610000
+        },
+        {
+          "selection_id": 17,
+          "row_id": 10060000
+        },
+        {
+          "selection_id": 18,
+          "row_id": 8600000
+        },
+        {
+          "selection_id": 19,
+          "row_id": 8825000
+        },
+        {
+          "selection_id": 20,
+          "row_id": 8415000
+        },
+        {
+          "selection_id": 21,
+          "row_id": 8850000
+        },
+        {
+          "selection_id": 22,
+          "row_id": 8486000
+        },
+        {
+          "selection_id": 23,
+          "row_id": 8290000
+        },
+        {
+          "selection_id": 24,
+          "row_id": 9135000
+        },
+        {
+          "selection_id": 25,
+          "row_id": 8700000
+        },
+        {
+          "selection_id": 26,
+          "row_id": 8320000
+        },
+        {
+          "selection_id": 27,
+          "row_id": 8325000
+        },
+        {
+          "selection_id": 28,
+          "row_id": 8670000
+        },
+        {
+          "selection_id": 29,
+          "row_id": 8180000
+        },
+        {
+          "selection_id": 30,
+          "row_id": 8500000
+        },
+        {
+          "selection_id": 31,
+          "row_id": 9790000
+        },
+        {
+          "selection_id": 32,
+          "row_id": 9560000
+        },
+        {
+          "selection_id": 33,
+          "row_id": 8540000
+        },
+        {
+          "selection_id": 34,
+          "row_id": 8380000
+        },
+        {
+          "selection_id": 35,
+          "row_id": 10120000
+        },
+        {
+          "selection_id": 36,
+          "row_id": 8810000
+        },
+        {
+          "selection_id": 37,
+          "row_id": 8811000
+        },
+        {
+          "selection_id": 38,
+          "row_id": 10070000
+        },
+        {
+          "selection_id": 39,
+          "row_id": 9140000
+        },
+        {
+          "selection_id": 40,
+          "row_id": 9141000
+        },
+        {
+          "selection_id": 41,
+          "row_id": 8400000
+        },
+        {
+          "selection_id": 42,
+          "row_id": 8401000
+        },
+        {
+          "selection_id": 43,
+          "row_id": 8480000
+        },
+        {
+          "selection_id": 44,
+          "row_id": 8390000
+        },
+        {
+          "selection_id": 45,
+          "row_id": 9555000
+        },
+        {
+          "selection_id": 46,
+          "row_id": 9110000
+        },
+        {
+          "selection_id": 47,
+          "row_id": 10150000
+        },
+        {
+          "selection_id": 48,
+          "row_id": 9115000
+        },
+        {
+          "selection_id": 49,
+          "row_id": 9400000
+        },
+        {
+          "selection_id": 50,
+          "row_id": 10020000
+        },
+        {
+          "selection_id": 51,
+          "row_id": 9760000
+        },
+        {
+          "selection_id": 52,
+          "row_id": 9700000
+        },
+        {
+          "selection_id": 53,
+          "row_id": 10010000
+        },
+        {
+          "selection_id": 54,
+          "row_id": 10105000
+        },
+        {
+          "selection_id": 55,
+          "row_id": 9080000
+        },
+        {
+          "selection_id": 56,
+          "row_id": 8275000
+        },
+        {
+          "selection_id": 57,
+          "row_id": 10140000
+        },
+        {
+          "selection_id": 58,
+          "row_id": 10085000
+        },
+        {
+          "selection_id": 59,
+          "row_id": 10086000
+        },
+        {
+          "selection_id": 60,
+          "row_id": 8100000
+        },
+        {
+          "selection_id": 61,
+          "row_id": 8101000
+        },
+        {
+          "selection_id": 62,
+          "row_id": 8770000
+        },
+        {
+          "selection_id": 63,
+          "row_id": 8460000
+        },
+        {
+          "selection_id": 64,
+          "row_id": 8461000
+        },
+        {
+          "selection_id": 65,
+          "row_id": 9000000
+        },
+        {
+          "selection_id": 66,
+          "row_id": 9150000
+        },
+        {
+          "selection_id": 67,
+          "row_id": 8640000
+        },
+        {
+          "selection_id": 68,
+          "row_id": 9721000
+        },
+        {
+          "selection_id": 69,
+          "row_id": 9130000
+        },
+        {
+          "selection_id": 70,
+          "row_id": 9131000
+        },
+        {
+          "selection_id": 71,
+          "row_id": 8595000
+        },
+        {
+          "selection_id": 72,
+          "row_id": 8425000
+        },
+        {
+          "selection_id": 73,
+          "row_id": 8470000
+        },
+        {
+          "selection_id": 74,
+          "row_id": 10100000
+        },
+        {
+          "selection_id": 75,
+          "row_id": 8820000
+        },
+        {
+          "selection_id": 76,
+          "row_id": 8830000
+        },
+        {
+          "selection_id": 77,
+          "row_id": 9450000
+        },
+        {
+          "selection_id": 78,
+          "row_id": 9480000
+        },
+        {
+          "selection_id": 79,
+          "row_id": 9460000
+        },
+        {
+          "selection_id": 80,
+          "row_id": 9810000
+        },
+        {
+          "selection_id": 81,
+          "row_id": 10000000
+        },
+        {
+          "selection_id": 82,
+          "row_id": 9380000
+        },
+        {
+          "selection_id": 83,
+          "row_id": 9470000
+        },
+        {
+          "selection_id": 84,
+          "row_id": 9552000
+        },
+        {
+          "selection_id": 85,
+          "row_id": 9390000
+        },
+        {
+          "selection_id": 86,
+          "row_id": 9320000
+        },
+        {
+          "selection_id": 87,
+          "row_id": 9060000
+        },
+        {
+          "selection_id": 88,
+          "row_id": 9070000
+        },
+        {
+          "selection_id": 89,
+          "row_id": 8440000
+        },
+        {
+          "selection_id": 90,
+          "row_id": 10040000
+        },
+        {
+          "selection_id": 91,
+          "row_id": 8760000
+        },
+        {
+          "selection_id": 92,
+          "row_id": 8545000
+        },
+        {
+          "selection_id": 93,
+          "row_id": 8580000
+        },
+        {
+          "selection_id": 94,
+          "row_id": 10160000
+        },
+        {
+          "selection_id": 95,
+          "row_id": 8800000
+        },
+        {
+          "selection_id": 96,
+          "row_id": 8200000
+        },
+        {
+          "selection_id": 97,
+          "row_id": 8520000
+        },
+        {
+          "selection_id": 98,
+          "row_id": 9370000
+        },
+        {
+          "selection_id": 99,
+          "row_id": 9440000
+        },
+        {
+          "selection_id": 100,
+          "row_id": 9780000
+        },
+        {
+          "selection_id": 101,
+          "row_id": 9820000
+        },
+        {
+          "selection_id": 102,
+          "row_id": 8510000
+        },
+        {
+          "selection_id": 103,
+          "row_id": 8685000
+        },
+        {
+          "selection_id": 104,
+          "row_id": 9770000
+        },
+        {
+          "selection_id": 105,
+          "row_id": 9505000
+        },
+        {
+          "selection_id": 106,
+          "row_id": 10080000
+        },
+        {
+          "selection_id": 107,
+          "row_id": 8270000
+        },
+        {
+          "selection_id": 108,
+          "row_id": 9850000
+        },
+        {
+          "selection_id": 109,
+          "row_id": 9851000
+        },
+        {
+          "selection_id": 110,
+          "row_id": 8555000
+        },
+        {
+          "selection_id": 111,
+          "row_id": 9270000
+        },
+        {
+          "selection_id": 112,
+          "row_id": 9570000
+        },
+        {
+          "selection_id": 113,
+          "row_id": 9580000
+        },
+        {
+          "selection_id": 114,
+          "row_id": 9510000
+        },
+        {
+          "selection_id": 115,
+          "row_id": 10170000
+        },
+        {
+          "selection_id": 116,
+          "row_id": 9520000
+        },
+        {
+          "selection_id": 117,
+          "row_id": 9575000
+        },
+        {
+          "selection_id": 118,
+          "row_id": 9551000
+        },
+        {
+          "selection_id": 119,
+          "row_id": 8010000
+        },
+        {
+          "selection_id": 120,
+          "row_id": 8190000
+        },
+        {
+          "selection_id": 121,
+          "row_id": 9300000
+        },
+        {
+          "selection_id": 122,
+          "row_id": 9220000
+        },
+        {
+          "selection_id": 123,
+          "row_id": 8840000
+        },
+        {
+          "selection_id": 124,
+          "row_id": 9175000
+        },
+        {
+          "selection_id": 125,
+          "row_id": 8570000
+        },
+        {
+          "selection_id": 126,
+          "row_id": 8360000
+        },
+        {
+          "selection_id": 127,
+          "row_id": 9170000
+        },
+        {
+          "selection_id": 128,
+          "row_id": 9861000
+        },
+        {
+          "selection_id": 129,
+          "row_id": 9860000
+        },
+        {
+          "selection_id": 130,
+          "row_id": 9410000
+        },
+        {
+          "selection_id": 131,
+          "row_id": 9340000
+        },
+        {
+          "selection_id": 132,
+          "row_id": 8260000
+        },
+        {
+          "selection_id": 133,
+          "row_id": 9120000
+        },
+        {
+          "selection_id": 134,
+          "row_id": 8630000
+        },
+        {
+          "selection_id": 135,
+          "row_id": 8720000
+        },
+        {
+          "selection_id": 136,
+          "row_id": 8620000
+        },
+        {
+          "selection_id": 137,
+          "row_id": 8485000
+        },
+        {
+          "selection_id": 138,
+          "row_id": 9180000
+        },
+        {
+          "selection_id": 139,
+          "row_id": 9190000
+        },
+        {
+          "selection_id": 140,
+          "row_id": 8431000
+        },
+        {
+          "selection_id": 141,
+          "row_id": 10050000
+        },
+        {
+          "selection_id": 142,
+          "row_id": 10030000
+        },
+        {
+          "selection_id": 143,
+          "row_id": 10031000
+        },
+        {
+          "selection_id": 144,
+          "row_id": 9610000
+        },
+        {
+          "selection_id": 145,
+          "row_id": 9310000
+        },
+        {
+          "selection_id": 146,
+          "row_id": 8395000
+        },
+        {
+          "selection_id": 147,
+          "row_id": 9630000
+        },
+        {
+          "selection_id": 148,
+          "row_id": 8690000
+        },
+        {
+          "selection_id": 149,
+          "row_id": 8691000
+        },
+        {
+          "selection_id": 150,
+          "row_id": 8710000
+        },
+        {
+          "selection_id": 151,
+          "row_id": 8550000
+        },
+        {
+          "selection_id": 152,
+          "row_id": 8750000
+        },
+        {
+          "selection_id": 153,
+          "row_id": 8751000
+        },
+        {
+          "selection_id": 154,
+          "row_id": 8755000
+        },
+        {
+          "selection_id": 155,
+          "row_id": 8756000
+        },
+        {
+          "selection_id": 156,
+          "row_id": 9730000
+        },
+        {
+          "selection_id": 157,
+          "row_id": 9290000
+        },
+        {
+          "selection_id": 158,
+          "row_id": 8365000
+        },
+        {
+          "selection_id": 159,
+          "row_id": 8880000
+        },
+        {
+          "selection_id": 160,
+          "row_id": 9165000
+        },
+        {
+          "selection_id": 161,
+          "row_id": 8490000
+        },
+        {
+          "selection_id": 162,
+          "row_id": 9530000
+        },
+        {
+          "selection_id": 163,
+          "row_id": 8680000
+        },
+        {
+          "selection_id": 164,
+          "row_id": 9720000
+        },
+        {
+          "selection_id": 165,
+          "row_id": 8130000
+        },
+        {
+          "selection_id": 166,
+          "row_id": 8430000
+        },
+        {
+          "selection_id": 167,
+          "row_id": 8410000
+        },
+        {
+          "selection_id": 168,
+          "row_id": 8240000
+        },
+        {
+          "selection_id": 169,
+          "row_id": 8950000
+        },
+        {
+          "selection_id": 170,
+          "row_id": 9050000
+        },
+        {
+          "selection_id": 171,
+          "row_id": 9350000
+        },
+        {
+          "selection_id": 172,
+          "row_id": 9010000
+        },
+        {
+          "selection_id": 173,
+          "row_id": 9230000
+        },
+        {
+          "selection_id": 174,
+          "row_id": 8230000
+        },
+        {
+          "selection_id": 175,
+          "row_id": 8231000
+        },
+        {
+          "selection_id": 176,
+          "row_id": 8350000
+        },
+        {
+          "selection_id": 177,
+          "row_id": 9830000
+        },
+        {
+          "selection_id": 178,
+          "row_id": 9330000
+        },
+        {
+          "selection_id": 179,
+          "row_id": 9420000
+        },
+        {
+          "selection_id": 180,
+          "row_id": 10090000
+        },
+        {
+          "selection_id": 181,
+          "row_id": 8775000
+        },
+        {
+          "selection_id": 182,
+          "row_id": 8740000
+        },
+        {
+          "selection_id": 183,
+          "row_id": 8310000
+        },
+        {
+          "selection_id": 184,
+          "row_id": 8530000
+        },
+        {
+          "selection_id": 185,
+          "row_id": 9500000
+        },
+        {
+          "selection_id": 186,
+          "row_id": 8940000
+        },
+        {
+          "selection_id": 187,
+          "row_id": 10107000
+        },
+        {
+          "selection_id": 188,
+          "row_id": 8790000
+        },
+        {
+          "selection_id": 189,
+          "row_id": 8120000
+        },
+        {
+          "selection_id": 190,
+          "row_id": 10130000
+        },
+        {
+          "selection_id": 191,
+          "row_id": 8765000
+        },
+        {
+          "selection_id": 192,
+          "row_id": 9280000
+        },
+        {
+          "selection_id": 193,
+          "row_id": 8450000
+        },
+        {
+          "selection_id": 194,
+          "row_id": 9200000
+        },
+        {
+          "selection_id": 195,
+          "row_id": 8170000
+        },
+        {
+          "selection_id": 196,
+          "row_id": 9870000
+        },
+        {
+          "selection_id": 197,
+          "row_id": 9750000
+        },
+        {
+          "selection_id": 198,
+          "row_id": 8140000
+        },
+        {
+          "selection_id": 199,
+          "row_id": 8420000
+        },
+        {
+          "selection_id": 200,
+          "row_id": 8730000
+        },
+        {
+          "selection_id": 201,
+          "row_id": 8220000
+        },
+        {
+          "selection_id": 202,
+          "row_id": 9160000
+        },
+        {
+          "selection_id": 203,
+          "row_id": 8280000
+        },
+        {
+          "selection_id": 204,
+          "row_id": 9710000
+        },
+        {
+          "selection_id": 205,
+          "row_id": 8660000
+        },
+        {
+          "selection_id": 206,
+          "row_id": 8930000
+        },
+        {
+          "selection_id": 207,
+          "row_id": 8300000
+        },
+        {
+          "selection_id": 208,
+          "row_id": 10106000
+        },
+        {
+          "selection_id": 209,
+          "row_id": 9800000
+        },
+        {
+          "selection_id": 210,
+          "row_id": 9540000
+        },
+        {
+          "selection_id": 211,
+          "row_id": 10110000
+        },
+        {
+          "selection_id": 212,
+          "row_id": 9260000
+        }
+      ]
+    },
+    {
+      "slot": "body",
+      "entries": [
+        {
+          "selection_id": 1,
+          "row_id": 8160100
+        },
+        {
+          "selection_id": 2,
+          "row_id": 8161100
+        },
+        {
+          "selection_id": 3,
+          "row_id": 8210100
+        },
+        {
+          "selection_id": 4,
+          "row_id": 8211100
+        },
+        {
+          "selection_id": 5,
+          "row_id": 9800100
+        },
+        {
+          "selection_id": 6,
+          "row_id": 9801100
+        },
+        {
+          "selection_id": 7,
+          "row_id": 8870100
+        },
+        {
+          "selection_id": 8,
+          "row_id": 8860100
+        },
+        {
+          "selection_id": 9,
+          "row_id": 8861100
+        },
+        {
+          "selection_id": 10,
+          "row_id": 9780100
+        },
+        {
+          "selection_id": 11,
+          "row_id": 9820100
+        },
+        {
+          "selection_id": 12,
+          "row_id": 9821100
+        },
+        {
+          "selection_id": 13,
+          "row_id": 10020100
+        },
+        {
+          "selection_id": 14,
+          "row_id": 8250100
+        },
+        {
+          "selection_id": 15,
+          "row_id": 8251100
+        },
+        {
+          "selection_id": 16,
+          "row_id": 9125100
+        },
+        {
+          "selection_id": 17,
+          "row_id": 8451100
+        },
+        {
+          "selection_id": 18,
+          "row_id": 8650100
+        },
+        {
+          "selection_id": 19,
+          "row_id": 8651100
+        },
+        {
+          "selection_id": 20,
+          "row_id": 8520100
+        },
+        {
+          "selection_id": 21,
+          "row_id": 8330100
+        },
+        {
+          "selection_id": 22,
+          "row_id": 8331100
+        },
+        {
+          "selection_id": 23,
+          "row_id": 8610100
+        },
+        {
+          "selection_id": 24,
+          "row_id": 8611100
+        },
+        {
+          "selection_id": 25,
+          "row_id": 10060100
+        },
+        {
+          "selection_id": 26,
+          "row_id": 8825100
+        },
+        {
+          "selection_id": 27,
+          "row_id": 8600100
+        },
+        {
+          "selection_id": 28,
+          "row_id": 8601100
+        },
+        {
+          "selection_id": 29,
+          "row_id": 8850100
+        },
+        {
+          "selection_id": 30,
+          "row_id": 8851100
+        },
+        {
+          "selection_id": 31,
+          "row_id": 9490100
+        },
+        {
+          "selection_id": 32,
+          "row_id": 8290100
+        },
+        {
+          "selection_id": 33,
+          "row_id": 9135100
+        },
+        {
+          "selection_id": 34,
+          "row_id": 8700100
+        },
+        {
+          "selection_id": 35,
+          "row_id": 8701100
+        },
+        {
+          "selection_id": 36,
+          "row_id": 9790100
+        },
+        {
+          "selection_id": 37,
+          "row_id": 8320100
+        },
+        {
+          "selection_id": 38,
+          "row_id": 8321100
+        },
+        {
+          "selection_id": 39,
+          "row_id": 8670100
+        },
+        {
+          "selection_id": 40,
+          "row_id": 8671100
+        },
+        {
+          "selection_id": 41,
+          "row_id": 8180100
+        },
+        {
+          "selection_id": 42,
+          "row_id": 8500100
+        },
+        {
+          "selection_id": 43,
+          "row_id": 8501100
+        },
+        {
+          "selection_id": 44,
+          "row_id": 8540100
+        },
+        {
+          "selection_id": 45,
+          "row_id": 9450100
+        },
+        {
+          "selection_id": 46,
+          "row_id": 8380100
+        },
+        {
+          "selection_id": 47,
+          "row_id": 8810100
+        },
+        {
+          "selection_id": 48,
+          "row_id": 8811100
+        },
+        {
+          "selection_id": 49,
+          "row_id": 8200100
+        },
+        {
+          "selection_id": 50,
+          "row_id": 10070100
+        },
+        {
+          "selection_id": 51,
+          "row_id": 9140100
+        },
+        {
+          "selection_id": 52,
+          "row_id": 9141100
+        },
+        {
+          "selection_id": 53,
+          "row_id": 9145100
+        },
+        {
+          "selection_id": 54,
+          "row_id": 9146100
+        },
+        {
+          "selection_id": 55,
+          "row_id": 8400100
+        },
+        {
+          "selection_id": 56,
+          "row_id": 8401100
+        },
+        {
+          "selection_id": 57,
+          "row_id": 8480100
+        },
+        {
+          "selection_id": 58,
+          "row_id": 8240100
+        },
+        {
+          "selection_id": 59,
+          "row_id": 9110100
+        },
+        {
+          "selection_id": 60,
+          "row_id": 9111100
+        },
+        {
+          "selection_id": 61,
+          "row_id": 9115100
+        },
+        {
+          "selection_id": 62,
+          "row_id": 9116100
+        },
+        {
+          "selection_id": 63,
+          "row_id": 9400100
+        },
+        {
+          "selection_id": 64,
+          "row_id": 9401100
+        },
+        {
+          "selection_id": 65,
+          "row_id": 9330100
+        },
+        {
+          "selection_id": 66,
+          "row_id": 9760100
+        },
+        {
+          "selection_id": 67,
+          "row_id": 9761100
+        },
+        {
+          "selection_id": 68,
+          "row_id": 10010100
+        },
+        {
+          "selection_id": 69,
+          "row_id": 8590100
+        },
+        {
+          "selection_id": 70,
+          "row_id": 9080100
+        },
+        {
+          "selection_id": 71,
+          "row_id": 9081100
+        },
+        {
+          "selection_id": 72,
+          "row_id": 9250100
+        },
+        {
+          "selection_id": 73,
+          "row_id": 10085100
+        },
+        {
+          "selection_id": 74,
+          "row_id": 10086100
+        },
+        {
+          "selection_id": 75,
+          "row_id": 8100100
+        },
+        {
+          "selection_id": 76,
+          "row_id": 8101100
+        },
+        {
+          "selection_id": 77,
+          "row_id": 9700100
+        },
+        {
+          "selection_id": 78,
+          "row_id": 9701100
+        },
+        {
+          "selection_id": 79,
+          "row_id": 8460100
+        },
+        {
+          "selection_id": 80,
+          "row_id": 9000100
+        },
+        {
+          "selection_id": 81,
+          "row_id": 9001100
+        },
+        {
+          "selection_id": 82,
+          "row_id": 9340100
+        },
+        {
+          "selection_id": 83,
+          "row_id": 8510100
+        },
+        {
+          "selection_id": 84,
+          "row_id": 8511100
+        },
+        {
+          "selection_id": 85,
+          "row_id": 8640100
+        },
+        {
+          "selection_id": 86,
+          "row_id": 8545100
+        },
+        {
+          "selection_id": 87,
+          "row_id": 9240100
+        },
+        {
+          "selection_id": 88,
+          "row_id": 9130100
+        },
+        {
+          "selection_id": 89,
+          "row_id": 9131100
+        },
+        {
+          "selection_id": 90,
+          "row_id": 8595100
+        },
+        {
+          "selection_id": 91,
+          "row_id": 8596100
+        },
+        {
+          "selection_id": 92,
+          "row_id": 8425100
+        },
+        {
+          "selection_id": 93,
+          "row_id": 8426100
+        },
+        {
+          "selection_id": 94,
+          "row_id": 9775100
+        },
+        {
+          "selection_id": 95,
+          "row_id": 8470100
+        },
+        {
+          "selection_id": 96,
+          "row_id": 8471100
+        },
+        {
+          "selection_id": 97,
+          "row_id": 10100100
+        },
+        {
+          "selection_id": 98,
+          "row_id": 10101100
+        },
+        {
+          "selection_id": 99,
+          "row_id": 8820100
+        },
+        {
+          "selection_id": 100,
+          "row_id": 8830100
+        },
+        {
+          "selection_id": 101,
+          "row_id": 8831100
+        },
+        {
+          "selection_id": 102,
+          "row_id": 9460100
+        },
+        {
+          "selection_id": 103,
+          "row_id": 9810100
+        },
+        {
+          "selection_id": 104,
+          "row_id": 9811100
+        },
+        {
+          "selection_id": 105,
+          "row_id": 8760100
+        },
+        {
+          "selection_id": 106,
+          "row_id": 10000100
+        },
+        {
+          "selection_id": 107,
+          "row_id": 9380100
+        },
+        {
+          "selection_id": 108,
+          "row_id": 9381100
+        },
+        {
+          "selection_id": 109,
+          "row_id": 9860100
+        },
+        {
+          "selection_id": 110,
+          "row_id": 9390100
+        },
+        {
+          "selection_id": 111,
+          "row_id": 9391100
+        },
+        {
+          "selection_id": 112,
+          "row_id": 9060100
+        },
+        {
+          "selection_id": 113,
+          "row_id": 9070100
+        },
+        {
+          "selection_id": 114,
+          "row_id": 9230100
+        },
+        {
+          "selection_id": 115,
+          "row_id": 10041100
+        },
+        {
+          "selection_id": 116,
+          "row_id": 10040100
+        },
+        {
+          "selection_id": 117,
+          "row_id": 8770100
+        },
+        {
+          "selection_id": 118,
+          "row_id": 8771100
+        },
+        {
+          "selection_id": 119,
+          "row_id": 8801100
+        },
+        {
+          "selection_id": 120,
+          "row_id": 8800100
+        },
+        {
+          "selection_id": 121,
+          "row_id": 9370100
+        },
+        {
+          "selection_id": 122,
+          "row_id": 9440100
+        },
+        {
+          "selection_id": 123,
+          "row_id": 9441100
+        },
+        {
+          "selection_id": 124,
+          "row_id": 8685100
+        },
+        {
+          "selection_id": 125,
+          "row_id": 8686100
+        },
+        {
+          "selection_id": 126,
+          "row_id": 9770100
+        },
+        {
+          "selection_id": 127,
+          "row_id": 9861100
+        },
+        {
+          "selection_id": 128,
+          "row_id": 9505100
+        },
+        {
+          "selection_id": 129,
+          "row_id": 10080100
+        },
+        {
+          "selection_id": 130,
+          "row_id": 8270100
+        },
+        {
+          "selection_id": 131,
+          "row_id": 8271100
+        },
+        {
+          "selection_id": 132,
+          "row_id": 9850100
+        },
+        {
+          "selection_id": 133,
+          "row_id": 9851100
+        },
+        {
+          "selection_id": 134,
+          "row_id": 9720100
+        },
+        {
+          "selection_id": 135,
+          "row_id": 9500100
+        },
+        {
+          "selection_id": 136,
+          "row_id": 9220100
+        },
+        {
+          "selection_id": 137,
+          "row_id": 8840100
+        },
+        {
+          "selection_id": 138,
+          "row_id": 8570100
+        },
+        {
+          "selection_id": 139,
+          "row_id": 8360100
+        },
+        {
+          "selection_id": 140,
+          "row_id": 8361100
+        },
+        {
+          "selection_id": 141,
+          "row_id": 9640100
+        },
+        {
+          "selection_id": 142,
+          "row_id": 8560100
+        },
+        {
+          "selection_id": 143,
+          "row_id": 9470100
+        },
+        {
+          "selection_id": 144,
+          "row_id": 9730100
+        },
+        {
+          "selection_id": 145,
+          "row_id": 9410100
+        },
+        {
+          "selection_id": 146,
+          "row_id": 9411100
+        },
+        {
+          "selection_id": 147,
+          "row_id": 8260100
+        },
+        {
+          "selection_id": 148,
+          "row_id": 8261100
+        },
+        {
+          "selection_id": 149,
+          "row_id": 9020100
+        },
+        {
+          "selection_id": 150,
+          "row_id": 9021100
+        },
+        {
+          "selection_id": 151,
+          "row_id": 9120100
+        },
+        {
+          "selection_id": 152,
+          "row_id": 8630100
+        },
+        {
+          "selection_id": 153,
+          "row_id": 8631100
+        },
+        {
+          "selection_id": 154,
+          "row_id": 8720100
+        },
+        {
+          "selection_id": 155,
+          "row_id": 8620100
+        },
+        {
+          "selection_id": 156,
+          "row_id": 8621100
+        },
+        {
+          "selection_id": 157,
+          "row_id": 8485100
+        },
+        {
+          "selection_id": 158,
+          "row_id": 9190100
+        },
+        {
+          "selection_id": 159,
+          "row_id": 9430100
+        },
+        {
+          "selection_id": 160,
+          "row_id": 9431100
+        },
+        {
+          "selection_id": 161,
+          "row_id": 9360100
+        },
+        {
+          "selection_id": 162,
+          "row_id": 10050100
+        },
+        {
+          "selection_id": 163,
+          "row_id": 10051100
+        },
+        {
+          "selection_id": 164,
+          "row_id": 10030100
+        },
+        {
+          "selection_id": 165,
+          "row_id": 9590100
+        },
+        {
+          "selection_id": 166,
+          "row_id": 9600100
+        },
+        {
+          "selection_id": 167,
+          "row_id": 9310100
+        },
+        {
+          "selection_id": 168,
+          "row_id": 9630100
+        },
+        {
+          "selection_id": 169,
+          "row_id": 8690100
+        },
+        {
+          "selection_id": 170,
+          "row_id": 8691100
+        },
+        {
+          "selection_id": 171,
+          "row_id": 8390100
+        },
+        {
+          "selection_id": 172,
+          "row_id": 8710100
+        },
+        {
+          "selection_id": 173,
+          "row_id": 8711100
+        },
+        {
+          "selection_id": 174,
+          "row_id": 8750100
+        },
+        {
+          "selection_id": 175,
+          "row_id": 8751100
+        },
+        {
+          "selection_id": 176,
+          "row_id": 8755100
+        },
+        {
+          "selection_id": 177,
+          "row_id": 8756100
+        },
+        {
+          "selection_id": 178,
+          "row_id": 9735100
+        },
+        {
+          "selection_id": 179,
+          "row_id": 8486100
+        },
+        {
+          "selection_id": 180,
+          "row_id": 8880100
+        },
+        {
+          "selection_id": 181,
+          "row_id": 8490100
+        },
+        {
+          "selection_id": 182,
+          "row_id": 9530100
+        },
+        {
+          "selection_id": 183,
+          "row_id": 8680100
+        },
+        {
+          "selection_id": 184,
+          "row_id": 8681100
+        },
+        {
+          "selection_id": 185,
+          "row_id": 8130100
+        },
+        {
+          "selection_id": 186,
+          "row_id": 8131100
+        },
+        {
+          "selection_id": 187,
+          "row_id": 8140100
+        },
+        {
+          "selection_id": 188,
+          "row_id": 8141100
+        },
+        {
+          "selection_id": 189,
+          "row_id": 8430100
+        },
+        {
+          "selection_id": 190,
+          "row_id": 8431100
+        },
+        {
+          "selection_id": 191,
+          "row_id": 8410100
+        },
+        {
+          "selection_id": 192,
+          "row_id": 8245100
+        },
+        {
+          "selection_id": 193,
+          "row_id": 8241100
+        },
+        {
+          "selection_id": 194,
+          "row_id": 9050100
+        },
+        {
+          "selection_id": 195,
+          "row_id": 9010100
+        },
+        {
+          "selection_id": 196,
+          "row_id": 9011100
+        },
+        {
+          "selection_id": 197,
+          "row_id": 8230100
+        },
+        {
+          "selection_id": 198,
+          "row_id": 8231100
+        },
+        {
+          "selection_id": 199,
+          "row_id": 8350100
+        },
+        {
+          "selection_id": 200,
+          "row_id": 8351100
+        },
+        {
+          "selection_id": 201,
+          "row_id": 9830100
+        },
+        {
+          "selection_id": 202,
+          "row_id": 8450100
+        },
+        {
+          "selection_id": 203,
+          "row_id": 9160100
+        },
+        {
+          "selection_id": 204,
+          "row_id": 9420100
+        },
+        {
+          "selection_id": 205,
+          "row_id": 9421100
+        },
+        {
+          "selection_id": 206,
+          "row_id": 9350100
+        },
+        {
+          "selection_id": 207,
+          "row_id": 10090100
+        },
+        {
+          "selection_id": 208,
+          "row_id": 8190100
+        },
+        {
+          "selection_id": 209,
+          "row_id": 8191100
+        },
+        {
+          "selection_id": 210,
+          "row_id": 8775100
+        },
+        {
+          "selection_id": 211,
+          "row_id": 8776100
+        },
+        {
+          "selection_id": 212,
+          "row_id": 8740100
+        },
+        {
+          "selection_id": 213,
+          "row_id": 8741100
+        },
+        {
+          "selection_id": 214,
+          "row_id": 8310100
+        },
+        {
+          "selection_id": 215,
+          "row_id": 8530100
+        },
+        {
+          "selection_id": 216,
+          "row_id": 8940100
+        },
+        {
+          "selection_id": 217,
+          "row_id": 8790100
+        },
+        {
+          "selection_id": 218,
+          "row_id": 8010100
+        },
+        {
+          "selection_id": 219,
+          "row_id": 8120100
+        },
+        {
+          "selection_id": 220,
+          "row_id": 8121100
+        },
+        {
+          "selection_id": 221,
+          "row_id": 9480100
+        },
+        {
+          "selection_id": 222,
+          "row_id": 10130100
+        },
+        {
+          "selection_id": 223,
+          "row_id": 8765100
+        },
+        {
+          "selection_id": 224,
+          "row_id": 9200100
+        },
+        {
+          "selection_id": 225,
+          "row_id": 9201100
+        },
+        {
+          "selection_id": 226,
+          "row_id": 8170100
+        },
+        {
+          "selection_id": 227,
+          "row_id": 8171100
+        },
+        {
+          "selection_id": 228,
+          "row_id": 9750100
+        },
+        {
+          "selection_id": 229,
+          "row_id": 9751100
+        },
+        {
+          "selection_id": 230,
+          "row_id": 9210100
+        },
+        {
+          "selection_id": 231,
+          "row_id": 8420100
+        },
+        {
+          "selection_id": 232,
+          "row_id": 8421100
+        },
+        {
+          "selection_id": 233,
+          "row_id": 8730100
+        },
+        {
+          "selection_id": 234,
+          "row_id": 8731100
+        },
+        {
+          "selection_id": 235,
+          "row_id": 8546100
+        },
+        {
+          "selection_id": 236,
+          "row_id": 9320100
+        },
+        {
+          "selection_id": 237,
+          "row_id": 8220100
+        },
+        {
+          "selection_id": 238,
+          "row_id": 8221100
+        },
+        {
+          "selection_id": 239,
+          "row_id": 8531100
+        },
+        {
+          "selection_id": 240,
+          "row_id": 8280100
+        },
+        {
+          "selection_id": 241,
+          "row_id": 8281100
+        },
+        {
+          "selection_id": 242,
+          "row_id": 9710100
+        },
+        {
+          "selection_id": 243,
+          "row_id": 8660100
+        },
+        {
+          "selection_id": 244,
+          "row_id": 8661100
+        },
+        {
+          "selection_id": 245,
+          "row_id": 8930100
+        },
+        {
+          "selection_id": 246,
+          "row_id": 8300100
+        },
+        {
+          "selection_id": 247,
+          "row_id": 8301100
+        },
+        {
+          "selection_id": 248,
+          "row_id": 8365100
+        },
+        {
+          "selection_id": 249,
+          "row_id": 10110100
+        },
+        {
+          "selection_id": 250,
+          "row_id": 10111100
+        },
+        {
+          "selection_id": 251,
+          "row_id": 9260100
+        }
+      ]
+    },
+    {
+      "slot": "arms",
+      "entries": [
+        {
+          "selection_id": 1,
+          "row_id": 8160200
+        },
+        {
+          "selection_id": 2,
+          "row_id": 8210200
+        },
+        {
+          "selection_id": 3,
+          "row_id": 9800200
+        },
+        {
+          "selection_id": 4,
+          "row_id": 10020200
+        },
+        {
+          "selection_id": 5,
+          "row_id": 8250200
+        },
+        {
+          "selection_id": 6,
+          "row_id": 9125200
+        },
+        {
+          "selection_id": 7,
+          "row_id": 8450200
+        },
+        {
+          "selection_id": 8,
+          "row_id": 8650200
+        },
+        {
+          "selection_id": 9,
+          "row_id": 8520200
+        },
+        {
+          "selection_id": 10,
+          "row_id": 8330200
+        },
+        {
+          "selection_id": 11,
+          "row_id": 8610200
+        },
+        {
+          "selection_id": 12,
+          "row_id": 10060200
+        },
+        {
+          "selection_id": 13,
+          "row_id": 8825200
+        },
+        {
+          "selection_id": 14,
+          "row_id": 8600200
+        },
+        {
+          "selection_id": 15,
+          "row_id": 8850200
+        },
+        {
+          "selection_id": 16,
+          "row_id": 8485200
+        },
+        {
+          "selection_id": 17,
+          "row_id": 8700200
+        },
+        {
+          "selection_id": 18,
+          "row_id": 9790200
+        },
+        {
+          "selection_id": 19,
+          "row_id": 8320200
+        },
+        {
+          "selection_id": 20,
+          "row_id": 8670200
+        },
+        {
+          "selection_id": 21,
+          "row_id": 8180200
+        },
+        {
+          "selection_id": 22,
+          "row_id": 8500200
+        },
+        {
+          "selection_id": 23,
+          "row_id": 8540200
+        },
+        {
+          "selection_id": 24,
+          "row_id": 8380200
+        },
+        {
+          "selection_id": 25,
+          "row_id": 8810200
+        },
+        {
+          "selection_id": 26,
+          "row_id": 10070200
+        },
+        {
+          "selection_id": 27,
+          "row_id": 8400200
+        },
+        {
+          "selection_id": 28,
+          "row_id": 9110200
+        },
+        {
+          "selection_id": 29,
+          "row_id": 9400200
+        },
+        {
+          "selection_id": 30,
+          "row_id": 9760200
+        },
+        {
+          "selection_id": 31,
+          "row_id": 10010200
+        },
+        {
+          "selection_id": 32,
+          "row_id": 9080200
+        },
+        {
+          "selection_id": 33,
+          "row_id": 10086200
+        },
+        {
+          "selection_id": 34,
+          "row_id": 8100200
+        },
+        {
+          "selection_id": 35,
+          "row_id": 9700200
+        },
+        {
+          "selection_id": 36,
+          "row_id": 8460200
+        },
+        {
+          "selection_id": 37,
+          "row_id": 9000200
+        },
+        {
+          "selection_id": 38,
+          "row_id": 8510200
+        },
+        {
+          "selection_id": 39,
+          "row_id": 8640200
+        },
+        {
+          "selection_id": 40,
+          "row_id": 8470200
+        },
+        {
+          "selection_id": 41,
+          "row_id": 10100200
+        },
+        {
+          "selection_id": 42,
+          "row_id": 8820200
+        },
+        {
+          "selection_id": 43,
+          "row_id": 8830200
+        },
+        {
+          "selection_id": 44,
+          "row_id": 9450200
+        },
+        {
+          "selection_id": 45,
+          "row_id": 9810200
+        },
+        {
+          "selection_id": 46,
+          "row_id": 10000200
+        },
+        {
+          "selection_id": 47,
+          "row_id": 9780200
+        },
+        {
+          "selection_id": 48,
+          "row_id": 9820200
+        },
+        {
+          "selection_id": 49,
+          "row_id": 9380200
+        },
+        {
+          "selection_id": 50,
+          "row_id": 9390200
+        },
+        {
+          "selection_id": 51,
+          "row_id": 9320200
+        },
+        {
+          "selection_id": 52,
+          "row_id": 9060200
+        },
+        {
+          "selection_id": 53,
+          "row_id": 9070200
+        },
+        {
+          "selection_id": 54,
+          "row_id": 9230200
+        },
+        {
+          "selection_id": 55,
+          "row_id": 9600200
+        },
+        {
+          "selection_id": 56,
+          "row_id": 10040200
+        },
+        {
+          "selection_id": 57,
+          "row_id": 8800200
+        },
+        {
+          "selection_id": 58,
+          "row_id": 9370200
+        },
+        {
+          "selection_id": 59,
+          "row_id": 9440200
+        },
+        {
+          "selection_id": 60,
+          "row_id": 9770200
+        },
+        {
+          "selection_id": 61,
+          "row_id": 9505200
+        },
+        {
+          "selection_id": 62,
+          "row_id": 10080200
+        },
+        {
+          "selection_id": 63,
+          "row_id": 8270200
+        },
+        {
+          "selection_id": 64,
+          "row_id": 9850200
+        },
+        {
+          "selection_id": 65,
+          "row_id": 8010200
+        },
+        {
+          "selection_id": 66,
+          "row_id": 9720200
+        },
+        {
+          "selection_id": 67,
+          "row_id": 8840200
+        },
+        {
+          "selection_id": 68,
+          "row_id": 8570200
+        },
+        {
+          "selection_id": 69,
+          "row_id": 8360200
+        },
+        {
+          "selection_id": 70,
+          "row_id": 9860200
+        },
+        {
+          "selection_id": 71,
+          "row_id": 8560200
+        },
+        {
+          "selection_id": 72,
+          "row_id": 9410200
+        },
+        {
+          "selection_id": 73,
+          "row_id": 9340200
+        },
+        {
+          "selection_id": 74,
+          "row_id": 8260200
+        },
+        {
+          "selection_id": 75,
+          "row_id": 9120200
+        },
+        {
+          "selection_id": 76,
+          "row_id": 8630200
+        },
+        {
+          "selection_id": 77,
+          "row_id": 8720200
+        },
+        {
+          "selection_id": 78,
+          "row_id": 8620200
+        },
+        {
+          "selection_id": 79,
+          "row_id": 9360200
+        },
+        {
+          "selection_id": 80,
+          "row_id": 9430200
+        },
+        {
+          "selection_id": 81,
+          "row_id": 10050200
+        },
+        {
+          "selection_id": 82,
+          "row_id": 10030200
+        },
+        {
+          "selection_id": 83,
+          "row_id": 9590200
+        },
+        {
+          "selection_id": 84,
+          "row_id": 9310200
+        },
+        {
+          "selection_id": 85,
+          "row_id": 8690200
+        },
+        {
+          "selection_id": 86,
+          "row_id": 8390200
+        },
+        {
+          "selection_id": 87,
+          "row_id": 8750200
+        },
+        {
+          "selection_id": 88,
+          "row_id": 9730200
+        },
+        {
+          "selection_id": 89,
+          "row_id": 8490200
+        },
+        {
+          "selection_id": 90,
+          "row_id": 9530200
+        },
+        {
+          "selection_id": 91,
+          "row_id": 8130200
+        },
+        {
+          "selection_id": 92,
+          "row_id": 8430200
+        },
+        {
+          "selection_id": 93,
+          "row_id": 9050200
+        },
+        {
+          "selection_id": 94,
+          "row_id": 9350200
+        },
+        {
+          "selection_id": 95,
+          "row_id": 9010200
+        },
+        {
+          "selection_id": 96,
+          "row_id": 8230200
+        },
+        {
+          "selection_id": 97,
+          "row_id": 8350200
+        },
+        {
+          "selection_id": 98,
+          "row_id": 9830200
+        },
+        {
+          "selection_id": 99,
+          "row_id": 9330200
+        },
+        {
+          "selection_id": 100,
+          "row_id": 9420200
+        },
+        {
+          "selection_id": 101,
+          "row_id": 10090200
+        },
+        {
+          "selection_id": 102,
+          "row_id": 8190200
+        },
+        {
+          "selection_id": 103,
+          "row_id": 8740200
+        },
+        {
+          "selection_id": 104,
+          "row_id": 8310200
+        },
+        {
+          "selection_id": 105,
+          "row_id": 8120200
+        },
+        {
+          "selection_id": 106,
+          "row_id": 10130200
+        },
+        {
+          "selection_id": 107,
+          "row_id": 9160200
+        },
+        {
+          "selection_id": 108,
+          "row_id": 8170200
+        },
+        {
+          "selection_id": 109,
+          "row_id": 9750200
+        },
+        {
+          "selection_id": 110,
+          "row_id": 8140200
+        },
+        {
+          "selection_id": 111,
+          "row_id": 9210200
+        },
+        {
+          "selection_id": 112,
+          "row_id": 8420200
+        },
+        {
+          "selection_id": 113,
+          "row_id": 8730200
+        },
+        {
+          "selection_id": 114,
+          "row_id": 8220200
+        },
+        {
+          "selection_id": 115,
+          "row_id": 8280200
+        },
+        {
+          "selection_id": 116,
+          "row_id": 9710200
+        },
+        {
+          "selection_id": 117,
+          "row_id": 8660200
+        },
+        {
+          "selection_id": 118,
+          "row_id": 8930200
+        },
+        {
+          "selection_id": 119,
+          "row_id": 8300200
+        },
+        {
+          "selection_id": 120,
+          "row_id": 8290200
+        },
+        {
+          "selection_id": 121,
+          "row_id": 8365200
+        },
+        {
+          "selection_id": 122,
+          "row_id": 10110200
+        },
+        {
+          "selection_id": 123,
+          "row_id": 9260200
+        }
+      ]
+    },
+    {
+      "slot": "legs",
+      "entries": [
+        {
+          "selection_id": 1,
+          "row_id": 8160300
+        },
+        {
+          "selection_id": 2,
+          "row_id": 8210300
+        },
+        {
+          "selection_id": 3,
+          "row_id": 9800300
+        },
+        {
+          "selection_id": 4,
+          "row_id": 8860300
+        },
+        {
+          "selection_id": 5,
+          "row_id": 10020300
+        },
+        {
+          "selection_id": 6,
+          "row_id": 8250300
+        },
+        {
+          "selection_id": 7,
+          "row_id": 8450300
+        },
+        {
+          "selection_id": 8,
+          "row_id": 8650300
+        },
+        {
+          "selection_id": 9,
+          "row_id": 8520300
+        },
+        {
+          "selection_id": 10,
+          "row_id": 8330300
+        },
+        {
+          "selection_id": 11,
+          "row_id": 8610300
+        },
+        {
+          "selection_id": 12,
+          "row_id": 10060300
+        },
+        {
+          "selection_id": 13,
+          "row_id": 8825300
+        },
+        {
+          "selection_id": 14,
+          "row_id": 8600300
+        },
+        {
+          "selection_id": 15,
+          "row_id": 8850300
+        },
+        {
+          "selection_id": 16,
+          "row_id": 8700300
+        },
+        {
+          "selection_id": 17,
+          "row_id": 8320300
+        },
+        {
+          "selection_id": 18,
+          "row_id": 8670300
+        },
+        {
+          "selection_id": 19,
+          "row_id": 8180300
+        },
+        {
+          "selection_id": 20,
+          "row_id": 8500300
+        },
+        {
+          "selection_id": 21,
+          "row_id": 8540300
+        },
+        {
+          "selection_id": 22,
+          "row_id": 8380300
+        },
+        {
+          "selection_id": 23,
+          "row_id": 8810300
+        },
+        {
+          "selection_id": 24,
+          "row_id": 8200300
+        },
+        {
+          "selection_id": 25,
+          "row_id": 10070300
+        },
+        {
+          "selection_id": 26,
+          "row_id": 9140300
+        },
+        {
+          "selection_id": 27,
+          "row_id": 8400300
+        },
+        {
+          "selection_id": 28,
+          "row_id": 8480300
+        },
+        {
+          "selection_id": 29,
+          "row_id": 9110300
+        },
+        {
+          "selection_id": 30,
+          "row_id": 9400300
+        },
+        {
+          "selection_id": 31,
+          "row_id": 9760300
+        },
+        {
+          "selection_id": 32,
+          "row_id": 10010300
+        },
+        {
+          "selection_id": 33,
+          "row_id": 8590300
+        },
+        {
+          "selection_id": 34,
+          "row_id": 9080300
+        },
+        {
+          "selection_id": 35,
+          "row_id": 10086300
+        },
+        {
+          "selection_id": 36,
+          "row_id": 8100300
+        },
+        {
+          "selection_id": 37,
+          "row_id": 9700300
+        },
+        {
+          "selection_id": 38,
+          "row_id": 8770300
+        },
+        {
+          "selection_id": 39,
+          "row_id": 8460300
+        },
+        {
+          "selection_id": 40,
+          "row_id": 9000300
+        },
+        {
+          "selection_id": 41,
+          "row_id": 8510300
+        },
+        {
+          "selection_id": 42,
+          "row_id": 8640300
+        },
+        {
+          "selection_id": 43,
+          "row_id": 8425300
+        },
+        {
+          "selection_id": 44,
+          "row_id": 8470300
+        },
+        {
+          "selection_id": 45,
+          "row_id": 10100300
+        },
+        {
+          "selection_id": 46,
+          "row_id": 8820300
+        },
+        {
+          "selection_id": 47,
+          "row_id": 8830300
+        },
+        {
+          "selection_id": 48,
+          "row_id": 9450300
+        },
+        {
+          "selection_id": 49,
+          "row_id": 9810300
+        },
+        {
+          "selection_id": 50,
+          "row_id": 8760300
+        },
+        {
+          "selection_id": 51,
+          "row_id": 10000300
+        },
+        {
+          "selection_id": 52,
+          "row_id": 9380300
+        },
+        {
+          "selection_id": 53,
+          "row_id": 9390300
+        },
+        {
+          "selection_id": 54,
+          "row_id": 9320300
+        },
+        {
+          "selection_id": 55,
+          "row_id": 9060300
+        },
+        {
+          "selection_id": 56,
+          "row_id": 9070300
+        },
+        {
+          "selection_id": 57,
+          "row_id": 9230300
+        },
+        {
+          "selection_id": 58,
+          "row_id": 10040300
+        },
+        {
+          "selection_id": 59,
+          "row_id": 9780300
+        },
+        {
+          "selection_id": 60,
+          "row_id": 9820300
+        },
+        {
+          "selection_id": 61,
+          "row_id": 8800300
+        },
+        {
+          "selection_id": 62,
+          "row_id": 9370300
+        },
+        {
+          "selection_id": 63,
+          "row_id": 9440300
+        },
+        {
+          "selection_id": 64,
+          "row_id": 9770300
+        },
+        {
+          "selection_id": 65,
+          "row_id": 10080300
+        },
+        {
+          "selection_id": 66,
+          "row_id": 8270300
+        },
+        {
+          "selection_id": 67,
+          "row_id": 9850300
+        },
+        {
+          "selection_id": 68,
+          "row_id": 9720300
+        },
+        {
+          "selection_id": 69,
+          "row_id": 8840300
+        },
+        {
+          "selection_id": 70,
+          "row_id": 8570300
+        },
+        {
+          "selection_id": 71,
+          "row_id": 8360300
+        },
+        {
+          "selection_id": 72,
+          "row_id": 8560300
+        },
+        {
+          "selection_id": 73,
+          "row_id": 9860300
+        },
+        {
+          "selection_id": 74,
+          "row_id": 8010300
+        },
+        {
+          "selection_id": 75,
+          "row_id": 9410300
+        },
+        {
+          "selection_id": 76,
+          "row_id": 9340300
+        },
+        {
+          "selection_id": 77,
+          "row_id": 8260300
+        },
+        {
+          "selection_id": 78,
+          "row_id": 8630300
+        },
+        {
+          "selection_id": 79,
+          "row_id": 8720300
+        },
+        {
+          "selection_id": 80,
+          "row_id": 8620300
+        },
+        {
+          "selection_id": 81,
+          "row_id": 9360300
+        },
+        {
+          "selection_id": 82,
+          "row_id": 9430300
+        },
+        {
+          "selection_id": 83,
+          "row_id": 10050300
+        },
+        {
+          "selection_id": 84,
+          "row_id": 10030300
+        },
+        {
+          "selection_id": 85,
+          "row_id": 9590300
+        },
+        {
+          "selection_id": 86,
+          "row_id": 9310300
+        },
+        {
+          "selection_id": 87,
+          "row_id": 8690300
+        },
+        {
+          "selection_id": 88,
+          "row_id": 8390300
+        },
+        {
+          "selection_id": 89,
+          "row_id": 8710300
+        },
+        {
+          "selection_id": 90,
+          "row_id": 8750300
+        },
+        {
+          "selection_id": 91,
+          "row_id": 9730300
+        },
+        {
+          "selection_id": 92,
+          "row_id": 8880300
+        },
+        {
+          "selection_id": 93,
+          "row_id": 9120300
+        },
+        {
+          "selection_id": 94,
+          "row_id": 8490300
+        },
+        {
+          "selection_id": 95,
+          "row_id": 9530300
+        },
+        {
+          "selection_id": 96,
+          "row_id": 8680300
+        },
+        {
+          "selection_id": 97,
+          "row_id": 8130300
+        },
+        {
+          "selection_id": 98,
+          "row_id": 8430300
+        },
+        {
+          "selection_id": 99,
+          "row_id": 8410300
+        },
+        {
+          "selection_id": 100,
+          "row_id": 8240300
+        },
+        {
+          "selection_id": 101,
+          "row_id": 9050300
+        },
+        {
+          "selection_id": 102,
+          "row_id": 9350300
+        },
+        {
+          "selection_id": 103,
+          "row_id": 9010300
+        },
+        {
+          "selection_id": 104,
+          "row_id": 8230300
+        },
+        {
+          "selection_id": 105,
+          "row_id": 8350300
+        },
+        {
+          "selection_id": 106,
+          "row_id": 9830300
+        },
+        {
+          "selection_id": 107,
+          "row_id": 9330300
+        },
+        {
+          "selection_id": 108,
+          "row_id": 9420300
+        },
+        {
+          "selection_id": 109,
+          "row_id": 10090300
+        },
+        {
+          "selection_id": 110,
+          "row_id": 8190300
+        },
+        {
+          "selection_id": 111,
+          "row_id": 8775300
+        },
+        {
+          "selection_id": 112,
+          "row_id": 8740300
+        },
+        {
+          "selection_id": 113,
+          "row_id": 8310300
+        },
+        {
+          "selection_id": 114,
+          "row_id": 8940300
+        },
+        {
+          "selection_id": 115,
+          "row_id": 8790300
+        },
+        {
+          "selection_id": 116,
+          "row_id": 8120300
+        },
+        {
+          "selection_id": 117,
+          "row_id": 10130300
+        },
+        {
+          "selection_id": 118,
+          "row_id": 8765300
+        },
+        {
+          "selection_id": 119,
+          "row_id": 9200300
+        },
+        {
+          "selection_id": 120,
+          "row_id": 9790300
+        },
+        {
+          "selection_id": 121,
+          "row_id": 9160300
+        },
+        {
+          "selection_id": 122,
+          "row_id": 8170300
+        },
+        {
+          "selection_id": 123,
+          "row_id": 9750300
+        },
+        {
+          "selection_id": 124,
+          "row_id": 9210300
+        },
+        {
+          "selection_id": 125,
+          "row_id": 8140300
+        },
+        {
+          "selection_id": 126,
+          "row_id": 8420300
+        },
+        {
+          "selection_id": 127,
+          "row_id": 8730300
+        },
+        {
+          "selection_id": 128,
+          "row_id": 8220300
+        },
+        {
+          "selection_id": 129,
+          "row_id": 8280300
+        },
+        {
+          "selection_id": 130,
+          "row_id": 9710300
+        },
+        {
+          "selection_id": 131,
+          "row_id": 8660300
+        },
+        {
+          "selection_id": 132,
+          "row_id": 8930300
+        },
+        {
+          "selection_id": 133,
+          "row_id": 8300300
+        },
+        {
+          "selection_id": 134,
+          "row_id": 8290300
+        },
+        {
+          "selection_id": 135,
+          "row_id": 8365300
+        },
+        {
+          "selection_id": 136,
+          "row_id": 10110300
+        },
+        {
+          "selection_id": 137,
+          "row_id": 9260300
+        }
+      ]
+    }
+  ],
+  "starting_weapons": [
+    {
+      "selection_id": 1,
+      "row_id": 1000000
+    },
+    {
+      "selection_id": 2,
+      "row_id": 1020000
+    },
+    {
+      "selection_id": 3,
+      "row_id": 1090000
+    },
+    {
+      "selection_id": 4,
+      "row_id": 2000000
+    },
+    {
+      "selection_id": 5,
+      "row_id": 2010000
+    },
+    {
+      "selection_id": 6,
+      "row_id": 2020000
+    },
+    {
+      "selection_id": 7,
+      "row_id": 2050000
+    },
+    {
+      "selection_id": 8,
+      "row_id": 2230000
+    },
+    {
+      "selection_id": 9,
+      "row_id": 3000000
+    },
+    {
+      "selection_id": 10,
+      "row_id": 3020000
+    },
+    {
+      "selection_id": 11,
+      "row_id": 3030000
+    },
+    {
+      "selection_id": 12,
+      "row_id": 4000000
+    },
+    {
+      "selection_id": 13,
+      "row_id": 4040000
+    },
+    {
+      "selection_id": 14,
+      "row_id": 7000000
+    },
+    {
+      "selection_id": 15,
+      "row_id": 7020000
+    },
+    {
+      "selection_id": 16,
+      "row_id": 7040000
+    },
+    {
+      "selection_id": 17,
+      "row_id": 7140000
+    },
+    {
+      "selection_id": 18,
+      "row_id": 8020000
+    },
+    {
+      "selection_id": 19,
+      "row_id": 9000000
+    },
+    {
+      "selection_id": 20,
+      "row_id": 10000000
+    },
+    {
+      "selection_id": 21,
+      "row_id": 5000000
+    },
+    {
+      "selection_id": 22,
+      "row_id": 5020000
+    },
+    {
+      "selection_id": 23,
+      "row_id": 5060000
+    },
+    {
+      "selection_id": 24,
+      "row_id": 6020000
+    },
+    {
+      "selection_id": 25,
+      "row_id": 14000000
+    },
+    {
+      "selection_id": 26,
+      "row_id": 14010000
+    },
+    {
+      "selection_id": 27,
+      "row_id": 14020000
+    },
+    {
+      "selection_id": 28,
+      "row_id": 14030000
+    },
+    {
+      "selection_id": 29,
+      "row_id": 15000000
+    },
+    {
+      "selection_id": 30,
+      "row_id": 15030000
+    },
+    {
+      "selection_id": 31,
+      "row_id": 15050000
+    },
+    {
+      "selection_id": 32,
+      "row_id": 11000000
+    },
+    {
+      "selection_id": 33,
+      "row_id": 11010000
+    },
+    {
+      "selection_id": 34,
+      "row_id": 11030000
+    },
+    {
+      "selection_id": 35,
+      "row_id": 11140000
+    },
+    {
+      "selection_id": 36,
+      "row_id": 12000000
+    },
+    {
+      "selection_id": 37,
+      "row_id": 12060000
+    },
+    {
+      "selection_id": 38,
+      "row_id": 12080000
+    },
+    {
+      "selection_id": 39,
+      "row_id": 12140000
+    },
+    {
+      "selection_id": 40,
+      "row_id": 13010000
+    },
+    {
+      "selection_id": 41,
+      "row_id": 16000000
+    },
+    {
+      "selection_id": 42,
+      "row_id": 16010000
+    },
+    {
+      "selection_id": 43,
+      "row_id": 16150000
+    },
+    {
+      "selection_id": 44,
+      "row_id": 17060000
+    },
+    {
+      "selection_id": 45,
+      "row_id": 18000000
+    },
+    {
+      "selection_id": 46,
+      "row_id": 18020000
+    },
+    {
+      "selection_id": 47,
+      "row_id": 18030000
+    },
+    {
+      "selection_id": 48,
+      "row_id": 18070000
+    },
+    {
+      "selection_id": 49,
+      "row_id": 18090000
+    },
+    {
+      "selection_id": 50,
+      "row_id": 18130000
+    },
+    {
+      "selection_id": 51,
+      "row_id": 19000000
+    },
+    {
+      "selection_id": 52,
+      "row_id": 21000000
+    },
+    {
+      "selection_id": 53,
+      "row_id": 21100000
+    },
+    {
+      "selection_id": 54,
+      "row_id": 22000000
+    },
+    {
+      "selection_id": 55,
+      "row_id": 20000000
+    },
+    {
+      "selection_id": 56,
+      "row_id": 23040000
+    },
+    {
+      "selection_id": 57,
+      "row_id": 40000000
+    },
+    {
+      "selection_id": 58,
+      "row_id": 40010000
+    },
+    {
+      "selection_id": 59,
+      "row_id": 41000000
+    },
+    {
+      "selection_id": 60,
+      "row_id": 42040000
+    },
+    {
+      "selection_id": 61,
+      "row_id": 43000000
+    },
+    {
+      "selection_id": 62,
+      "row_id": 43020000
+    },
+    {
+      "selection_id": 63,
+      "row_id": 43030000
+    },
+    {
+      "selection_id": 64,
+      "row_id": 43080000
+    },
+    {
+      "selection_id": 65,
+      "row_id": 33000000
+    },
+    {
+      "selection_id": 66,
+      "row_id": 33060000
+    },
+    {
+      "selection_id": 67,
+      "row_id": 33120000
+    },
+    {
+      "selection_id": 68,
+      "row_id": 33130000
+    },
+    {
+      "selection_id": 69,
+      "row_id": 33200000
+    },
+    {
+      "selection_id": 70,
+      "row_id": 34000000
+    },
+    {
+      "selection_id": 71,
+      "row_id": 30000000
+    },
+    {
+      "selection_id": 72,
+      "row_id": 30030000
+    },
+    {
+      "selection_id": 73,
+      "row_id": 30040000
+    },
+    {
+      "selection_id": 74,
+      "row_id": 30070000
+    },
+    {
+      "selection_id": 75,
+      "row_id": 30080000
+    },
+    {
+      "selection_id": 76,
+      "row_id": 30090000
+    },
+    {
+      "selection_id": 77,
+      "row_id": 30100000
+    },
+    {
+      "selection_id": 78,
+      "row_id": 31010000
+    },
+    {
+      "selection_id": 79,
+      "row_id": 31020000
+    },
+    {
+      "selection_id": 80,
+      "row_id": 31070000
+    },
+    {
+      "selection_id": 81,
+      "row_id": 31240000
+    },
+    {
+      "selection_id": 82,
+      "row_id": 31250000
+    },
+    {
+      "selection_id": 83,
+      "row_id": 31260000
+    },
+    {
+      "selection_id": 84,
+      "row_id": 31270000
+    },
+    {
+      "selection_id": 85,
+      "row_id": 31280000
+    },
+    {
+      "selection_id": 86,
+      "row_id": 31290000
+    },
+    {
+      "selection_id": 87,
+      "row_id": 31300000
+    },
+    {
+      "selection_id": 88,
+      "row_id": 31310000
+    },
+    {
+      "selection_id": 89,
+      "row_id": 31320000
+    },
+    {
+      "selection_id": 90,
+      "row_id": 31330000
+    },
+    {
+      "selection_id": 91,
+      "row_id": 32000000
+    },
+    {
+      "selection_id": 92,
+      "row_id": 32190000
+    },
+    {
+      "selection_id": 93,
+      "row_id": 32200000
+    },
+    {
+      "selection_id": 94,
+      "row_id": 32210000
+    },
+    {
+      "selection_id": 95,
+      "row_id": 32290000
+    },
+    {
+      "selection_id": 96,
+      "row_id": 32300000
+    },
+    {
+      "selection_id": 97,
+      "row_id": 24000000
+    },
+    {
+      "selection_id": 98,
+      "row_id": 24060000
+    }
+  ],
+  "source_table_sha256": {
+    "armor": "e4e274f8b1909618156891592b23c94b1a56e96664434fcbad76242d05e59b16",
+    "loadout": "8d3b9e2a014c2f227b3f00b60807b933f00eb7d3a35f0b0a7d8661e74831fea1"
+  }
+}

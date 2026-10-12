@@ -1,0 +1,71 @@
+[CmdletBinding()]
+param([switch]$CheckOnly,[string]$EldenRing,[string]$Nightreign)
+$ErrorActionPreference='Stop'
+Import-Module (Join-Path $PSScriptRoot 'Installer.Core.psm1') -Force
+$release=Split-Path $PSScriptRoot -Parent
+function Release-Ready {
+    $marker=Join-Path $release 'release-ready.json';$manifest=Join-Path $release 'payload-manifest.json'
+    if(-not(Test-Path -LiteralPath $marker -PathType Leaf) -or -not(Test-Path -LiteralPath $manifest -PathType Leaf)){return $false}
+    $ready=Get-Content -LiteralPath $marker -Raw|ConvertFrom-Json
+    return $ready.status -eq 'verified' -and $ready.manifestSha256 -eq (Get-FileHash -LiteralPath $manifest).Hash.ToLowerInvariant()
+}
+function Check-Prerequisites([string]$ER,[string]$NR){
+    $script:preflightPassed=$false
+    try{$null=Test-SupportedGames $ER $NR (Join-Path $PSScriptRoot 'supported-games.json');$script:preflightPassed=$true;'Supported game files found.'}
+    catch{$_.Exception.Message}
+    'Developed with Shadow of the Erdtree installed. Base-only installations and Tarnished DLC items/weapons are untested. Offline single-player; co-op untested.'
+    if(-not(Release-Ready)){'This candidate has not passed final release validation. Installation remains disabled.'}
+}
+if($CheckOnly){Check-Prerequisites $EldenRing $Nightreign;if($script:preflightPassed){exit 0}else{exit 1}}
+Add-Type -AssemblyName System.Windows.Forms
+Add-Type -AssemblyName System.Drawing
+[Windows.Forms.Application]::EnableVisualStyles()
+$form=[Windows.Forms.Form]::new();$form.Text='Tarnished setup';$form.ClientSize=[Drawing.Size]::new(740,570)
+$form.StartPosition='CenterScreen';$form.FormBorderStyle='FixedDialog';$form.MaximizeBox=$false;$form.Font=[Drawing.Font]::new('Segoe UI',10)
+$intro=[Windows.Forms.Label]::new();$intro.Text='Install Tarnished from your own game files. Games, saves and existing installations are preserved.';$intro.SetBounds(20,15,700,48);$form.Controls.Add($intro)
+$boxes=@()
+$defaultDestination=Join-Path ([Environment]::GetFolderPath('LocalApplicationData')) 'Tarnished'
+foreach($i in 0..2){
+    $caption=[Windows.Forms.Label]::new();$caption.Text=@('Elden Ring Game folder','Nightreign Game folder','New mod installation folder')[$i];$caption.SetBounds(20,(70+$i*72),620,24)
+    $box=[Windows.Forms.TextBox]::new();$box.Text=@($EldenRing,$Nightreign,$defaultDestination)[$i];$box.SetBounds(20,(95+$i*72),590,28)
+    $browse=[Windows.Forms.Button]::new();$browse.Text='Browse';$browse.SetBounds(620,(93+$i*72),100,30);$browse.Tag=$box
+    if($i -eq 2){$browse.Name='DestinationParent'}
+    $browse.Add_Click({
+        $dialog=[Windows.Forms.FolderBrowserDialog]::new();$dialog.ShowNewFolderButton=$false
+        $dialog.Description=if($this.Name -eq 'DestinationParent'){'Choose the parent folder for a new Tarnished installation'}else{'Choose the game folder'}
+        if($dialog.ShowDialog() -eq 'OK'){
+            $this.Tag.Text=if($this.Name -eq 'DestinationParent'){Join-Path $dialog.SelectedPath 'Tarnished'}else{$dialog.SelectedPath}
+        }
+        $dialog.Dispose()
+    })
+    $form.Controls.AddRange(@($caption,$box,$browse));$boxes+=$box
+}
+$output=[Windows.Forms.TextBox]::new();$output.Multiline=$true;$output.ReadOnly=$true;$output.ScrollBars='Vertical';$output.SetBounds(20,300,700,210)
+$output.Text='Select your original game folders and a new mod folder. Setup needs approximately 9 GiB free while generating the installation.'
+$check=[Windows.Forms.Button]::new();$check.Text='Check folders';$check.SetBounds(460,525,125,32)
+$install=[Windows.Forms.Button]::new();$install.Text='Install';$install.SetBounds(595,525,125,32);$install.Enabled=Release-Ready
+$check.Add_Click({$output.Text=(Check-Prerequisites $boxes[0].Text $boxes[1].Text)-join [Environment]::NewLine})
+$script:job=$null
+$timer=[Windows.Forms.Timer]::new();$timer.Interval=300
+$timer.Add_Tick({
+    if($null -eq $script:job){return}
+    Receive-Job $script:job -ErrorAction Continue 2>&1|ForEach-Object{$output.AppendText([string]$_+[Environment]::NewLine)}
+    if($script:job.State -in @('Completed','Failed','Stopped')){
+        $timer.Stop();$form.ControlBox=$true;$check.Enabled=$true;$install.Enabled=Release-Ready
+        if($script:job.State -ne 'Completed'){$output.AppendText('Installation stopped. Existing installations and saves were preserved.'+[Environment]::NewLine)}
+        Remove-Job $script:job;$script:job=$null
+    }
+})
+$install.Add_Click({
+    try{
+        $output.Clear();$check.Enabled=$false;$install.Enabled=$false;$form.ControlBox=$false
+        $script:job=Start-Job -ArgumentList $PSScriptRoot,$boxes[0].Text,$boxes[1].Text,$boxes[2].Text -ScriptBlock {
+            param($scripts,$er,$nr,$destination)
+            $ErrorActionPreference='Stop'
+            Import-Module (Join-Path $scripts 'Install.FromGames.psm1') -Force
+            Install-FromGames -EldenRing $er -Nightreign $nr -Destination $destination
+        }
+        $timer.Start()
+    }catch{$output.Text=$_.Exception.Message;$check.Enabled=$true;$install.Enabled=Release-Ready;$form.ControlBox=$true}
+})
+$form.Controls.AddRange(@($output,$check,$install));$null=$form.ShowDialog();$timer.Dispose();$form.Dispose()

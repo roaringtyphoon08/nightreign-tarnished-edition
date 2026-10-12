@@ -1,0 +1,33 @@
+profileVersion = "v1"
+savefile = "CHR_TARNISHED.sl2"
+start_online = false
+disable_arxan = true
+[[supports]]
+game = "nightreign"
+[[packages]]
+id = "chr-character-preview"
+path = "mod"
+[[natives]]
+path = "natives/chr_preview.dll"
+
+
+[[natives]]
+path = "natives/chr_creator_load.dll"
+
+
+[[natives]]
+path = "natives/chr_face_render.dll"
+
+
+[[natives]]
+path = "natives/chr_render_budget.dll"
+load_early = true
+initializer = { function = "ChrBudgetInitialize" }
+
+[[natives]]
+path = "natives/chr_hero11.dll"
+load_early = true
+initializer = { function = "ChrHero11Initialize" }
+
+[[natives]]
+path = "natives/chr_throw_trace.dll"

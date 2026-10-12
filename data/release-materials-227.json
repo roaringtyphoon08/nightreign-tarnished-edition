@@ -1,0 +1,4221 @@
+{
+  "schemaVersion": 1,
+  "nativeEntries": 17896,
+  "outputSha256": "208abb4c47f95e7de0804f0a7d42b87fb0fb9384823e9f82481e862bc5dc06f0",
+  "sources": [
+    {
+      "game": "NR",
+      "path": "material/allmaterial.matbinbnd.dcx",
+      "sha256": "8ff7b67e10a7cb9d01d915c8e8ea9d43e06127d220a62eab903ec13115768ab3"
+    },
+    {
+      "game": "ER",
+      "path": "material/allmaterial.matbinbnd.dcx",
+      "sha256": "06c3d2470036e65a9809ca379d6241700fc955f63d8502759caaec598cd8818c"
+    },
+    {
+      "game": "ER",
+      "path": "material/allmaterial_dlc01.matbinbnd.dcx",
+      "sha256": "51aedc02eb03b00f12760e555f6822c31ab7626b3cd383f0326e8ac3c7f46329"
+    },
+    {
+      "game": "ER",
+      "path": "material/allmaterial_dlc02.matbinbnd.dcx",
+      "sha256": "25df30a8c342f5b12c11880820cc397dcba22ea0b67b0d8989248ee898d6d34e"
+    }
+  ],
+  "entries": [
+    {
+      "id": 17896,
+      "stem": "P[HR_A_0116]_PCHair",
+      "source": 1,
+      "index": 13698,
+      "operation": "hair",
+      "sha256": "20b11b1bafcd0ec1a20e78b00d36a3655f0b04e94df4a8f886a293bed3b61069"
+    },
+    {
+      "id": 17897,
+      "stem": "P[HR_A_0116]_PCHair_alpha",
+      "source": 1,
+      "index": 13699,
+      "operation": "hair",
+      "sha256": "8354ef6e5e78645390ca73d93fa1551288a3449799fc9ff593cdc7a13b35f7bd"
+    },
+    {
+      "id": 17898,
+      "stem": "P[HR_A_0117]_Hair_Buzzcut",
+      "source": 1,
+      "index": 13700,
+      "operation": "hair",
+      "sha256": "d787f065b190dc5347e3496f77df72c07f8ad79821599368b9bb283deb964698"
+    },
+    {
+      "id": 17899,
+      "stem": "P[HR_A_0117]_PCHair",
+      "source": 1,
+      "index": 13701,
+      "operation": "hair",
+      "sha256": "ee8142b05a110030f932560e98f637b0ff3b6cd65ae5c1993f5a62c71aa5f1e4"
+    },
+    {
+      "id": 17900,
+      "stem": "P[HR_A_0117]_PCHair_Short",
+      "source": 1,
+      "index": 13702,
+      "operation": "hair",
+      "sha256": "677d3c8b105381875c58872e56ba80c5ec25030585431e3191a281857628629d"
+    },
+    {
+      "id": 17901,
+      "stem": "P[HR_A_0118]_PCHair",
+      "source": 1,
+      "index": 13703,
+      "operation": "hair",
+      "sha256": "d0548d1ca7e45e70901ec548f91dc9a01c47b1528bad971e3b35b2de81ddcdae"
+    },
+    {
+      "id": 17902,
+      "stem": "P[HR_A_0118]_PCHair_alpha",
+      "source": 1,
+      "index": 13704,
+      "operation": "hair",
+      "sha256": "86101fe925d11456833eb249345b1339b4ad51c8dbbca53c3bce4826c101d730"
+    },
+    {
+      "id": 17903,
+      "stem": "P[HR_A_0119]_PCHair",
+      "source": 1,
+      "index": 13705,
+      "operation": "hair",
+      "sha256": "a9f6ab4d5bc2af9b7f86b844e1903b9c415636dc90f386142505e41a1b8f8aae"
+    },
+    {
+      "id": 17904,
+      "stem": "P[HR_A_0119]_PCHair_02",
+      "source": 1,
+      "index": 13706,
+      "operation": "hair",
+      "sha256": "5e4f53ea405aa433f80b4388fe36a4d8eb38cfa20aa1669a99d85a3623f84187"
+    },
+    {
+      "id": 17905,
+      "stem": "P[HR_A_0119]_PCHair_alpha",
+      "source": 1,
+      "index": 13707,
+      "operation": "hair",
+      "sha256": "dd6b2ad16d8ab679d4ac378634d5b29501c66628ef59730dc48dbdea5aa5a4af"
+    },
+    {
+      "id": 17906,
+      "stem": "P[HR_A_0120]_PCHair",
+      "source": 2,
+      "index": 1758,
+      "operation": "hair",
+      "sha256": "5e0acebfa68932328db8e615b6f95cac103c9ce24b5664dd2349d71b13c23ce9"
+    },
+    {
+      "id": 17907,
+      "stem": "P[HR_A_0120]_PCHair_02",
+      "source": 2,
+      "index": 1759,
+      "operation": "hair",
+      "sha256": "3a689972b877c5e4c85af3597d2759e57ad9f5613bee6fac063cd1a44bd32507"
+    },
+    {
+      "id": 17908,
+      "stem": "P[HR_A_0120]_PCHair_alpha",
+      "source": 2,
+      "index": 1760,
+      "operation": "hair",
+      "sha256": "ab7257fdae323a1d30a8540191f300984bc8285592a622a7125d1a3fdc1eaa6f"
+    },
+    {
+      "id": 17909,
+      "stem": "P[HR_A_0121]_PCHair",
+      "source": 1,
+      "index": 13708,
+      "operation": "hair",
+      "sha256": "6ac3c080c4435e1b9b50c0d4be997f9d5c7c543e01301295ac741b735dfa187f"
+    },
+    {
+      "id": 17910,
+      "stem": "P[HR_A_0121]_PCHair_alpha",
+      "source": 1,
+      "index": 13709,
+      "operation": "hair",
+      "sha256": "1257403899a956237e46b5f21b41c65fb840a8d2cf1e3ba12e548a296965869c"
+    },
+    {
+      "id": 17911,
+      "stem": "P[HR_A_0122]_PCHair",
+      "source": 2,
+      "index": 1761,
+      "operation": "hair",
+      "sha256": "fd26c29c639b3802b3d5d2808b1d9d0cea3550c26b4be48a77ef6d8672ddcf5a"
+    },
+    {
+      "id": 17912,
+      "stem": "P[HR_A_0122]_PCHair02",
+      "source": 2,
+      "index": 1762,
+      "operation": "hair",
+      "sha256": "9461587cca89001933eb76c0824fec096495d629dffd80a822c6fbcc712720c7"
+    },
+    {
+      "id": 17913,
+      "stem": "P[HR_A_0122]_PCHair_03",
+      "source": 2,
+      "index": 1763,
+      "operation": "hair",
+      "sha256": "7d61c9b7b22d416a7946787ff6a2f4536ff6254159c0d68ce581dbf81e201f8d"
+    },
+    {
+      "id": 17914,
+      "stem": "P[HR_A_0122]_PCHair_alpha",
+      "source": 2,
+      "index": 1764,
+      "operation": "hair",
+      "sha256": "e84c34b3f52451d07590268f9b0b7d34234bd31e6786c7653d0b65db1b40b90d"
+    },
+    {
+      "id": 17915,
+      "stem": "P[HR_A_0122]_PCHair_alpha_02",
+      "source": 2,
+      "index": 1765,
+      "operation": "hair",
+      "sha256": "7dbab1b78e519053ed8dda1854359fcc6226ea32ee852f35e97e62cb1f864267"
+    },
+    {
+      "id": 17916,
+      "stem": "P[HR_A_0123]_PCHair_01",
+      "source": 2,
+      "index": 1766,
+      "operation": "hair",
+      "sha256": "e9843aaa44adb5705b4d50a7101bd54842800852ea74a721050a465b46fcd5f6"
+    },
+    {
+      "id": 17917,
+      "stem": "P[HR_A_0123]_PCHair_02",
+      "source": 2,
+      "index": 1767,
+      "operation": "hair",
+      "sha256": "1491dccbdb3282f6b5ff15c3235a5d0f1e748de13c9a8c5a533e2dc07564c36b"
+    },
+    {
+      "id": 17918,
+      "stem": "P[HR_A_0123]_PCHair_03",
+      "source": 2,
+      "index": 1768,
+      "operation": "hair",
+      "sha256": "3b26360effc2017c6f4c208ccc00311fb58664416c9728468458577a43d5c1bd"
+    },
+    {
+      "id": 17919,
+      "stem": "P[HR_A_0123]_PCHair_alpha",
+      "source": 2,
+      "index": 1769,
+      "operation": "hair",
+      "sha256": "474dc7f3035a0bcf6229dcd8ed3d60861d90e1122712789b87e32522a06be00e"
+    },
+    {
+      "id": 17920,
+      "stem": "P[HR_A_0124]_PCHair",
+      "source": 2,
+      "index": 1770,
+      "operation": "hair",
+      "sha256": "413af24f9f2ec6e20bc684e13150a8b2611c5dc8544bdbe97eaa563d54106694"
+    },
+    {
+      "id": 17921,
+      "stem": "P[HR_A_0124]_PCHair_alpha",
+      "source": 2,
+      "index": 1771,
+      "operation": "hair",
+      "sha256": "41db671fc544e350f664133cff72d567c704a8a18223b6b1b37070c1565688a5"
+    },
+    {
+      "id": 17922,
+      "stem": "P[HR_A_0125]_PCHair_alpha",
+      "source": 2,
+      "index": 1772,
+      "operation": "hair",
+      "sha256": "28f111057f12c9e89ba96d68327dcb40b3381b32b32c92a99dd40359f0478642"
+    },
+    {
+      "id": 17923,
+      "stem": "P[HR_A_0125]_PCHair_Base",
+      "source": 2,
+      "index": 1773,
+      "operation": "hair",
+      "sha256": "4d047a88d726d2cd2a39e0467301c05800e910ba2e42730d0650eb46ad19b92f"
+    },
+    {
+      "id": 17924,
+      "stem": "P[HR_A_0125]_PCHair_Other",
+      "source": 2,
+      "index": 1774,
+      "operation": "hair",
+      "sha256": "63bf4a415421c0c17a332d022e4d666c2c3e74ffa2b9e55754546bb6aa264cda"
+    },
+    {
+      "id": 17925,
+      "stem": "P[CHR_FC_065]_BodyHair_Base",
+      "source": 0,
+      "index": 15640,
+      "operation": "body:P[CHR_FC_065]_BodyHair_Base",
+      "sha256": "b2ecad12b4cd37ca87538050f04698e9fc46cc76d56217a0f691e0caa5548e6b"
+    },
+    {
+      "id": 17926,
+      "stem": "P[CHR_FC_065]_BodyHair",
+      "source": 0,
+      "index": 15641,
+      "operation": "body:P[CHR_FC_065]_BodyHair",
+      "sha256": "96d9b3b3122e771bba15fe1c77f460cd0ce7a2425a38984f672c45254bc457eb"
+    },
+    {
+      "id": 17927,
+      "stem": "P[FG_A_5010]_Fabric",
+      "source": 1,
+      "index": 13109,
+      "operation": "accessory",
+      "sha256": "1e88a91ef428ab2a342ca7b13d465d3f03d70978c411a442e6c0a4a181fef6f8"
+    },
+    {
+      "id": 17928,
+      "stem": "P[HD_M_3060]_Metal",
+      "source": 2,
+      "index": 1705,
+      "operation": "copy",
+      "sha256": "4761f98f980b04104b56fc2ff023719c62036b08ecd3cd7cbb4cd95d0277bda0"
+    },
+    {
+      "id": 17929,
+      "stem": "P[HD_M_3060]_Fur_Cloth",
+      "source": 2,
+      "index": 1704,
+      "operation": "copy",
+      "sha256": "3a3db40e1d422ddc1a8956b00d883a8c8905c1454af5bfa8f92d29faeaaf14d2"
+    },
+    {
+      "id": 17930,
+      "stem": "P[HD_M_3060]_Face",
+      "source": 2,
+      "index": 1702,
+      "operation": "copy",
+      "sha256": "e7a0bf2af46699e57edcb6ca35d27df50dfffa4ee285d8834ef3796921a65f32"
+    },
+    {
+      "id": 17931,
+      "stem": "P[HD_M_3060]_Fabric",
+      "source": 2,
+      "index": 1701,
+      "operation": "copy",
+      "sha256": "cb110afa44b6f89c2e5706e57c64e6c0976a1eb4f0ee1a970981f68ff22f912e"
+    },
+    {
+      "id": 17932,
+      "stem": "P[HD_M_2790]_Fabric",
+      "source": 2,
+      "index": 1652,
+      "operation": "copy",
+      "sha256": "e6e8e72d355cc201524033edf69875efc98a8fbffa351305f0dbee95beed89a7"
+    },
+    {
+      "id": 17933,
+      "stem": "P[HD_M_2790]_Mask",
+      "source": 2,
+      "index": 1656,
+      "operation": "copy",
+      "sha256": "966e617a4925f048cb9d4afa44c462b298c8276ad0557d22614b6058c225534a"
+    },
+    {
+      "id": 17934,
+      "stem": "P[HD_M_2790]_Hair_cloth",
+      "source": 2,
+      "index": 1655,
+      "operation": "copy",
+      "sha256": "9f98151398e50a509adc9f8c8c8b5584abfcc93521f34c8b48e410d558524c7f"
+    },
+    {
+      "id": 17935,
+      "stem": "P[HD_M_2790]_Fur",
+      "source": 2,
+      "index": 1653,
+      "operation": "copy",
+      "sha256": "8e12478245a844be804f46a8b4b5f7aaf262a1b3ef74256dfaf1c418eca2895a"
+    },
+    {
+      "id": 17936,
+      "stem": "P[HD_M_2790]_Hair",
+      "source": 2,
+      "index": 1654,
+      "operation": "copy",
+      "sha256": "00bb52009fc8cfc4a5698b6173734d0d3e7ffb6a1c512a4074b70c93553fdc88"
+    },
+    {
+      "id": 17937,
+      "stem": "P[HD_M_3120]_Circlet",
+      "source": 2,
+      "index": 1736,
+      "operation": "copy",
+      "sha256": "20669e23564a7b52e60b0fd825f100750df3becf5b03dad6882c991c5547d64f"
+    },
+    {
+      "id": 17938,
+      "stem": "P[HD_M_3070]_Chain",
+      "source": 2,
+      "index": 1706,
+      "operation": "copy",
+      "sha256": "5e387fe5f16fd699189017b86051454a3d601c4c65077c1e25da1f3244872f53"
+    },
+    {
+      "id": 17939,
+      "stem": "P[HD_M_3070]_Metal",
+      "source": 2,
+      "index": 1707,
+      "operation": "copy",
+      "sha256": "d07120b1594cd25b618a3f0dcf940257f304d2474d196a63379102afdbc0c50a"
+    },
+    {
+      "id": 17940,
+      "stem": "P[HD_M_3150]_Metal",
+      "source": 2,
+      "index": 1751,
+      "operation": "copy",
+      "sha256": "49b5f87a41a44beda9b2d9d124b823347c381f06830fbf15a52cee712e755f4a"
+    },
+    {
+      "id": 17941,
+      "stem": "P[HD_M_3150]_Face",
+      "source": 2,
+      "index": 1750,
+      "operation": "copy",
+      "sha256": "51e9cc43217fbaf840655b4cbc9f4ba90b3352ab0bb5bc6d0768cb9f5098eef0"
+    },
+    {
+      "id": 17942,
+      "stem": "P[HD_M_3150]_Fabric",
+      "source": 2,
+      "index": 1749,
+      "operation": "copy",
+      "sha256": "60b9e73762ed2f5bfc32eecb51586f3f6cb5104eec0cfc7f0ba491a5356c6444"
+    },
+    {
+      "id": 17943,
+      "stem": "P[HD_M_3020]_Metal",
+      "source": 2,
+      "index": 1693,
+      "operation": "copy",
+      "sha256": "66cc065743b5c1012c01bebe5a5844e8c2d8eea20b58e49cc7e773420a76d76e"
+    },
+    {
+      "id": 17944,
+      "stem": "P[HD_M_3020]_Hair_cloth",
+      "source": 2,
+      "index": 1692,
+      "operation": "copy",
+      "sha256": "303b40ca13518ab7578ec2b35d3ea1c9741142f55959bcc400ec8be458fd6704"
+    },
+    {
+      "id": 17945,
+      "stem": "P[HD_M_3020]_Fabric",
+      "source": 2,
+      "index": 1690,
+      "operation": "copy",
+      "sha256": "3ff9cb87e3f96535ce8d91b44f4da077cab92badf500d3a93167218229c0d669"
+    },
+    {
+      "id": 17946,
+      "stem": "P[HD_M_3020]_Hair",
+      "source": 2,
+      "index": 1691,
+      "operation": "copy",
+      "sha256": "7f8152030e1d80ecbda1ecd98e2255d9fb2c4bd2fac0cef6b06e6f895a721149"
+    },
+    {
+      "id": 17947,
+      "stem": "P[HD_F_2760]_Fabric",
+      "source": 2,
+      "index": 1623,
+      "operation": "copy",
+      "sha256": "4233b2d4644d9a4b06dfdee00d6e8e34ac385476e6179efecb322368f01242b4"
+    },
+    {
+      "id": 17948,
+      "stem": "P[HD_F_2760]_Fabric_Cloth",
+      "source": 2,
+      "index": 1624,
+      "operation": "copy",
+      "sha256": "b8cd49cf6608e9e4d1b3590e487e9e84d8c4c264ea504e8a57c19450eeda9b9d"
+    },
+    {
+      "id": 17949,
+      "stem": "P[HD_F_2760]_Metal",
+      "source": 2,
+      "index": 1625,
+      "operation": "copy",
+      "sha256": "05e67c77db359ced9bc2895d794ec9ab7f756ef7aef0f4ee152f4ce39767104a"
+    },
+    {
+      "id": 17950,
+      "stem": "P[HD_F_2760]_Metal_Cloth",
+      "source": 2,
+      "index": 1626,
+      "operation": "copy",
+      "sha256": "6e9507fbce4cf966fa9c80340bff9cf47f8aa025c3a7e4c30d67785c7fe37660"
+    },
+    {
+      "id": 17951,
+      "stem": "P[HD_M_2700]_Fabric",
+      "source": 2,
+      "index": 1627,
+      "operation": "copy",
+      "sha256": "b042fc6f947e573bb8009b23e48e4e5fc48f43fdb7e37c213f130996e67dd043"
+    },
+    {
+      "id": 17952,
+      "stem": "P[HD_M_2700]_Fabric_Cloth",
+      "source": 2,
+      "index": 1628,
+      "operation": "copy",
+      "sha256": "1b49fd2b993d6e999cad1d3f373b2fe624c11ba390474a54ce17f5b418115a8b"
+    },
+    {
+      "id": 17953,
+      "stem": "P[HD_M_3010]_Helmet",
+      "source": 2,
+      "index": 1687,
+      "operation": "copy",
+      "sha256": "a0816873bc40f0b45b27b0883c261b342ce29e7abac25af41afe69d69093b873"
+    },
+    {
+      "id": 17954,
+      "stem": "P[HD_M_3010]_Inner",
+      "source": 2,
+      "index": 1688,
+      "operation": "copy",
+      "sha256": "8f58a7a0fa6220906708dfd7d57b1cd4b14cb9ee8ba3bf15cce944734647d796"
+    },
+    {
+      "id": 17955,
+      "stem": "P[HD_M_3010]_Hair",
+      "source": 2,
+      "index": 1685,
+      "operation": "copy",
+      "sha256": "6849620cc0a5871224f1914ab2eff0fe3b1541f95e0864e4fbea95c63be5558d"
+    },
+    {
+      "id": 17956,
+      "stem": "P[HD_M_3010]_Hair_Cloth",
+      "source": 2,
+      "index": 1686,
+      "operation": "copy",
+      "sha256": "5347c8b654b037d8ad63c38617656489ce83ed51b5cbc9f4d93049772399f5e7"
+    },
+    {
+      "id": 17957,
+      "stem": "P[HD_M_3010]_Face",
+      "source": 2,
+      "index": 1684,
+      "operation": "copy",
+      "sha256": "394cc64da2e6fdd06bd6e0ec5a1b587cfe91ccd14402b85bcf6af5ae8c748b98"
+    },
+    {
+      "id": 17958,
+      "stem": "P[HD_M_3010]_Ring",
+      "source": 2,
+      "index": 1689,
+      "operation": "copy",
+      "sha256": "64d205d143f454a7b2c688ac91b2f3d177baf9305b93e2b7cb3dbe63b9332cd5"
+    },
+    {
+      "id": 17959,
+      "stem": "P[HD_M_3105]_Metal",
+      "source": 2,
+      "index": 1726,
+      "operation": "copy",
+      "sha256": "645a8dd69d39773c9384f554d042f296fdd2ab2a9997c685c0d4b9a633cf36f1"
+    },
+    {
+      "id": 17960,
+      "stem": "P[HD_M_3105]_Fabric",
+      "source": 2,
+      "index": 1724,
+      "operation": "copy",
+      "sha256": "491a242d8cf01a51a1d0841fd9d3ebdd7f6d9b6e658b4abfb6c3a5086a65e4f1"
+    },
+    {
+      "id": 17961,
+      "stem": "P[HD_M_3105]_Face",
+      "source": 2,
+      "index": 1725,
+      "operation": "copy",
+      "sha256": "f89743c506c8954215f47a0786c060335e9cb7b9c3cb1c5238cd21553197d524"
+    },
+    {
+      "id": 17962,
+      "stem": "P[HD_M_3140]_Body",
+      "source": 2,
+      "index": 1740,
+      "operation": "copy",
+      "sha256": "c3511b3a36fbe54ebf0fa20928056cef170c1902762d03614a0fd3114dedf1fe"
+    },
+    {
+      "id": 17963,
+      "stem": "P[HD_M_3140]_Fur",
+      "source": 2,
+      "index": 1744,
+      "operation": "copy",
+      "sha256": "571fbe17a82d4b12a0120d7eec845507f21a0aa6bf0e7708494e4d0e0fad81a6"
+    },
+    {
+      "id": 17964,
+      "stem": "P[HD_M_3140]_Hair",
+      "source": 2,
+      "index": 1746,
+      "operation": "copy",
+      "sha256": "6ab7a68ab450f6712be24875008fcfd000f2182a3dda58f658756e4e47fa369e"
+    },
+    {
+      "id": 17965,
+      "stem": "P[HD_M_3140]_Hair_cloth",
+      "source": 2,
+      "index": 1748,
+      "operation": "copy",
+      "sha256": "914cba802db3dc2c564f611d7ae465ed534117a5c7609988b4ead1755bf0b17d"
+    },
+    {
+      "id": 17966,
+      "stem": "P[HD_M_3140]_Fabric",
+      "source": 2,
+      "index": 1742,
+      "operation": "copy",
+      "sha256": "c9647e0a5517388d87c24cd60576f9885837188c8ccfbd6bf6367a23d75fe40e"
+    },
+    {
+      "id": 17967,
+      "stem": "P[HD_M_3140]_Fabric_cloth",
+      "source": 2,
+      "index": 1743,
+      "operation": "copy",
+      "sha256": "c549c130f09ca1a9e47c374246cc26e2c80f3082ef264457b8665879fb76aea1"
+    },
+    {
+      "id": 17968,
+      "stem": "P[HD_M_3140]_Fur_cloth",
+      "source": 2,
+      "index": 1745,
+      "operation": "copy",
+      "sha256": "7622a5db2f2229839a59e2b08138c80fc555ddd26d0df850933c4910956e9e5d"
+    },
+    {
+      "id": 17969,
+      "stem": "P[HD_M_3140]_Eye",
+      "source": 2,
+      "index": 1741,
+      "operation": "copy",
+      "sha256": "b4a5f4219814119341e7856556c3620bda27294f529c951721dd0ba525c0d249"
+    },
+    {
+      "id": 17970,
+      "stem": "P[HD_M_3140]_Hair_02",
+      "source": 2,
+      "index": 1747,
+      "operation": "copy",
+      "sha256": "8da3da7688bdaad6640ce9ecccd4babd5e2c9f0a562d2e05c717113ecb5855c0"
+    },
+    {
+      "id": 17971,
+      "stem": "P[HD_M_3085]_Mask",
+      "source": 2,
+      "index": 1713,
+      "operation": "copy",
+      "sha256": "8ddea1aa561b40b283445eef73e0471c0ba95b25cb1af30148ed37942fb7f0cb"
+    },
+    {
+      "id": 17972,
+      "stem": "P[HD_M_3085]_Horn",
+      "source": 2,
+      "index": 1712,
+      "operation": "copy",
+      "sha256": "46644761015c7b0ed30979445a46d7dec376a53162d3e7bf048b21c2687dcf89"
+    },
+    {
+      "id": 17973,
+      "stem": "P[HD_M_3085]_Hair",
+      "source": 2,
+      "index": 1711,
+      "operation": "copy",
+      "sha256": "9cf2921667914bc7a38bd66bc33319db751e4a4c1ce36ba77f01c80c9ae715bb"
+    },
+    {
+      "id": 17974,
+      "stem": "P[HD_M_3085]_Fur",
+      "source": 2,
+      "index": 1710,
+      "operation": "copy",
+      "sha256": "73039b2bee12e4206d00da3b240e809a8efff04f7bba2f5ac76f09173f262d76"
+    },
+    {
+      "id": 17975,
+      "stem": "P[HD_M_3086]_Metal",
+      "source": 2,
+      "index": 1718,
+      "operation": "copy",
+      "sha256": "1a8fc180e12c7796af966fd7289bc62716885311436f4ebf1b87623b54f7399d"
+    },
+    {
+      "id": 17976,
+      "stem": "P[HD_M_3086]_Inner",
+      "source": 2,
+      "index": 1717,
+      "operation": "copy",
+      "sha256": "daed137208805683a83ac71cc98ede0b27b8ccd59c86457a7c3ccc3348353f29"
+    },
+    {
+      "id": 17977,
+      "stem": "P[HD_M_3086]_Hair",
+      "source": 2,
+      "index": 1716,
+      "operation": "copy",
+      "sha256": "c22184bef1c108e18b1987ac86257f62eefed391e7408b37a4eddb00a39dbdd0"
+    },
+    {
+      "id": 17978,
+      "stem": "P[HD_M_3086]_Feather",
+      "source": 2,
+      "index": 1714,
+      "operation": "copy",
+      "sha256": "1ff26646f96217defadbe6e512975c5fc4d4b19d4c90fa45b25da95887d262b1"
+    },
+    {
+      "id": 17979,
+      "stem": "P[HD_M_3086]_Feather_Cloth",
+      "source": 2,
+      "index": 1715,
+      "operation": "copy",
+      "sha256": "eac6a4242b8724c123a4ad7a45b1296622f435c29d03c2da0ca036d511806247"
+    },
+    {
+      "id": 17980,
+      "stem": "P[HD_M_2720]_Metal",
+      "source": 2,
+      "index": 1634,
+      "operation": "copy",
+      "sha256": "555e566dca2d7a3ec819b83a85cdd048e1c6864c1efd3def1f0cfca8b686be61"
+    },
+    {
+      "id": 17981,
+      "stem": "P[HD_M_3100]_Metal",
+      "source": 2,
+      "index": 1723,
+      "operation": "copy",
+      "sha256": "deccc93a4904f5e4d5a53397db9544f6f4eed39882cbe27026bd86ffc29c1405"
+    },
+    {
+      "id": 17982,
+      "stem": "P[HD_M_3100]_Fabric",
+      "source": 2,
+      "index": 1722,
+      "operation": "copy",
+      "sha256": "437b2aa09b3d2eb1e66f6a24fcc197bfcbaeb74aaa1ea7f43c48ec9b9b207127"
+    },
+    {
+      "id": 17983,
+      "stem": "P[HD_M_2810]_Metal",
+      "source": 2,
+      "index": 1665,
+      "operation": "copy",
+      "sha256": "fa5e5545e6eaa0e2cc2611dd519e47bee2f7d6ee5db490e328b505682e109a62"
+    },
+    {
+      "id": 17984,
+      "stem": "P[HD_M_2810]_Hair",
+      "source": 2,
+      "index": 1663,
+      "operation": "copy",
+      "sha256": "f88a73d219726ab12a97e130014a680b77586658b1f6dccb4a26dc3081801eea"
+    },
+    {
+      "id": 17985,
+      "stem": "P[HD_M_2810]_Hair_cloth",
+      "source": 2,
+      "index": 1664,
+      "operation": "copy",
+      "sha256": "984b44bdf47605ea22569704233dff6d972b3f017f97d3ae6caf04ceb2da106a"
+    },
+    {
+      "id": 17986,
+      "stem": "P[HD_M_2810]_Chain",
+      "source": 2,
+      "index": 1662,
+      "operation": "copy",
+      "sha256": "5a81d433f9a89af7d9c57db15bace557fa8ebed0f3771a70a1d137361eba819a"
+    },
+    {
+      "id": 17987,
+      "stem": "P[HD_M_3000]_Metal",
+      "source": 2,
+      "index": 1683,
+      "operation": "copy",
+      "sha256": "2dd478b8fa23c87bf8eb7071632c48c3c53752914cd105d3aa176c33ed4eca1e"
+    },
+    {
+      "id": 17988,
+      "stem": "P[HD_M_3000]_Inner",
+      "source": 2,
+      "index": 1682,
+      "operation": "copy",
+      "sha256": "17290a76213968d972901be89361a9029bbbf7422bca27b5e0eae686c6924ad0"
+    },
+    {
+      "id": 17989,
+      "stem": "P[HD_M_3040]_Stone",
+      "source": 2,
+      "index": 1698,
+      "operation": "copy",
+      "sha256": "42857504d3eb204ca688657594b87acc229b3ebe3e52bd400ec7270b6a539b2b"
+    },
+    {
+      "id": 17990,
+      "stem": "P[HD_M_3160]_Other",
+      "source": 2,
+      "index": 1753,
+      "operation": "copy",
+      "sha256": "a9aa4b473843415614ebf644b01cebb6e2b8891bedd5ebf922c84d3dbfd571e8"
+    },
+    {
+      "id": 17991,
+      "stem": "P[HD_M_3160]_Wax",
+      "source": 2,
+      "index": 1754,
+      "operation": "copy",
+      "sha256": "2d075cb6018b0ae716674beffd326c03b86a6581e19262c5f642bdede0d08ccf"
+    },
+    {
+      "id": 17992,
+      "stem": "P[HD_M_3160]_MeltedWax",
+      "source": 2,
+      "index": 1752,
+      "operation": "copy",
+      "sha256": "fe6883290a90d02147c142f429cbf555e007aa7155c0e39e44b822e33636e204"
+    },
+    {
+      "id": 17993,
+      "stem": "P[HD_M_2780]_Metal",
+      "source": 2,
+      "index": 1651,
+      "operation": "copy",
+      "sha256": "84aa7862083e870786979c50de7227058238759954feb4c5a5646f961719b11f"
+    },
+    {
+      "id": 17994,
+      "stem": "P[HD_M_2780]_Chain",
+      "source": 2,
+      "index": 1649,
+      "operation": "copy",
+      "sha256": "abe056665e6e708735292e0666eca53b6a5511c3f5b28f1d2ece0ee992590cef"
+    },
+    {
+      "id": 17995,
+      "stem": "P[HD_M_2780]_Face",
+      "source": 2,
+      "index": 1650,
+      "operation": "copy",
+      "sha256": "a46fad941d3865c4f4d805bcd719f495ec45d346fa504c6aa5f52f425d4dbd64"
+    },
+    {
+      "id": 17996,
+      "stem": "P[HD_M_2820]_Metal",
+      "source": 2,
+      "index": 1668,
+      "operation": "copy",
+      "sha256": "dee51f5d75791916f6fae1b74e41c5bf4f85f258e0fc2a516f161c808caa9a82"
+    },
+    {
+      "id": 17997,
+      "stem": "P[HD_M_2820]_Chain",
+      "source": 2,
+      "index": 1666,
+      "operation": "copy",
+      "sha256": "d07e52f2a53b3f7d5202e463da5b71dc5154039e8ad8fd04ea8232cab1b6d2a6"
+    },
+    {
+      "id": 17998,
+      "stem": "P[HD_M_2820]_Face",
+      "source": 2,
+      "index": 1667,
+      "operation": "copy",
+      "sha256": "d2f44c2e2b8d60aea9765e54996b07fa64c92936a1550a727dbf4fe877b013a0"
+    },
+    {
+      "id": 17999,
+      "stem": "P[HD_M_2770]_HD",
+      "source": 2,
+      "index": 1645,
+      "operation": "copy",
+      "sha256": "b78999496949e4b9d07d3aadcdc5cece75bc7093ae58d6c277f279425859b242"
+    },
+    {
+      "id": 18000,
+      "stem": "P[HD_M_2770]_HD_cloth",
+      "source": 2,
+      "index": 1646,
+      "operation": "copy",
+      "sha256": "77447fe8fe41d058643836facddbbc988c02d23cddd06baada5990e870456c9c"
+    },
+    {
+      "id": 18001,
+      "stem": "P[HD_M_2770]_HD_Fabric",
+      "source": 2,
+      "index": 1647,
+      "operation": "copy",
+      "sha256": "0e33e0b1c3c3d277ec0a6a24404753ffcdd16d2a376ae62a3358e918f19fc9da"
+    },
+    {
+      "id": 18002,
+      "stem": "P[HD_M_3080]_Metal",
+      "source": 2,
+      "index": 1709,
+      "operation": "copy",
+      "sha256": "15f36dce00f8062170e03727831b2d8fde4d46ae690f20746e50cc1e7793d950"
+    },
+    {
+      "id": 18003,
+      "stem": "P[HD_M_3080]_Inner",
+      "source": 2,
+      "index": 1708,
+      "operation": "copy",
+      "sha256": "da0c43718aabf7a5ed0a198c6bab88dd4a9a57d87d6c2a19f233a01c7e08c7ba"
+    },
+    {
+      "id": 18004,
+      "stem": "P[HD_M_2850]_fabric",
+      "source": 2,
+      "index": 1673,
+      "operation": "copy",
+      "sha256": "35b11f00ba77db380a331d81d8040299651828fafce2d9048ead47096a578d0d"
+    },
+    {
+      "id": 18005,
+      "stem": "P[HD_M_2850]_metal",
+      "source": 2,
+      "index": 1675,
+      "operation": "copy",
+      "sha256": "040b4da15d7012bb053b133bc0200fac54634049fedcea6b13663cbcf1f6f8d9"
+    },
+    {
+      "id": 18006,
+      "stem": "P[HD_M_2850]_fabric_cloth",
+      "source": 2,
+      "index": 1674,
+      "operation": "copy",
+      "sha256": "078f1f5a0b282d0831813274470e3c2c259423880856d24caa50f3a1facd2ca7"
+    },
+    {
+      "id": 18007,
+      "stem": "P[HD_M_3170]_Stone",
+      "source": 2,
+      "index": 1755,
+      "operation": "copy",
+      "sha256": "cd1c0af83ef071a6023abd76580d5a828c7a11144b8de7f64f116b0d839f7018"
+    },
+    {
+      "id": 18008,
+      "stem": "P[HD_M_2860]_Leather",
+      "source": 2,
+      "index": 1678,
+      "operation": "copy",
+      "sha256": "71732c22da4d366ff9e64d449cc128fa0bff086e0dd5dc2d7c701a7bc4ebc890"
+    },
+    {
+      "id": 18009,
+      "stem": "P[HD_M_2860]_Fabric_Cloth",
+      "source": 2,
+      "index": 1677,
+      "operation": "copy",
+      "sha256": "1f0846ff452345ce9a4713449a75ad94142ec960849490efe3f3c9495ed6b8b7"
+    },
+    {
+      "id": 18010,
+      "stem": "P[HD_M_2860]_Rope",
+      "source": 2,
+      "index": 1680,
+      "operation": "copy",
+      "sha256": "74a143e701b3ccca6df8175a7e045b34047a47edbf72e916face828f57fbf106"
+    },
+    {
+      "id": 18011,
+      "stem": "P[HD_M_2860]_Fabric",
+      "source": 2,
+      "index": 1676,
+      "operation": "copy",
+      "sha256": "220a8a7010519c454e71d738fc5c43b80486af01ebdcf9eb061557a51deb5e9d"
+    },
+    {
+      "id": 18012,
+      "stem": "P[HD_M_2860]_Leather_Cloth",
+      "source": 2,
+      "index": 1679,
+      "operation": "copy",
+      "sha256": "b3dae8ada4ab7b3ded620ca41deeb62c0c4d093bbdfddf932f391d2126e076b1"
+    },
+    {
+      "id": 18013,
+      "stem": "P[HD_M_3050]_Inner",
+      "source": 2,
+      "index": 1699,
+      "operation": "copy",
+      "sha256": "c0759cc2ffc0eb539b2e08132e2d9228bbc08f8ad96d9d5ffbb6673e5c46cd80"
+    },
+    {
+      "id": 18014,
+      "stem": "P[HD_M_3050]_Metal",
+      "source": 2,
+      "index": 1700,
+      "operation": "copy",
+      "sha256": "372385e8810a7ad46da526a31f55fcc0df0c2932e36b6b515bc719d3a7823885"
+    },
+    {
+      "id": 18015,
+      "stem": "P[HD_M_3030]_Metal",
+      "source": 2,
+      "index": 1697,
+      "operation": "copy",
+      "sha256": "47b6994e2da37b933ef3a0e0ec32104af348ca89298b17acb433ce3455a723a7"
+    },
+    {
+      "id": 18016,
+      "stem": "P[HD_M_3030]_Chain",
+      "source": 2,
+      "index": 1694,
+      "operation": "copy",
+      "sha256": "a4b65cf5f98daa362b7c2e237170bdf4deb7ba8bdabc1175b751635a4e18ae28"
+    },
+    {
+      "id": 18017,
+      "stem": "P[HD_M_3030]_Hair",
+      "source": 2,
+      "index": 1695,
+      "operation": "copy",
+      "sha256": "0f5dd803aa700d08ed367d295f527693d26c7e36c7e46bcda22bf1941021715d"
+    },
+    {
+      "id": 18018,
+      "stem": "P[HD_M_3030]_Hair_Cloth",
+      "source": 2,
+      "index": 1696,
+      "operation": "copy",
+      "sha256": "b6683508162cb8ec4ee41bf9c845b6256cdc89d8dcec0d472f62fe074a58b455"
+    },
+    {
+      "id": 18019,
+      "stem": "P[HD_M_2730]_Metal",
+      "source": 2,
+      "index": 1639,
+      "operation": "copy",
+      "sha256": "04c7757b8e9cfc10aedfe48d9f377f3e63e158a3054e35bbeae410e370779dc5"
+    },
+    {
+      "id": 18020,
+      "stem": "P[HD_M_2730]_Fabric",
+      "source": 2,
+      "index": 1637,
+      "operation": "copy",
+      "sha256": "52c5863bcec3e3903b0a85f810ac58b1750394ef0568188d44baa4edf1c7d6a5"
+    },
+    {
+      "id": 18021,
+      "stem": "P[HD_M_2730]_Belt",
+      "source": 2,
+      "index": 1636,
+      "operation": "copy",
+      "sha256": "1c9eb6cea4b2e4380b54507dc1b2e627928743b2dde765a28b940d92d037edf9"
+    },
+    {
+      "id": 18022,
+      "stem": "P[HD_M_2730]_Face",
+      "source": 2,
+      "index": 1638,
+      "operation": "copy",
+      "sha256": "2ca29988c9d8d093af722135144ffa999213a436c1125a47e548c99a651e30a4"
+    },
+    {
+      "id": 18023,
+      "stem": "P[HD_M_2720]_Leather",
+      "source": 2,
+      "index": 1633,
+      "operation": "copy",
+      "sha256": "49eadc5982d1b4d34c10542e9af9dd2b90b990b72f3c56830c56c261780f0675"
+    },
+    {
+      "id": 18024,
+      "stem": "P[HD_M_2720]_Fur",
+      "source": 2,
+      "index": 1632,
+      "operation": "copy",
+      "sha256": "b4c43d1e898d87b9bd844578fce276f2484cc70c51d46798dbd3fd644b82d945"
+    },
+    {
+      "id": 18025,
+      "stem": "P[HD_M_2720]_Shell",
+      "source": 2,
+      "index": 1635,
+      "operation": "copy",
+      "sha256": "5f652a1e4f984febd8b42d989069d0dea492298f4200bf806ad92e3fada76f8b"
+    },
+    {
+      "id": 18026,
+      "stem": "P[HD_M_2830]_Metal",
+      "source": 2,
+      "index": 1671,
+      "operation": "copy",
+      "sha256": "95328880286bfa3d674e0d7cf5cec6ee411b6e9f28c40a9e08f312f1cd98a277"
+    },
+    {
+      "id": 18027,
+      "stem": "P[HD_M_2830]_Metal_Cloth",
+      "source": 2,
+      "index": 1672,
+      "operation": "copy",
+      "sha256": "d2c82e1866870fa329f9644a9aae73e596c894b3ccbe5f58157a81f755d32a91"
+    },
+    {
+      "id": 18028,
+      "stem": "P[HD_M_2830]_Hair_Cloth",
+      "source": 2,
+      "index": 1670,
+      "operation": "copy",
+      "sha256": "322016b312d9e12d17035daa0f6be234f7708eccc5793018cb72942517c2fe1f"
+    },
+    {
+      "id": 18029,
+      "stem": "P[HD_M_2830]_Fabric",
+      "source": 2,
+      "index": 1669,
+      "operation": "copy",
+      "sha256": "df74f5d00fff7bfcf932f50f288e915ec40b2fc2e726a5edb4abfc4dfbde1834"
+    },
+    {
+      "id": 18030,
+      "stem": "P[HD_M_3090]_Metal",
+      "source": 2,
+      "index": 1721,
+      "operation": "copy",
+      "sha256": "198156921e819c647cff029cbcca851708d8a04f1a2ee9483f62f14c5c09e2c0"
+    },
+    {
+      "id": 18031,
+      "stem": "P[HD_M_3090]_Inner",
+      "source": 2,
+      "index": 1720,
+      "operation": "copy",
+      "sha256": "5e9aef2ff93e1917565e4270cdb13ebd8aaebd9bb7892b547671ee887524f2b4"
+    },
+    {
+      "id": 18032,
+      "stem": "P[HD_M_3090]_Hair",
+      "source": 2,
+      "index": 1719,
+      "operation": "copy",
+      "sha256": "d841bfa45c44f907d61754b0e68e4c3d6cb1e57cc9929cb2055001c1c094487d"
+    },
+    {
+      "id": 18033,
+      "stem": "P[HD_M_3107]_Fabric",
+      "source": 2,
+      "index": 1730,
+      "operation": "copy",
+      "sha256": "4f1b8d68679a2b61d22947cfe9dea4779df0f331c315eb8afd840fa4b88e01c9"
+    },
+    {
+      "id": 18034,
+      "stem": "P[HD_M_3107]_Chain",
+      "source": 2,
+      "index": 1729,
+      "operation": "copy",
+      "sha256": "29e775e220f1032e4cfb65c9fa91b4b237d842afacd8dfbd9002955c56f392d3"
+    },
+    {
+      "id": 18035,
+      "stem": "P[HD_M_3130]_Fabric",
+      "source": 2,
+      "index": 1738,
+      "operation": "copy",
+      "sha256": "7502e5feb863e8d1d1414c07fbbde566a857a005edbfcaddec07a678f4b1e00d"
+    },
+    {
+      "id": 18036,
+      "stem": "P[HD_M_3130]_Eye",
+      "source": 2,
+      "index": 1737,
+      "operation": "copy",
+      "sha256": "f4d2de2e0f3c601a646396e6701288faf675300a1e8879cff51fbf656b6c3e62"
+    },
+    {
+      "id": 18037,
+      "stem": "P[HD_M_3130]_Face",
+      "source": 2,
+      "index": 1739,
+      "operation": "copy",
+      "sha256": "6d551548d4720f60f2cd3dbf39fecc985ce98164582e5cc4804943bde7f41738"
+    },
+    {
+      "id": 18038,
+      "stem": "P[HD_M_2870]_Flower",
+      "source": 2,
+      "index": 1681,
+      "operation": "copy",
+      "sha256": "eb98d339efed660b4fece73f32023c70a4d62056045239c22be744463a6a4721"
+    },
+    {
+      "id": 18039,
+      "stem": "P[HD_M_2750]_Hair_Main",
+      "source": 2,
+      "index": 1642,
+      "operation": "copy",
+      "sha256": "7a60b9977632ee260a419057d901261a887a450e7344fd0ebc9cf0fbdae2c3da"
+    },
+    {
+      "id": 18040,
+      "stem": "P[HD_M_2750]_Hair",
+      "source": 2,
+      "index": 1641,
+      "operation": "copy",
+      "sha256": "cb7e7174c10edb95ee1b2ccdd7f026ad63385f159d72df10f0fc66d63bf1096e"
+    },
+    {
+      "id": 18041,
+      "stem": "P[HD_M_2750]_Metal",
+      "source": 2,
+      "index": 1644,
+      "operation": "copy",
+      "sha256": "0a9ed4138e0f13aa0f92b64ce0ffada5f0a38ac90e4e217135a0b17c28206f09"
+    },
+    {
+      "id": 18042,
+      "stem": "P[HD_M_2750]_Mask",
+      "source": 2,
+      "index": 1643,
+      "operation": "copy",
+      "sha256": "538b80296797f7ce4b50536609b95f5cd3fb8576fc0e8e58f8e55205b891c5a9"
+    },
+    {
+      "id": 18043,
+      "stem": "P[HD_M_2750]_Fabric",
+      "source": 2,
+      "index": 1640,
+      "operation": "copy",
+      "sha256": "c27321815be6ae6a3334efb1adda78bb8525eb8725c476fef7f72bf8bcaa8713"
+    },
+    {
+      "id": 18044,
+      "stem": "P[HD_M_2710]_Metal",
+      "source": 2,
+      "index": 1631,
+      "operation": "copy",
+      "sha256": "24511643b194df661e95d69ff2c055f193f12c6d7b9696e792bb69fdf063a20b"
+    },
+    {
+      "id": 18045,
+      "stem": "P[HD_M_2710]_Fabric",
+      "source": 2,
+      "index": 1629,
+      "operation": "copy",
+      "sha256": "d3644eea94c3ae0d5e8fe7a92b3f75dc022ab163dc0489247416f8aefa56daed"
+    },
+    {
+      "id": 18046,
+      "stem": "P[HD_M_2710]_Face",
+      "source": 2,
+      "index": 1630,
+      "operation": "copy",
+      "sha256": "626d8e3bc497ddc2e961e92393238c1c1555ed4ca7705946b06169757bd0a25e"
+    },
+    {
+      "id": 18047,
+      "stem": "P[HD_M_3106]_Metal",
+      "source": 2,
+      "index": 1728,
+      "operation": "copy",
+      "sha256": "696a0bdc80b9f24d031a1783ecd41a1dcab071dca6ff738bee9ef06f75925416"
+    },
+    {
+      "id": 18048,
+      "stem": "P[HD_M_3106]_Chain",
+      "source": 2,
+      "index": 1727,
+      "operation": "copy",
+      "sha256": "0c95e30f2eb13180be897c7c3d7180dc98f8989f001069bffcfbe7984fc44ce3"
+    },
+    {
+      "id": 18049,
+      "stem": "P[HD_M_2800]_Metal",
+      "source": 2,
+      "index": 1661,
+      "operation": "copy",
+      "sha256": "f95a040930ad6aaab58bbdc5ab910b17b4a8f34024432409190dfd42b80d5784"
+    },
+    {
+      "id": 18050,
+      "stem": "P[HD_M_2800]_Fabric",
+      "source": 2,
+      "index": 1657,
+      "operation": "copy",
+      "sha256": "c70bfc35fb088f209638fae98df5db3c14a24111299a792d42cda07ccb26c6ef"
+    },
+    {
+      "id": 18051,
+      "stem": "P[HD_M_2800]_Face",
+      "source": 2,
+      "index": 1658,
+      "operation": "copy",
+      "sha256": "0b8afdb7e917d428f3b06ad153e50a644a0fdf0def79b0273210f72eac3fd901"
+    },
+    {
+      "id": 18052,
+      "stem": "P[HD_M_2800]_Hair",
+      "source": 2,
+      "index": 1660,
+      "operation": "copy",
+      "sha256": "c736abab1780791af6eb3e7cdb1a2091198a42499edc12f658cd7afb2557adaa"
+    },
+    {
+      "id": 18053,
+      "stem": "P[HD_M_2800]_Fur_Cloth",
+      "source": 2,
+      "index": 1659,
+      "operation": "copy",
+      "sha256": "d68c1bc86fe7dd947ea57a8d8e28b3f7b52c58386934c7d04a8b4cf46a0c39b8"
+    },
+    {
+      "id": 18054,
+      "stem": "P[HD_M_3110]_Metal",
+      "source": 2,
+      "index": 1735,
+      "operation": "copy",
+      "sha256": "e44d5403642f4d3e58035a0f34f7b83b9e3f8f923f5d0798ad3d2e9714731b99"
+    },
+    {
+      "id": 18055,
+      "stem": "P[HD_M_3110]_Chain",
+      "source": 2,
+      "index": 1732,
+      "operation": "copy",
+      "sha256": "9cdebc49ee372609ea270809a4875456c8af8cf86d4b80151072e0f81bbaf482"
+    },
+    {
+      "id": 18056,
+      "stem": "P[HD_M_3110]_Hair",
+      "source": 2,
+      "index": 1733,
+      "operation": "copy",
+      "sha256": "9d26462ad2fdd23b0c74525c0ec22a1d585f8117367a399ca341ff30fca298d6"
+    },
+    {
+      "id": 18057,
+      "stem": "P[HD_M_3110]_Hairbase",
+      "source": 2,
+      "index": 1734,
+      "operation": "copy",
+      "sha256": "b672c27af5c98e3b7b8381af80ebea19488ff5ff58f7458d8c6fca589111fed2"
+    },
+    {
+      "id": 18058,
+      "stem": "P[BD_M_2800]_Metal",
+      "source": 2,
+      "index": 1485,
+      "operation": "copy",
+      "sha256": "7bd0ee98b181b8be73ba5f3a3b050ea10f78f9021a9af9836697bfd7b2174e3e"
+    },
+    {
+      "id": 18059,
+      "stem": "P[BD_M_2800]_FabricSkirt",
+      "source": 2,
+      "index": 1482,
+      "operation": "copy",
+      "sha256": "ee8e72087537d6dbc1a25f2a16d231b70caccda8af500541264df54d2f4227f5"
+    },
+    {
+      "id": 18060,
+      "stem": "P[BD_M_2800]_FabricSkirt_Cloth",
+      "source": 2,
+      "index": 1483,
+      "operation": "copy",
+      "sha256": "4daacb15ea0ada3595b6238a9feeafea0b5075e4bb22ddae313f81b49fe95a98"
+    },
+    {
+      "id": 18061,
+      "stem": "P[BD_M_2800]_Belt",
+      "source": 2,
+      "index": 1479,
+      "operation": "copy",
+      "sha256": "49afbdde0caf0ddae16aacb179e701996cc2f7cb4673cbf3298fa079510f365b"
+    },
+    {
+      "id": 18062,
+      "stem": "P[BD_M_2800]_Belt_Cloth",
+      "source": 2,
+      "index": 1480,
+      "operation": "copy",
+      "sha256": "7fd5f8360d91a157510b1fd49e550d237531134ae3b214b347d76a9f7828c97a"
+    },
+    {
+      "id": 18063,
+      "stem": "P[BD_M_2800]_Fabric",
+      "source": 2,
+      "index": 1481,
+      "operation": "copy",
+      "sha256": "760029972ae910c6921bbf03d6ce8476c83c15dae542513f1b045db1d6cf498b"
+    },
+    {
+      "id": 18064,
+      "stem": "P[BD_M_2800]_Fabric_Cloth",
+      "source": 2,
+      "index": 1484,
+      "operation": "copy",
+      "sha256": "3375274b9207087470a2579acf213bacc6dab1a5691c26a4add77f29bd096bff"
+    },
+    {
+      "id": 18065,
+      "stem": "P[BD_M_2780]_Metal",
+      "source": 2,
+      "index": 1473,
+      "operation": "copy",
+      "sha256": "809df68e1e47b57c9639ba458d93d7baccac5c5c7e825849673404653328176c"
+    },
+    {
+      "id": 18066,
+      "stem": "P[BD_M_2780]_Belt",
+      "source": 2,
+      "index": 1470,
+      "operation": "copy",
+      "sha256": "fd4f436d9ce37b19756488efe60ccc54a92b323c9b75961dd1c76c48303b4450"
+    },
+    {
+      "id": 18067,
+      "stem": "P[BD_M_2780]_Chain",
+      "source": 2,
+      "index": 1471,
+      "operation": "copy",
+      "sha256": "6cb2839a02af87ddc93b82701533e6d55486e8c23be50fdf069feb6a66e3da81"
+    },
+    {
+      "id": 18068,
+      "stem": "P[BD_M_2780]_Chain_Cloth",
+      "source": 2,
+      "index": 1472,
+      "operation": "copy",
+      "sha256": "ed01eb95e9b990655598826a6e2c4003f350e305dd86b99676f22f01c3e97924"
+    },
+    {
+      "id": 18069,
+      "stem": "P[BD_M_2820]_Metal",
+      "source": 2,
+      "index": 1498,
+      "operation": "copy",
+      "sha256": "a8789addcb2a01168d7bf6e7552322054ba4fe7169c28024a21a8e2edb91dfd3"
+    },
+    {
+      "id": 18070,
+      "stem": "P[BD_M_2820]_Chain",
+      "source": 2,
+      "index": 1493,
+      "operation": "copy",
+      "sha256": "b869b615911666222730e9df4d4f2c27b8f32ddf6515c5fd7be59ed1e57c6bab"
+    },
+    {
+      "id": 18071,
+      "stem": "P[BD_M_2820]_Fabric",
+      "source": 2,
+      "index": 1496,
+      "operation": "copy",
+      "sha256": "d129f09aed2f5fa06c0896ae9caaf2296b80c6adda173f9c3d5d77adf8eaf406"
+    },
+    {
+      "id": 18072,
+      "stem": "P[BD_M_2820]_Fabric_cloth",
+      "source": 2,
+      "index": 1497,
+      "operation": "copy",
+      "sha256": "5733633f2ca5c928b3dd1528a988ffec683c5160b17abcbe1dc12946828f8701"
+    },
+    {
+      "id": 18073,
+      "stem": "P[BD_M_2820]_Chain_cloth",
+      "source": 2,
+      "index": 1495,
+      "operation": "copy",
+      "sha256": "8acd5b63de4a70d3c341cc1cb2815c383cc1f97fcf6992c4d9429f90ef5c8954"
+    },
+    {
+      "id": 18074,
+      "stem": "P[BD_M_2820]_Chain_02_cloth",
+      "source": 2,
+      "index": 1494,
+      "operation": "copy",
+      "sha256": "c0ccf5adcfa64114e21bd8335f6048fa78a2ec60ac2d97c44bac1b368e6bc89b"
+    },
+    {
+      "id": 18075,
+      "stem": "P[BD_M_2820]_Others",
+      "source": 2,
+      "index": 1499,
+      "operation": "copy",
+      "sha256": "c6f8e20a240b440422143e6dbf99278ac50227b533bd484d9fb943f6307d407d"
+    },
+    {
+      "id": 18076,
+      "stem": "P[BD_M_3020]_Fabric",
+      "source": 2,
+      "index": 1546,
+      "operation": "copy",
+      "sha256": "ef92a17f45e4ce8cb9e02aaab45cebf5794017dc26eb407fe34a9e986fd5baee"
+    },
+    {
+      "id": 18077,
+      "stem": "P[BD_M_3020]_Fabric_cloth",
+      "source": 2,
+      "index": 1547,
+      "operation": "copy",
+      "sha256": "e9ad32095aa36aa15a72b190aed2b238fb98a7f1353df4d3ef7c53aeb975df91"
+    },
+    {
+      "id": 18078,
+      "stem": "P[BD_M_3020]_Metal",
+      "source": 2,
+      "index": 1548,
+      "operation": "copy",
+      "sha256": "57b2bfabd4973f1bd781ac8ec3c7ea41d0de42ef468b4970fcf13bbc6e2b2e5e"
+    },
+    {
+      "id": 18079,
+      "stem": "P[BD_M_3060]_Metal",
+      "source": 2,
+      "index": 1573,
+      "operation": "copy",
+      "sha256": "36a5dd2b550fa4b518dd35ea57de99c4267e3712f4b6ccea6218055fff8b4e57"
+    },
+    {
+      "id": 18080,
+      "stem": "P[BD_M_3060]_Fabric",
+      "source": 2,
+      "index": 1570,
+      "operation": "copy",
+      "sha256": "5a22d59c6bb1f3c719d391b36337aa7e689b0df9fbbd549bbcc764ff64202e0e"
+    },
+    {
+      "id": 18081,
+      "stem": "P[BD_M_3060]_Chain",
+      "source": 2,
+      "index": 1567,
+      "operation": "copy",
+      "sha256": "fedbc801b4337e8da3f4b777687d5ea46a3abd443009a991ed76c64592de67d1"
+    },
+    {
+      "id": 18082,
+      "stem": "P[BD_M_3060]_Belt",
+      "source": 2,
+      "index": 1566,
+      "operation": "copy",
+      "sha256": "b1763f3994db82870d3141a9ea71b6bd6cff12c5c353d6a3c46e674e2be394ac"
+    },
+    {
+      "id": 18083,
+      "stem": "P[BD_M_3060]_Fabric_Cloth",
+      "source": 2,
+      "index": 1571,
+      "operation": "copy",
+      "sha256": "5050f1932be9a0cdb79731a6801afced8385c1d8706cccd9dda4a91e490750c1"
+    },
+    {
+      "id": 18084,
+      "stem": "P[BD_M_3060]_Chain_Cloth",
+      "source": 2,
+      "index": 1569,
+      "operation": "copy",
+      "sha256": "0a89bb69a5fe736b6f93efc0a1556643359f6f887d3719f6303fb67e722912d0"
+    },
+    {
+      "id": 18085,
+      "stem": "P[BD_M_3060]_ChainSingle_Cloth",
+      "source": 2,
+      "index": 1568,
+      "operation": "copy",
+      "sha256": "b786fa3f3ebc2325ddd81036c24a033e326dff746a9157bebf1e4ccd767814ff"
+    },
+    {
+      "id": 18086,
+      "stem": "P[BD_M_2790]_Fabric",
+      "source": 2,
+      "index": 1474,
+      "operation": "copy",
+      "sha256": "993bc8d2322df0eb13fbc3efe0b47d9ba96760220fc086a5508c8d8481ad494c"
+    },
+    {
+      "id": 18087,
+      "stem": "P[BD_M_2790]_Fabric_Cloth",
+      "source": 2,
+      "index": 1475,
+      "operation": "copy",
+      "sha256": "0d6a06efb9c6fe3698c58dcbbd0a83a62f383dc37be47e79463cfa6b51c07c5b"
+    },
+    {
+      "id": 18088,
+      "stem": "P[BD_M_2790]_Fur_Cloth",
+      "source": 2,
+      "index": 1477,
+      "operation": "copy",
+      "sha256": "15f8720b73132ee6a669fee2bd6e28ff24944f3825fc3985871c9ae5096de170"
+    },
+    {
+      "id": 18089,
+      "stem": "P[BD_M_2790]_Rope",
+      "source": 2,
+      "index": 1478,
+      "operation": "copy",
+      "sha256": "8c267bf1fd611ffb3aee7318433020b803e360387020162d5832275c6656689e"
+    },
+    {
+      "id": 18090,
+      "stem": "P[BD_M_3070]_Fabric",
+      "source": 2,
+      "index": 1576,
+      "operation": "copy",
+      "sha256": "82fb50c588ecb4f4d81d280c79bb0ce978d0432a18acf311fcc74ab5ca9e61cb"
+    },
+    {
+      "id": 18091,
+      "stem": "P[BD_M_3070]_Belt",
+      "source": 2,
+      "index": 1574,
+      "operation": "copy",
+      "sha256": "9f48eef2003fc6d6ef11787c496fd1e443ddc4efccfac643df1f229b71da0385"
+    },
+    {
+      "id": 18092,
+      "stem": "P[BD_M_3070]_Chain",
+      "source": 2,
+      "index": 1575,
+      "operation": "copy",
+      "sha256": "ed2ca47edf0fe666e9cdbe7757a46c35ae7b588842e0d32f52585c00e16bc35c"
+    },
+    {
+      "id": 18093,
+      "stem": "P[BD_M_3070]_Fabric_Cloth",
+      "source": 2,
+      "index": 1577,
+      "operation": "copy",
+      "sha256": "d89f5ba91c19951e3b450d837cb746afc14127a9ac24ef1423cca3fb006c3b63"
+    },
+    {
+      "id": 18094,
+      "stem": "P[BD_F_2760]_Fabric",
+      "source": 2,
+      "index": 1406,
+      "operation": "copy",
+      "sha256": "4e888ffb44fb4d8435f8dbd5f3b335481fca20c2e43cde1285d7206872fd527d"
+    },
+    {
+      "id": 18095,
+      "stem": "P[BD_F_2760]_Veil",
+      "source": 2,
+      "index": 1409,
+      "operation": "copy",
+      "sha256": "f571f7b3d1283a87f2222660b6d969716746b1e98936ad594d5c98f9655ca0e3"
+    },
+    {
+      "id": 18096,
+      "stem": "P[BD_F_2760]_Veil_Cloth",
+      "source": 2,
+      "index": 1410,
+      "operation": "copy",
+      "sha256": "1075e76f4577d99f4d3f918c625c0ce93c605223a8ceb1b4877c1eb63a55f7e4"
+    },
+    {
+      "id": 18097,
+      "stem": "P[BD_F_2760]_Fabric_cloth",
+      "source": 2,
+      "index": 1407,
+      "operation": "copy",
+      "sha256": "8ab9f5823ff0a5053c3b2410a0b3214fff33a5c5de5c7683fea3a0d93bb6b8a5"
+    },
+    {
+      "id": 18098,
+      "stem": "P[BD_F_2760]_Metal",
+      "source": 2,
+      "index": 1408,
+      "operation": "copy",
+      "sha256": "a4ba426eda3e56491186a3241e70cf2b9a885af1a50973134b6e2dc84b00c664"
+    },
+    {
+      "id": 18099,
+      "stem": "P[BD_M_2761]_Fabric",
+      "source": 2,
+      "index": 1459,
+      "operation": "copy",
+      "sha256": "8c4a6e094813b4774d3babfd46a5a4ff4e446bf716b1d80bf9fa3ba4b8aae33a"
+    },
+    {
+      "id": 18100,
+      "stem": "P[BD_M_2761]_Fabric_Cloth",
+      "source": 2,
+      "index": 1460,
+      "operation": "copy",
+      "sha256": "3f3a086f89692ed001a54c981e6ad83675af5e59858c2be05daecc6f90613a61"
+    },
+    {
+      "id": 18101,
+      "stem": "P[BD_M_2761]_Belt",
+      "source": 2,
+      "index": 1458,
+      "operation": "copy",
+      "sha256": "4a4d796fe1e5813e6e0e4131ce6c97e950ebfb4e7050e166d7e68a9da1c7b20a"
+    },
+    {
+      "id": 18102,
+      "stem": "P[BD_M_3010]_Metal",
+      "source": 2,
+      "index": 1544,
+      "operation": "copy",
+      "sha256": "b13d2a817fea4268d77333d1da4aaff6f79e2480e3064fef5eab4390a42b373d"
+    },
+    {
+      "id": 18103,
+      "stem": "P[BD_M_3010]_Fabric",
+      "source": 2,
+      "index": 1540,
+      "operation": "copy",
+      "sha256": "56392105a99a2c992578ad61f5fd7cfac0b29776c34f02badb0ece35c930aad4"
+    },
+    {
+      "id": 18104,
+      "stem": "P[BD_M_3010]_Fabric_Cloth",
+      "source": 2,
+      "index": 1541,
+      "operation": "copy",
+      "sha256": "d8306c931b64a109a0c90cc74d1c49527ea8858f6b0b74a73b264542a11bec8c"
+    },
+    {
+      "id": 18105,
+      "stem": "P[BD_M_3010]_Chain",
+      "source": 2,
+      "index": 1536,
+      "operation": "copy",
+      "sha256": "437ca012e43197b1abd39bd34c51b1c6c080035a97cd5d1956cb0878dec4954d"
+    },
+    {
+      "id": 18106,
+      "stem": "P[BD_M_3010]_Chain_Cloth",
+      "source": 2,
+      "index": 1539,
+      "operation": "copy",
+      "sha256": "ae80333454732119fbf3bcc35e70efdfe70bce41786cbd300fa2793cf00bbf5a"
+    },
+    {
+      "id": 18107,
+      "stem": "P[BD_M_3010]_Ornaments",
+      "source": 2,
+      "index": 1545,
+      "operation": "copy",
+      "sha256": "c5985ada4b1ad1f6300774089be0f32563c60638efd793cee0c083a3e77badae"
+    },
+    {
+      "id": 18108,
+      "stem": "P[BD_M_3010]_ChainSingle",
+      "source": 2,
+      "index": 1537,
+      "operation": "copy",
+      "sha256": "dd03eb6017d48a9f691a2c41c60f5567ac1147db7c202531bc9478c6da1a1157"
+    },
+    {
+      "id": 18109,
+      "stem": "P[BD_M_3010]_ChainSingle_Cloth",
+      "source": 2,
+      "index": 1538,
+      "operation": "copy",
+      "sha256": "ea5277533824d9f78262beef086b984133dda4308179d5ea38b1641b356ee10e"
+    },
+    {
+      "id": 18110,
+      "stem": "P[BD_M_3010]_Fur_Cloth",
+      "source": 2,
+      "index": 1542,
+      "operation": "copy",
+      "sha256": "8a7192107149d68029d2102608d94a0b65e52d9c0f6cda5154f565774ddf9fe3"
+    },
+    {
+      "id": 18111,
+      "stem": "P[BD_M_3010]_Inner",
+      "source": 2,
+      "index": 1543,
+      "operation": "copy",
+      "sha256": "aab63ea3ab87b6d52b87e9238b99c2bdbeb362587542c9d924714795408364ff"
+    },
+    {
+      "id": 18112,
+      "stem": "P[BD_M_3085]_Metal",
+      "source": 2,
+      "index": 1589,
+      "operation": "copy",
+      "sha256": "63331d011a8b9f12d24d7e1072ea61b0664f3646a9475e95fbcae15af2eca100"
+    },
+    {
+      "id": 18113,
+      "stem": "P[BD_M_3085]_Leather",
+      "source": 2,
+      "index": 1587,
+      "operation": "copy",
+      "sha256": "370489257ecf16435bbaedc3875f8a5c25db9e956d4a60cb9c96ab6de0f75fbe"
+    },
+    {
+      "id": 18114,
+      "stem": "P[BD_M_3085]_Fabric",
+      "source": 2,
+      "index": 1583,
+      "operation": "copy",
+      "sha256": "2506b6250091abe5729dd7f813f1a1b61777928799c7524c03a04aa86745379c"
+    },
+    {
+      "id": 18115,
+      "stem": "P[BD_M_3085]_Fabric_Cloth",
+      "source": 2,
+      "index": 1584,
+      "operation": "copy",
+      "sha256": "2fc82bdab409c08fedb4570e66aac25e1bd0cadb03b354b474d4d52ab896d38c"
+    },
+    {
+      "id": 18116,
+      "stem": "P[BD_M_3085]_Fur",
+      "source": 2,
+      "index": 1585,
+      "operation": "copy",
+      "sha256": "22d02aaf1f9d5385555c26c80e0ced033974cf30465fd28dbe55d75689ffcf52"
+    },
+    {
+      "id": 18117,
+      "stem": "P[BD_M_3085]_Fur_Cloth",
+      "source": 2,
+      "index": 1586,
+      "operation": "copy",
+      "sha256": "d8b66bc27ae84d1d7f0bff4f51cc2c7180405c60a4962797432d6ae618a96514"
+    },
+    {
+      "id": 18118,
+      "stem": "P[BD_M_3085]_Leather_Cloth",
+      "source": 2,
+      "index": 1588,
+      "operation": "copy",
+      "sha256": "70a2f5845700e7ee4ed4f22c8f69d6382d145d2dd965e1dafe71c7d89de7657f"
+    },
+    {
+      "id": 18119,
+      "stem": "P[BD_M_3085]_Chain",
+      "source": 2,
+      "index": 1582,
+      "operation": "copy",
+      "sha256": "56d55631c2f5b755ef928e16b41b8034a54814b3acfdc2d6b6b07ebcb4bf28c0"
+    },
+    {
+      "id": 18120,
+      "stem": "P[BD_M_3086]_Metal",
+      "source": 2,
+      "index": 1593,
+      "operation": "copy",
+      "sha256": "6b6488886ca96ebb30af9cbe58365cdbb966906ab274466b46a09cb2fbbd3335"
+    },
+    {
+      "id": 18121,
+      "stem": "P[BD_M_3086]_Leather",
+      "source": 2,
+      "index": 1592,
+      "operation": "copy",
+      "sha256": "fde63284c2aacf40608d40d1f807cf6ae82fc4f3bf3738f63a26c5a5e6d7babf"
+    },
+    {
+      "id": 18122,
+      "stem": "P[BD_M_3086]_Fabric",
+      "source": 2,
+      "index": 1590,
+      "operation": "copy",
+      "sha256": "6fdcdd39033df4247e6005c3db9b65cb2ed82ae7bb09f4643fdbd7651d167bc6"
+    },
+    {
+      "id": 18123,
+      "stem": "P[BD_M_3086]_Fabric_Cloth",
+      "source": 2,
+      "index": 1591,
+      "operation": "copy",
+      "sha256": "2f289ebc0dd2739d195509a0974c5e64ca255bae3deba77753a1ec5783da0141"
+    },
+    {
+      "id": 18124,
+      "stem": "P[BD_M_2700]_Fabric",
+      "source": 2,
+      "index": 1412,
+      "operation": "copy",
+      "sha256": "15202ff321c0fc9c47b26ccf170c8b271b97453df96a93794af6757f125ec2c0"
+    },
+    {
+      "id": 18125,
+      "stem": "P[BD_M_2700]_Leather",
+      "source": 2,
+      "index": 1414,
+      "operation": "copy",
+      "sha256": "b6931f0721718309ab768229ff028d7c5029cf54a01dd313af9f570f3f92c73d"
+    },
+    {
+      "id": 18126,
+      "stem": "P[BD_M_2700]_Metal",
+      "source": 2,
+      "index": 1415,
+      "operation": "copy",
+      "sha256": "a0f5a5817a891d59c9ff1c3fef0b9b611564213e07003c3d246e0eb19a1b6eae"
+    },
+    {
+      "id": 18127,
+      "stem": "P[BD_M_2700]_Fabric_Cloth",
+      "source": 2,
+      "index": 1413,
+      "operation": "copy",
+      "sha256": "fe649c9e18e0f7d51e3eda74a2a2389011604a14d97e570a589c5b1305b515b1"
+    },
+    {
+      "id": 18128,
+      "stem": "P[BD_M_2700]_Belt",
+      "source": 2,
+      "index": 1411,
+      "operation": "copy",
+      "sha256": "773bb176cc4890a667aa252ec1463e0d5ba47094b32fc500b168e3e66c98f3db"
+    },
+    {
+      "id": 18129,
+      "stem": "P[BD_M_2775]_Fabric",
+      "source": 2,
+      "index": 1465,
+      "operation": "copy",
+      "sha256": "4ebbaebcc4a19156c5e7c95042e735a422bac98e1507e87a4d495892af2287aa"
+    },
+    {
+      "id": 18130,
+      "stem": "P[BD_M_2775]_Fur",
+      "source": 2,
+      "index": 1468,
+      "operation": "copy",
+      "sha256": "c09f5268ee01f4820fc53e6d8bb7856e447c750837e35e55e80ad63dc5cc7c93"
+    },
+    {
+      "id": 18131,
+      "stem": "P[BD_M_2775]_Fabric_Cloth",
+      "source": 2,
+      "index": 1466,
+      "operation": "copy",
+      "sha256": "66594fdafc235f04772809f39bc7c0a345dc2068b480f72f113cceb98c4247d6"
+    },
+    {
+      "id": 18132,
+      "stem": "P[BD_M_2775]_Finger",
+      "source": 2,
+      "index": 1467,
+      "operation": "copy",
+      "sha256": "91b97def95dbeaa1b804069b623cbe7179285dfd1635978b75de963fe092362f"
+    },
+    {
+      "id": 18133,
+      "stem": "P[BD_M_2775]_Coat",
+      "source": 2,
+      "index": 1463,
+      "operation": "copy",
+      "sha256": "f96cea17eb66da7b767f951525a91044b7cf36cb8d3382ed2cdf6224afca2c98"
+    },
+    {
+      "id": 18134,
+      "stem": "P[BD_M_2775]_Coat_Cloth",
+      "source": 2,
+      "index": 1464,
+      "operation": "copy",
+      "sha256": "b656a1756f3c005ba224f9c2857a61fa37fee26a64311437bcec4f7fdc0d9210"
+    },
+    {
+      "id": 18135,
+      "stem": "P[BD_M_2775]_Fur_02",
+      "source": 2,
+      "index": 1469,
+      "operation": "copy",
+      "sha256": "b6b711c51b5405329e2cf1d0fbc778b774aa09d263a1d5035fdebe81306241d4"
+    },
+    {
+      "id": 18136,
+      "stem": "P[HD_M_2775]_Shell",
+      "source": 2,
+      "index": 1648,
+      "operation": "copy",
+      "sha256": "9d4abe1faff267913b2fec5bfa919db884bd3b51bdc2b68e62ca34ab12dc31a4"
+    },
+    {
+      "id": 18137,
+      "stem": "P[BD_M_3100]_Metal",
+      "source": 2,
+      "index": 1603,
+      "operation": "copy",
+      "sha256": "b866757b85dbb4670f21189241e35175c1776c7abe66a198b0a764373f0e2956"
+    },
+    {
+      "id": 18138,
+      "stem": "P[BD_M_3100]_Fabric",
+      "source": 2,
+      "index": 1602,
+      "operation": "copy",
+      "sha256": "0b5ec5e96aedc2d6ed3956a9b8e5dae85b17d5ba4079521a6acb4235c52678d1"
+    },
+    {
+      "id": 18139,
+      "stem": "P[BD_M_3100]_Cloak",
+      "source": 2,
+      "index": 1600,
+      "operation": "copy",
+      "sha256": "5f7d2a0d6b846a31d98bb32aebc4532b8b9fbd9c2ec04093792ab8e49813bce8"
+    },
+    {
+      "id": 18140,
+      "stem": "P[BD_M_3100]_Cloak_cloth",
+      "source": 2,
+      "index": 1601,
+      "operation": "copy",
+      "sha256": "0e8c1d4e76df9c2fefed76ab0c9e2731e4afc2281159628445c297f64dae6a3e"
+    },
+    {
+      "id": 18141,
+      "stem": "P[BD_M_2810]_Metal",
+      "source": 2,
+      "index": 1492,
+      "operation": "copy",
+      "sha256": "870f0b7752c494c9040de37caba78fda3c0a0279eae7a9f0577844f7719f5109"
+    },
+    {
+      "id": 18142,
+      "stem": "P[BD_M_2810]_Leather",
+      "source": 2,
+      "index": 1490,
+      "operation": "copy",
+      "sha256": "1a34f7f589614c9e6b31be4ea5ccd1ad094275816ab7b32e68f8864cf3b5dfec"
+    },
+    {
+      "id": 18143,
+      "stem": "P[BD_M_2810]_Fabric",
+      "source": 2,
+      "index": 1486,
+      "operation": "copy",
+      "sha256": "1d4c49ef45af491c40098af2caad03e8e95bec9e530141ada1cee82c1479b268"
+    },
+    {
+      "id": 18144,
+      "stem": "P[BD_M_2810]_Fabric_Cloth",
+      "source": 2,
+      "index": 1487,
+      "operation": "copy",
+      "sha256": "504f46055ec07bdfcf5206d01131484c41990d5556195c217fe80fb7ed0a38fc"
+    },
+    {
+      "id": 18145,
+      "stem": "P[BD_M_2810]_Fur",
+      "source": 2,
+      "index": 1488,
+      "operation": "copy",
+      "sha256": "20e7ac08a3b19c7ec44851212c711c41ba706347a1cc5b42da25e2df46c60216"
+    },
+    {
+      "id": 18146,
+      "stem": "P[BD_M_2810]_Leather_Cloth",
+      "source": 2,
+      "index": 1491,
+      "operation": "copy",
+      "sha256": "44ba836223ec97d6929f6118fd1d29ac80d4c8f3eae1266d74b3ff4cc9aed362"
+    },
+    {
+      "id": 18147,
+      "stem": "P[BD_M_2810]_Fur_02",
+      "source": 2,
+      "index": 1489,
+      "operation": "copy",
+      "sha256": "20b456e699e6eb3bcd302e625663bdaa340907f585851c7e55c7db37902c7a35"
+    },
+    {
+      "id": 18148,
+      "stem": "P[BD_M_3000]_Metal",
+      "source": 2,
+      "index": 1535,
+      "operation": "copy",
+      "sha256": "3a01b66888a630a2c44024eafb6d4e55934608184d0d15b1096271514cca6a99"
+    },
+    {
+      "id": 18149,
+      "stem": "P[BD_M_3000]_Fabric",
+      "source": 2,
+      "index": 1530,
+      "operation": "copy",
+      "sha256": "2b92d6ca0e992cb608f4fedaeff6709bebad6a68595df5422e66a3854ab6030d"
+    },
+    {
+      "id": 18150,
+      "stem": "P[BD_M_3000]_Leather",
+      "source": 2,
+      "index": 1533,
+      "operation": "copy",
+      "sha256": "e8862f439529d8752c6d060f3acbc1b1144cb8e9b41cbcc01a5620b0fd22116f"
+    },
+    {
+      "id": 18151,
+      "stem": "P[BD_M_3000]_Chain",
+      "source": 2,
+      "index": 1528,
+      "operation": "copy",
+      "sha256": "a317b7fc3aee89fed47918382690cd7d9d3b7a7e81e8d4c9dd1a2ed3c974d8f6"
+    },
+    {
+      "id": 18152,
+      "stem": "P[BD_M_3000]_ChainSingle",
+      "source": 2,
+      "index": 1529,
+      "operation": "copy",
+      "sha256": "4f562e6cb7bad1065a5d37120d3aca973cb98ec450976a08ebc1e06e51190a2e"
+    },
+    {
+      "id": 18153,
+      "stem": "P[BD_M_3000]_Fur",
+      "source": 2,
+      "index": 1532,
+      "operation": "copy",
+      "sha256": "b4966aa13495093af77935a1d9a2ba2f934d31325a964279ee95408cc7b3a3f3"
+    },
+    {
+      "id": 18154,
+      "stem": "P[BD_M_3000]_Fabric_Cloth",
+      "source": 2,
+      "index": 1531,
+      "operation": "copy",
+      "sha256": "098dcec3cc7c1d1915dc19673dbac6cd738113c2e5c6dee71052c46d798e33d5"
+    },
+    {
+      "id": 18155,
+      "stem": "P[BD_M_3000]_Leather_Cloth",
+      "source": 2,
+      "index": 1534,
+      "operation": "copy",
+      "sha256": "0fc27cb812a70ca81d856769e5333a681998f87dd282e5897d6a217e8667cc10"
+    },
+    {
+      "id": 18156,
+      "stem": "P[BD_M_2860]_Fabric",
+      "source": 2,
+      "index": 1520,
+      "operation": "copy",
+      "sha256": "04e06189ac7f6df9d3b8393b2274189dd890e5ba35feb4a6fe90591d4a7b53e2"
+    },
+    {
+      "id": 18157,
+      "stem": "P[BD_M_2860]_Leather",
+      "source": 2,
+      "index": 1524,
+      "operation": "copy",
+      "sha256": "3cf448c8a31ba65c2c8b39bd2acea3a106ea971d8e3b1be1c961bf23ca810fe0"
+    },
+    {
+      "id": 18158,
+      "stem": "P[BD_M_2860]_Metal",
+      "source": 2,
+      "index": 1526,
+      "operation": "copy",
+      "sha256": "f7cde8b77b78c735c0aefe257e8f80977dcb0d6f83eed2854606f73fd3cf9727"
+    },
+    {
+      "id": 18159,
+      "stem": "P[BD_M_2860]_Fur",
+      "source": 2,
+      "index": 1522,
+      "operation": "copy",
+      "sha256": "8bcb5b38a69eccefb36aee044b74c752a62832131ff8e0abf66fe67170c2c6eb"
+    },
+    {
+      "id": 18160,
+      "stem": "P[BD_M_2860]_Belt",
+      "source": 2,
+      "index": 1519,
+      "operation": "copy",
+      "sha256": "389f5c897f035e167f0ff2ef41b48705c45a7a325c4b1ddd5fa3c334defbc270"
+    },
+    {
+      "id": 18161,
+      "stem": "P[BD_M_2860]_Fabric_Cloth",
+      "source": 2,
+      "index": 1521,
+      "operation": "copy",
+      "sha256": "f95474fab6b789c1094496ff53f6412ef6faed5a70d1a46335caf1f6c3c7366e"
+    },
+    {
+      "id": 18162,
+      "stem": "P[BD_M_2860]_Fur_Cloth",
+      "source": 2,
+      "index": 1523,
+      "operation": "copy",
+      "sha256": "f45460c9950f5fee3d00975e33f611510f51b354c2f18d60348f652d53cfa959"
+    },
+    {
+      "id": 18163,
+      "stem": "P[BD_M_3040]_Stone",
+      "source": 2,
+      "index": 1556,
+      "operation": "copy",
+      "sha256": "cdf20ddf1d653d9074dda05455f21e35feacdadcd6497fb2aadebe804e434cfc"
+    },
+    {
+      "id": 18164,
+      "stem": "P[BD_M_3040]_Feather",
+      "source": 2,
+      "index": 1554,
+      "operation": "copy",
+      "sha256": "a245acc906e4f8a23669aff096c13ece0e3c5ba2a7eccc5f81f360c40081696c"
+    },
+    {
+      "id": 18165,
+      "stem": "P[BD_M_3040]_Feather_Cloth",
+      "source": 2,
+      "index": 1555,
+      "operation": "copy",
+      "sha256": "ccbaa9253e8a40acff1d0dec8352819fe5462b2d7c39c2befb02ab00f46b9c57"
+    },
+    {
+      "id": 18166,
+      "stem": "P[BD_M_3040]_Stone_Cloth",
+      "source": 2,
+      "index": 1557,
+      "operation": "copy",
+      "sha256": "51fc8945a746d81e7c3948ab1eb2c896b41e8b057020c2c8daf7f2bc9a80bf61"
+    },
+    {
+      "id": 18167,
+      "stem": "P[BD_M_2770]_Fabric",
+      "source": 2,
+      "index": 1461,
+      "operation": "copy",
+      "sha256": "734dda264e00a2bb9261f57cb792a44d0c75c5faf2b1e699e0a0b91af788645d"
+    },
+    {
+      "id": 18168,
+      "stem": "P[BD_M_2770]_Fabric_Cloth",
+      "source": 2,
+      "index": 1462,
+      "operation": "copy",
+      "sha256": "65adb51dcc16d00d47fabf4884f69931b13d9f60531a68457c33a201214a6212"
+    },
+    {
+      "id": 18169,
+      "stem": "P[BD_M_3080]_Metal",
+      "source": 2,
+      "index": 1581,
+      "operation": "copy",
+      "sha256": "7df82f80d98f964c48f5bd3fc27d74e7f8f507b0c6698fdff1bcbf2b34c4611d"
+    },
+    {
+      "id": 18170,
+      "stem": "P[BD_M_3080]_Leather",
+      "source": 2,
+      "index": 1580,
+      "operation": "copy",
+      "sha256": "6e8aa2bd0d4a9600e67627381519d0a38b25183de8206be977eaa7759407da1a"
+    },
+    {
+      "id": 18171,
+      "stem": "P[BD_M_3080]_Fabric",
+      "source": 2,
+      "index": 1578,
+      "operation": "copy",
+      "sha256": "db536610a353f62137b55f9eb147b5f4515753be19324a66bd6a3bc1febe6736"
+    },
+    {
+      "id": 18172,
+      "stem": "P[BD_M_3080]_Fabric_Cloth",
+      "source": 2,
+      "index": 1579,
+      "operation": "copy",
+      "sha256": "44ae017280652c6eb7b6085b5005b456486e23e40bcca7685603e48f136208ac"
+    },
+    {
+      "id": 18173,
+      "stem": "P[BD_M_2850]_metal",
+      "source": 2,
+      "index": 1518,
+      "operation": "copy",
+      "sha256": "67ac671e546da5165c15a6fec664e7a607ea713cf48314c8b255cb9ea3e034a7"
+    },
+    {
+      "id": 18174,
+      "stem": "P[BD_M_2850]_fabric",
+      "source": 2,
+      "index": 1514,
+      "operation": "copy",
+      "sha256": "0592640186c9408a92c2728ef717dd52b11a34336a59fef1b5680d59084898ca"
+    },
+    {
+      "id": 18175,
+      "stem": "P[BD_M_2850]_leather",
+      "source": 2,
+      "index": 1517,
+      "operation": "copy",
+      "sha256": "821f4c6f3b36d7ea9903d1a979080a2d285aa17dd390f398cdf64c519f79c4dc"
+    },
+    {
+      "id": 18176,
+      "stem": "P[BD_M_2850]_fabric_cloth",
+      "source": 2,
+      "index": 1515,
+      "operation": "copy",
+      "sha256": "0c742bdf244326022116557e40798b18c45818475a18679a9bcc6e7269fef980"
+    },
+    {
+      "id": 18177,
+      "stem": "P[BD_M_2850]_Fur",
+      "source": 2,
+      "index": 1516,
+      "operation": "copy",
+      "sha256": "7d50dda5bd3b57064c65f042a1f873d951258e3103f8f00cdf0fb338ef1f2258"
+    },
+    {
+      "id": 18178,
+      "stem": "P[BD_M_2720]_Metal",
+      "source": 2,
+      "index": 1422,
+      "operation": "copy",
+      "sha256": "b68be9c9b0108e6921319c1b3ae616adfb3dfdf8b8f4a6c6dce611403ddd99f4"
+    },
+    {
+      "id": 18179,
+      "stem": "P[BD_M_2720]_Leather",
+      "source": 2,
+      "index": 1421,
+      "operation": "copy",
+      "sha256": "d88e041854f3dc35dd607ec4baead1a974864a249f431c778ee206e1df8ea425"
+    },
+    {
+      "id": 18180,
+      "stem": "P[BD_M_2720]_Fur",
+      "source": 2,
+      "index": 1420,
+      "operation": "copy",
+      "sha256": "078162ea631c7338960a0bf6e69d7557cab9f4c0f9d056f68d048ea7f159655a"
+    },
+    {
+      "id": 18181,
+      "stem": "P[BD_M_2730]_Chain_Cloth",
+      "source": 2,
+      "index": 1426,
+      "operation": "copy",
+      "sha256": "cbe68874ae2af4aacb53987f541ab0ddfa1e6d3a86bccc3c9401fd26c74badfa"
+    },
+    {
+      "id": 18182,
+      "stem": "P[BD_M_2730]_Metal_Cloth",
+      "source": 2,
+      "index": 1431,
+      "operation": "copy",
+      "sha256": "2c2ae53470fbc765715ff3fe324f7913d27c8ba94e072743244c0d1d0267ccae"
+    },
+    {
+      "id": 18183,
+      "stem": "P[BD_M_2730]_Metal",
+      "source": 2,
+      "index": 1430,
+      "operation": "copy",
+      "sha256": "02978c3348439b9a6e8f2f2b7f4a364ec3ae669b83f84c32968ceee80f3f4403"
+    },
+    {
+      "id": 18184,
+      "stem": "P[BD_M_2730]_Leather",
+      "source": 2,
+      "index": 1429,
+      "operation": "copy",
+      "sha256": "60a93257c8f7272c2e0065f728376a00deb6e53bc8460ea55cd408ad356c7fd2"
+    },
+    {
+      "id": 18185,
+      "stem": "P[BD_M_2730]_Chain",
+      "source": 2,
+      "index": 1425,
+      "operation": "copy",
+      "sha256": "07246323a0b370977ffd4f68ce56d5ea37560f4b0511e95cd15532d48c4af8a9"
+    },
+    {
+      "id": 18186,
+      "stem": "P[BD_M_2730]_Fabric",
+      "source": 2,
+      "index": 1427,
+      "operation": "copy",
+      "sha256": "93198adfc923aeb9ce6e60c784fe79e3afcbd0a2b3d24358c98168e5c17b71db"
+    },
+    {
+      "id": 18187,
+      "stem": "P[BD_M_2730]_Fabric_Cloth",
+      "source": 2,
+      "index": 1428,
+      "operation": "copy",
+      "sha256": "bd7ac7c20657dec3ddbeea94dafe6af509da73afea3a83ef68768e67d8de8b2e"
+    },
+    {
+      "id": 18188,
+      "stem": "P[BD_M_3050]_Fabric",
+      "source": 2,
+      "index": 1563,
+      "operation": "copy",
+      "sha256": "2e8570664bb7b568366b21ea60e50851d110fb88e3a244160ae7e6ca9c894d75"
+    },
+    {
+      "id": 18189,
+      "stem": "P[BD_M_3050]_Metal",
+      "source": 2,
+      "index": 1565,
+      "operation": "copy",
+      "sha256": "c17ba3a60ecb1985f1150f93bf799a5da09eb4569c504f98c386784611bfdfb0"
+    },
+    {
+      "id": 18190,
+      "stem": "P[BD_M_3050]_Chain",
+      "source": 2,
+      "index": 1559,
+      "operation": "copy",
+      "sha256": "f5a2b904e8eebbc68813e868bda2d029140b094fc1a38c3acd2cb4f3d4dde5cb"
+    },
+    {
+      "id": 18191,
+      "stem": "P[BD_M_3050]_Fabric_cloth",
+      "source": 2,
+      "index": 1564,
+      "operation": "copy",
+      "sha256": "a1b1858936c621e4cc07863955b4b086287f3be984c2afa24c0ca8f17999975d"
+    },
+    {
+      "id": 18192,
+      "stem": "P[BD_M_3050]_Chain_cloth",
+      "source": 2,
+      "index": 1562,
+      "operation": "copy",
+      "sha256": "1f2c37dc778eb2a9ca70b2f9bade5bef4d88b4bfd94317f1ceeece97fc16fe35"
+    },
+    {
+      "id": 18193,
+      "stem": "P[BD_M_3050]_Belt",
+      "source": 2,
+      "index": 1558,
+      "operation": "copy",
+      "sha256": "b27427d1b36d134b058dd45cc8dfb80068e3731a8e290b4c3d21767133b8d98b"
+    },
+    {
+      "id": 18194,
+      "stem": "P[BD_M_3050]_ChainSingle",
+      "source": 2,
+      "index": 1560,
+      "operation": "copy",
+      "sha256": "3dde6ef8a87610413cb161365f521ad4144ee89a08ef04c4d219c13495530947"
+    },
+    {
+      "id": 18195,
+      "stem": "P[BD_M_3050]_ChainSingle_Cloth",
+      "source": 2,
+      "index": 1561,
+      "operation": "copy",
+      "sha256": "33bb4f0c36e59fde1fb0cf7757cdc3d1ac973edfc8add5fff84cb8a9901b6d32"
+    },
+    {
+      "id": 18196,
+      "stem": "P[BD_M_3030]_Metal",
+      "source": 2,
+      "index": 1552,
+      "operation": "copy",
+      "sha256": "89ec8b14a0d31ec77950583cf9eb1bca53449edf1a40d9df26ac5b7f0627cc10"
+    },
+    {
+      "id": 18197,
+      "stem": "P[BD_M_3030]_Chain",
+      "source": 2,
+      "index": 1549,
+      "operation": "copy",
+      "sha256": "8e101831f2b752f5ac7d418eef706db8f3f60fe1b710c1403d0c7e04677181da"
+    },
+    {
+      "id": 18198,
+      "stem": "P[BD_M_3030]_Fabric",
+      "source": 2,
+      "index": 1550,
+      "operation": "copy",
+      "sha256": "4831e1468f3714b3d3a59d7fc072fedf3e36c984eaae16796675dcfc113aebd5"
+    },
+    {
+      "id": 18199,
+      "stem": "P[BD_M_3030]_Fabric_Cloth",
+      "source": 2,
+      "index": 1551,
+      "operation": "copy",
+      "sha256": "01d99b15ddc03346e420078b1a04cde5ffd6dbc23b3c8f3e0c2073dc571d39b9"
+    },
+    {
+      "id": 18200,
+      "stem": "P[BD_M_3030]_Metal_Cloth",
+      "source": 2,
+      "index": 1553,
+      "operation": "copy",
+      "sha256": "eda2c4628ac0c4fb998f445ac0696e73bd79b87bc5d30292f7d21068f3a211cd"
+    },
+    {
+      "id": 18201,
+      "stem": "P[BD_M_2735]_Metal",
+      "source": 2,
+      "index": 1434,
+      "operation": "copy",
+      "sha256": "b20d9f094d0dfd5f94875ace827e89d3a59c97de5c033a24a4f994b595e7f905"
+    },
+    {
+      "id": 18202,
+      "stem": "P[BD_M_2735]_Leather",
+      "source": 2,
+      "index": 1432,
+      "operation": "copy",
+      "sha256": "730b81da2ad0c4342f75269f4e278fcfca2c3a909c3108744604a2c3c91ce0e0"
+    },
+    {
+      "id": 18203,
+      "stem": "P[BD_M_2730]_Belt",
+      "source": 2,
+      "index": 1424,
+      "operation": "copy",
+      "sha256": "7a5502349e0417f0202a202b0f715c9ecba10e5c1213aaa527ede6a863c8bbba"
+    },
+    {
+      "id": 18204,
+      "stem": "P[BD_M_2735]_Leather_Cloth",
+      "source": 2,
+      "index": 1433,
+      "operation": "copy",
+      "sha256": "1900c7113c5bb1a13cf02c03c84d62956d6496e4fc2622e4287652baf1a794fc"
+    },
+    {
+      "id": 18205,
+      "stem": "P[BD_M_2050]_Pattern",
+      "source": 1,
+      "index": 12756,
+      "operation": "copy",
+      "sha256": "7042e21dafe9e3df68cb4b43395cac8059278336d860ec0d0055825d54eaf292"
+    },
+    {
+      "id": 18206,
+      "stem": "P[BD_M_2050]_Pattern_Cloth",
+      "source": 1,
+      "index": 12757,
+      "operation": "copy",
+      "sha256": "143881ff4608f69ff10b207fa9b1862e7fc053ecdb739fea03fb0accb91719ea"
+    },
+    {
+      "id": 18207,
+      "stem": "P[BD_M_2830]_Metal",
+      "source": 2,
+      "index": 1505,
+      "operation": "copy",
+      "sha256": "3cb91bbc9a2d90a89cd4decc602a687e61c7ed2cd9d54c38423fdda38d78d926"
+    },
+    {
+      "id": 18208,
+      "stem": "P[BD_M_2830]_Fabric",
+      "source": 2,
+      "index": 1501,
+      "operation": "copy",
+      "sha256": "ffadf7829f7797628af709a056492158a0747eabc350bbeb65dc40de554bc8bc"
+    },
+    {
+      "id": 18209,
+      "stem": "P[BD_M_2830]_Belt",
+      "source": 2,
+      "index": 1500,
+      "operation": "copy",
+      "sha256": "7459b57bec917dde96b22aa7dd4ffd35f497005014e27368fcd528def0746ffa"
+    },
+    {
+      "id": 18210,
+      "stem": "P[BD_M_2830]_Hair",
+      "source": 2,
+      "index": 1503,
+      "operation": "copy",
+      "sha256": "9d8aaaca92c5b151e2695fd07921161d1839b634bedaf796fde876f018eb446f"
+    },
+    {
+      "id": 18211,
+      "stem": "P[BD_M_2830]_Metal_Cloth",
+      "source": 2,
+      "index": 1506,
+      "operation": "copy",
+      "sha256": "fc1ff559e02ec447ae106390fdca24f3dd3a246e736c4f448b2c8a7cf82e138a"
+    },
+    {
+      "id": 18212,
+      "stem": "P[BD_M_2830]_Fabric_Cloth",
+      "source": 2,
+      "index": 1502,
+      "operation": "copy",
+      "sha256": "116576d0ec98827157718fc296e8a3c99acf0e94d26269684022d1f65d3adbd8"
+    },
+    {
+      "id": 18213,
+      "stem": "P[BD_M_2830]_Hair_Cloth",
+      "source": 2,
+      "index": 1504,
+      "operation": "copy",
+      "sha256": "f1f043e1135646a1b69e27e6165b25c70b9d0ddff4c9db3cf4b3b6991d1deb1c"
+    },
+    {
+      "id": 18214,
+      "stem": "P[BD_M_3090]_Metal",
+      "source": 2,
+      "index": 1598,
+      "operation": "copy",
+      "sha256": "91490c35b9fb834a089e697a33e6de790cf0d9dbf2f224de1ee51b4877fe4fc4"
+    },
+    {
+      "id": 18215,
+      "stem": "P[BD_M_3090]_Fabric",
+      "source": 2,
+      "index": 1595,
+      "operation": "copy",
+      "sha256": "cc3b1b66de63644fec1077268edee853e36a013dfe28ecf028110b00c21c9146"
+    },
+    {
+      "id": 18216,
+      "stem": "P[BD_M_3090]_Belt",
+      "source": 2,
+      "index": 1594,
+      "operation": "copy",
+      "sha256": "ce17f06c98917d94f54406a2557a2279e5e6bf921ef0936056cf2e9918731dcf"
+    },
+    {
+      "id": 18217,
+      "stem": "P[BD_M_3090]_Fabric_Cloth",
+      "source": 2,
+      "index": 1596,
+      "operation": "copy",
+      "sha256": "13decc409c9946751388367bef3fc77938d9c07ff16dd03abc44b9f94b6e7203"
+    },
+    {
+      "id": 18218,
+      "stem": "P[BD_M_3090]_Inner",
+      "source": 2,
+      "index": 1597,
+      "operation": "copy",
+      "sha256": "168542264ce160f63e60214ccc473ed7c9ffbf2cddb2307469b0d5d5a5d2359b"
+    },
+    {
+      "id": 18219,
+      "stem": "P[BD_M_3130]_Fabric",
+      "source": 2,
+      "index": 1613,
+      "operation": "copy",
+      "sha256": "abf710f31675fecab3c3aea0a9e0cc6402b798c8927d30ac4e3be770b409d05c"
+    },
+    {
+      "id": 18220,
+      "stem": "P[BD_M_3130]_Belt",
+      "source": 2,
+      "index": 1611,
+      "operation": "copy",
+      "sha256": "48e23cc59890af5d290d7df631d879ff77798044b635220d33df26be35b7d448"
+    },
+    {
+      "id": 18221,
+      "stem": "P[BD_M_3130]_Hood",
+      "source": 2,
+      "index": 1615,
+      "operation": "copy",
+      "sha256": "47979b5e7432b78ca381e6e85ad8ba27f28d985d40bc6470f8e86a9d1d21c827"
+    },
+    {
+      "id": 18222,
+      "stem": "P[BD_M_3130]_Chain",
+      "source": 2,
+      "index": 1612,
+      "operation": "copy",
+      "sha256": "b6c594f0da64ac3f6d1709587da9761b54a1e52dfa05c7753a19beeb3267dd08"
+    },
+    {
+      "id": 18223,
+      "stem": "P[BD_M_3130]_Fabric_cloth",
+      "source": 2,
+      "index": 1614,
+      "operation": "copy",
+      "sha256": "4fd233d3a23224df4c1af9839575f036080cafac4a5cb8d65fc0323a6fcce5a7"
+    },
+    {
+      "id": 18224,
+      "stem": "P[BD_M_2750]_Leather",
+      "source": 2,
+      "index": 1455,
+      "operation": "copy",
+      "sha256": "97aa40f2e2ab0895cd4764f87bde648833f9a39dce97ccd6628c9438625ee13d"
+    },
+    {
+      "id": 18225,
+      "stem": "P[BD_M_2750]_Hair",
+      "source": 2,
+      "index": 1452,
+      "operation": "copy",
+      "sha256": "5867f4f2ce6c4c086715be6b465c806ddb86e624c31652c44031d7fd287b4876"
+    },
+    {
+      "id": 18226,
+      "stem": "P[BD_M_2750]_Leather_Cloth",
+      "source": 2,
+      "index": 1456,
+      "operation": "copy",
+      "sha256": "6e9571e4188ffb112d9d2a4a25e0a3add5167ef028fc47874ede223b6f018c11"
+    },
+    {
+      "id": 18227,
+      "stem": "P[BD_M_2750]_Hair_Cloth",
+      "source": 2,
+      "index": 1453,
+      "operation": "copy",
+      "sha256": "09ccd2980940a13e07c88aa789e3a05dc2d1a07f2493a54ba53b648401b19ef2"
+    },
+    {
+      "id": 18228,
+      "stem": "P[BD_M_2750]_Metal",
+      "source": 2,
+      "index": 1457,
+      "operation": "copy",
+      "sha256": "0bf0f650f34cd5c47f9a1003014c76b1cd27dfe76d1c0dccc0bc62a4916ce06d"
+    },
+    {
+      "id": 18229,
+      "stem": "P[BD_M_2750]_Fabric",
+      "source": 2,
+      "index": 1450,
+      "operation": "copy",
+      "sha256": "316e56fa33e16fdfcae19defb10138db7371b80436571474844cb2645008fe4c"
+    },
+    {
+      "id": 18230,
+      "stem": "P[BD_M_2750]_Hair_Mantle",
+      "source": 2,
+      "index": 1454,
+      "operation": "copy",
+      "sha256": "692d006484f07ff0013bfa9174c23ddbed1f920835f44a19a9feace865389076"
+    },
+    {
+      "id": 18231,
+      "stem": "P[BD_M_2750]_Fabric_Cloth",
+      "source": 2,
+      "index": 1451,
+      "operation": "copy",
+      "sha256": "c60becd8800852e0f3fb3344fd492f820ebd8433ed1603e91de8ed0706b9d9fe"
+    },
+    {
+      "id": 18232,
+      "stem": "P[BD_M_2710]_Metal",
+      "source": 2,
+      "index": 1419,
+      "operation": "copy",
+      "sha256": "b6752843a04725aef71e7084cc60e508859ffadf2d74541b0218cb04079c30f8"
+    },
+    {
+      "id": 18233,
+      "stem": "P[BD_M_2710]_Belt",
+      "source": 2,
+      "index": 1416,
+      "operation": "copy",
+      "sha256": "d141bd83571e5659ab36d04da912e00a978717d61146b5d55203935c8cfe578d"
+    },
+    {
+      "id": 18234,
+      "stem": "P[BD_M_2710]_Fabric",
+      "source": 2,
+      "index": 1417,
+      "operation": "copy",
+      "sha256": "d0a35fbd1f74bea04654449c3818678da43fcd90111539e0ceb444268a02f32f"
+    },
+    {
+      "id": 18235,
+      "stem": "P[BD_M_2710]_Leather",
+      "source": 2,
+      "index": 1418,
+      "operation": "copy",
+      "sha256": "a646890ee4f28e6fb9a26bbd1283d7094a09948a306a193c826b31f354ac1a03"
+    },
+    {
+      "id": 18236,
+      "stem": "P[BD_M_3110]_Metal",
+      "source": 2,
+      "index": 1610,
+      "operation": "copy",
+      "sha256": "311f2157657fd28bf5f9570ca80090105aaa3a46ec281ef180bf5538ee23d762"
+    },
+    {
+      "id": 18237,
+      "stem": "P[BD_M_3110]_Leather",
+      "source": 2,
+      "index": 1608,
+      "operation": "copy",
+      "sha256": "b31fd0c211e54b909490b6b353f7c57fd8e8583f039685ecfa90841ddb7821cb"
+    },
+    {
+      "id": 18238,
+      "stem": "P[BD_M_3110]_Chain",
+      "source": 2,
+      "index": 1604,
+      "operation": "copy",
+      "sha256": "0f1f2fe2f4226af8fd45e47a82b1169292b3e064fa5206befab037afcef5fcbb"
+    },
+    {
+      "id": 18239,
+      "stem": "P[BD_M_3110]_Fur",
+      "source": 2,
+      "index": 1607,
+      "operation": "copy",
+      "sha256": "775785b46b5d6eeda3da4c5819982a91fdbf205f6a71c0a6a051717a91e9760f"
+    },
+    {
+      "id": 18240,
+      "stem": "P[BD_M_3110]_Fabric",
+      "source": 2,
+      "index": 1605,
+      "operation": "copy",
+      "sha256": "131febcc55ab63c0205d737598d4f396e1bb18edb233a147b93a1fd1a35a77a2"
+    },
+    {
+      "id": 18241,
+      "stem": "P[BD_M_3110]_Fabric_Cloth",
+      "source": 2,
+      "index": 1606,
+      "operation": "copy",
+      "sha256": "c0f9167bd0cf4db3840f4078682f7fc973065eb6bcfbc10f3211e4cded55a891"
+    },
+    {
+      "id": 18242,
+      "stem": "P[BD_M_3110]_Leather_Cloth",
+      "source": 2,
+      "index": 1609,
+      "operation": "copy",
+      "sha256": "875f3426ba3d1ca1f7d4096af0ff8c5c0782c74f709a504d7d171e8013c8f966"
+    },
+    {
+      "id": 18243,
+      "stem": "P[AM_M_2800]_Leather",
+      "source": 2,
+      "index": 1363,
+      "operation": "copy",
+      "sha256": "a4acbf9fb1fdc2559f7b08e4ceecb92d92b8c19398c73f68a1c21ac828f7babc"
+    },
+    {
+      "id": 18244,
+      "stem": "P[AM_M_3020]_Metal",
+      "source": 2,
+      "index": 1381,
+      "operation": "copy",
+      "sha256": "92cc6375542a6fbc046acad2a90c55400f8546cac77250b09c6f59f985ff50bf"
+    },
+    {
+      "id": 18245,
+      "stem": "P[AM_M_3060]_Metal",
+      "source": 2,
+      "index": 1388,
+      "operation": "copy",
+      "sha256": "568244f3885596c9a67943eb59e4c06b8e763675ddc8d2054bf163499d77780e"
+    },
+    {
+      "id": 18246,
+      "stem": "P[AM_M_3060]_Leather",
+      "source": 2,
+      "index": 1387,
+      "operation": "copy",
+      "sha256": "83db44df4334079f1d3b579be3befa39f6d82613aba5cb62fb07b2b3f2c623ba"
+    },
+    {
+      "id": 18247,
+      "stem": "P[AM_M_2790]_Fabric",
+      "source": 2,
+      "index": 1361,
+      "operation": "copy",
+      "sha256": "ab0a3b21375a446aea1e1efbe5b46b8d2f2082a4269e8fda2e619e8d8fa1f131"
+    },
+    {
+      "id": 18248,
+      "stem": "P[AM_M_2790]_Fur",
+      "source": 2,
+      "index": 1362,
+      "operation": "copy",
+      "sha256": "66523153b1284f219bedfd1ee89d5246fe9356f36d19d478f138196ab42e7ba9"
+    },
+    {
+      "id": 18249,
+      "stem": "P[AM_M_3070]_Metal",
+      "source": 2,
+      "index": 1390,
+      "operation": "copy",
+      "sha256": "a14be7ffdf662761375226e8a3f7445f67da3d395b761e3953527023b424bfc3"
+    },
+    {
+      "id": 18250,
+      "stem": "P[AM_M_3070]_Leather",
+      "source": 2,
+      "index": 1389,
+      "operation": "copy",
+      "sha256": "fa1684666c41a2a1eb2ee72c5d4da90bd8a4ce6e676c5dd170017ee7f89ec282"
+    },
+    {
+      "id": 18251,
+      "stem": "P[AM_F_2760]_Metal",
+      "source": 2,
+      "index": 1343,
+      "operation": "copy",
+      "sha256": "d4e4e176f42f62acd944848b8f45d697008bce7046299a3d155090ac91621d01"
+    },
+    {
+      "id": 18252,
+      "stem": "P[AM_M_3010]_Metal",
+      "source": 2,
+      "index": 1380,
+      "operation": "copy",
+      "sha256": "84e647994b7f119f15d508a01511ae9d20246a5d7632cbc8975a94d815afc77f"
+    },
+    {
+      "id": 18253,
+      "stem": "P[AM_M_3010]_Fabric",
+      "source": 2,
+      "index": 1379,
+      "operation": "copy",
+      "sha256": "c515f8cb37eb9c55bbe79ac5c4dffd769198f259b592e0a3e5afb1fb60745d76"
+    },
+    {
+      "id": 18254,
+      "stem": "P[AM_M_3010]_Chain",
+      "source": 2,
+      "index": 1378,
+      "operation": "copy",
+      "sha256": "92c5e67b266708ed7d0d629f105d05b7aa37dbd981dedf567a9aee5245e44048"
+    },
+    {
+      "id": 18255,
+      "stem": "P[AM_M_3010]_Belt",
+      "source": 2,
+      "index": 1377,
+      "operation": "copy",
+      "sha256": "0b67df7af2f5ca31e0076344c090f06ab17583cb16b461c4f98738b12517ff42"
+    },
+    {
+      "id": 18256,
+      "stem": "P[AM_M_3086]_Metal",
+      "source": 2,
+      "index": 1394,
+      "operation": "copy",
+      "sha256": "8e8c972488a352643f9768025808afd4fcbf46a88d82e58dc13f7cd89401a0ee"
+    },
+    {
+      "id": 18257,
+      "stem": "P[AM_M_3086]_Chain",
+      "source": 2,
+      "index": 1393,
+      "operation": "copy",
+      "sha256": "c252befe887b47b77a714e72d9d085053660d39dfaf5958fa65d12f473008c28"
+    },
+    {
+      "id": 18258,
+      "stem": "P[AM_M_2700]_Fabric_02",
+      "source": 2,
+      "index": 1345,
+      "operation": "copy",
+      "sha256": "0712e7762cc1d2b8ccaac6d3c78108d22da93dfc4542b756fee017583e2c46de"
+    },
+    {
+      "id": 18259,
+      "stem": "P[AM_M_2700]_Fabric",
+      "source": 2,
+      "index": 1344,
+      "operation": "copy",
+      "sha256": "a0d1e727ef109bf6eb5bb43267e77ee056340c742de23d729adf35ca7f180140"
+    },
+    {
+      "id": 18260,
+      "stem": "P[AM_M_3100]_Metal",
+      "source": 2,
+      "index": 1398,
+      "operation": "copy",
+      "sha256": "347a1793aded8ec6cea9d488891eee4e432f1fcf86cbadd025ac18a48289a6f6"
+    },
+    {
+      "id": 18261,
+      "stem": "P[AM_M_2810]_Metal",
+      "source": 2,
+      "index": 1365,
+      "operation": "copy",
+      "sha256": "b81d4042c5cfbe187bfe890d61119fb0cea2303330bc8b5577c70adcf4a469d9"
+    },
+    {
+      "id": 18262,
+      "stem": "P[AM_M_2810]_Leather",
+      "source": 2,
+      "index": 1364,
+      "operation": "copy",
+      "sha256": "274ac2e9a47273565c726c9c00090e506fba37ca622ee454f3fd4a3d8c770ce4"
+    },
+    {
+      "id": 18263,
+      "stem": "P[AM_M_3000]_Metal",
+      "source": 2,
+      "index": 1376,
+      "operation": "copy",
+      "sha256": "944b76365203b7426c6741d9f434f98fe25e43377c4b021e3b116044bf6211ca"
+    },
+    {
+      "id": 18264,
+      "stem": "P[AM_M_3000]_Leather",
+      "source": 2,
+      "index": 1375,
+      "operation": "copy",
+      "sha256": "de925800ba14544b4d198c9a98ba247ae66e8f2b7fc91b5437b6ff99c67dd7c7"
+    },
+    {
+      "id": 18265,
+      "stem": "P[AM_M_2780]_Metal",
+      "source": 2,
+      "index": 1360,
+      "operation": "copy",
+      "sha256": "56c6d737016060c1ce79c6e25d6a7cbd62b10065063e35683682847ad5fe43f5"
+    },
+    {
+      "id": 18266,
+      "stem": "P[AM_M_2780]_Leather",
+      "source": 2,
+      "index": 1359,
+      "operation": "copy",
+      "sha256": "b9f1d1a2c0498e4709fac8fd81033d173e8fe41f80aa7793618dff25b5e0fa24"
+    },
+    {
+      "id": 18267,
+      "stem": "P[AM_M_2780]_Belt",
+      "source": 2,
+      "index": 1358,
+      "operation": "copy",
+      "sha256": "9d794fb4d707e406cbcf6dcad0e5940e6986c435d1e8ce8b28f8f647746bbc31"
+    },
+    {
+      "id": 18268,
+      "stem": "P[AM_M_2820]_Metal",
+      "source": 2,
+      "index": 1367,
+      "operation": "copy",
+      "sha256": "492190d144bd460687f0e72a2dd5a3015312b437b168d2981b7cd827e3dec2f5"
+    },
+    {
+      "id": 18269,
+      "stem": "P[AM_M_2820]_Chain",
+      "source": 2,
+      "index": 1366,
+      "operation": "copy",
+      "sha256": "48dda1fcc775b8671d937cd86217e7705147e598af7ae47aab231cbd87c4a25b"
+    },
+    {
+      "id": 18270,
+      "stem": "P[AM_M_3040]_Stone",
+      "source": 2,
+      "index": 1383,
+      "operation": "copy",
+      "sha256": "7ff8ce0829cfaaf081536ef846bb7845f129197770de9080a42e8588c252c775"
+    },
+    {
+      "id": 18271,
+      "stem": "P[AM_M_2770]_Metal",
+      "source": 2,
+      "index": 1357,
+      "operation": "copy",
+      "sha256": "1883a03197d3a3be4cef6eba3c1a7d5143bf81ef138f4b0f5414f6b2a7b04efd"
+    },
+    {
+      "id": 18272,
+      "stem": "P[AM_M_3080]_Metal",
+      "source": 2,
+      "index": 1392,
+      "operation": "copy",
+      "sha256": "00c62ffc06f2fbd573bc99b14dbb7f86979fb7470e1562bc941c30128d07dca0"
+    },
+    {
+      "id": 18273,
+      "stem": "P[AM_M_3080]_Chain",
+      "source": 2,
+      "index": 1391,
+      "operation": "copy",
+      "sha256": "70a3d549b97090361582da06ae4a1fdc5b5b8d982bdc9d8d8e81ad1871c6b183"
+    },
+    {
+      "id": 18274,
+      "stem": "P[AM_M_2850]_leather",
+      "source": 2,
+      "index": 1372,
+      "operation": "copy",
+      "sha256": "f47ab95522911844d2cb2b0ce3bb756f660ce75f86e1eb96ff53558b64676ff2"
+    },
+    {
+      "id": 18275,
+      "stem": "P[AM_M_2850]_chain",
+      "source": 2,
+      "index": 1371,
+      "operation": "copy",
+      "sha256": "a937f4f8bb372eb5ca13f228e873d2b40e13ef2b87ff8e36a871b6ae7996ab09"
+    },
+    {
+      "id": 18276,
+      "stem": "P[AM_M_2720]_Metal",
+      "source": 2,
+      "index": 1350,
+      "operation": "copy",
+      "sha256": "8d4466c31c8e7965ad9c2a7484702e46baf573a0175a8a9553d56bc2105226f4"
+    },
+    {
+      "id": 18277,
+      "stem": "P[AM_M_2720]_Leather",
+      "source": 2,
+      "index": 1349,
+      "operation": "copy",
+      "sha256": "6bc3b6cf8776ac55e8c8370d9ee750ec5700f1467441a78059fee63800d6d3c1"
+    },
+    {
+      "id": 18278,
+      "stem": "P[AM_M_2860]_Leather",
+      "source": 2,
+      "index": 1374,
+      "operation": "copy",
+      "sha256": "27d910503ce5afec2dcb054e5ddbf76eebfe477925da13da406bac87c3b397ef"
+    },
+    {
+      "id": 18279,
+      "stem": "P[AM_M_2860]_Fabric",
+      "source": 2,
+      "index": 1373,
+      "operation": "copy",
+      "sha256": "239d1989ec97266593f3b9751c69d7c693f6983d7688f58e339201f827ba49c5"
+    },
+    {
+      "id": 18280,
+      "stem": "P[AM_M_3050]_Leather",
+      "source": 2,
+      "index": 1385,
+      "operation": "copy",
+      "sha256": "daa6826831acd7b1b6b348e9511aac472eb2f2c45f1f22004f1ca69187d5515f"
+    },
+    {
+      "id": 18281,
+      "stem": "P[AM_M_3050]_Metal",
+      "source": 2,
+      "index": 1386,
+      "operation": "copy",
+      "sha256": "0517e0425c0d00ff9b620a47849feff2096a484310fb1053c8de01f357c77beb"
+    },
+    {
+      "id": 18282,
+      "stem": "P[AM_M_3050]_Belt",
+      "source": 2,
+      "index": 1384,
+      "operation": "copy",
+      "sha256": "320566378832685e41e17091ee75a1403f3ae836257b10b9bae038f3098b3b2e"
+    },
+    {
+      "id": 18283,
+      "stem": "P[AM_M_3030]_Metal",
+      "source": 2,
+      "index": 1382,
+      "operation": "copy",
+      "sha256": "bae527569d355b0ace2cb821e3cf6299ac8c144a51dbba369c8c4a3423873d86"
+    },
+    {
+      "id": 18284,
+      "stem": "P[AM_M_2730]_Leather",
+      "source": 2,
+      "index": 1352,
+      "operation": "copy",
+      "sha256": "58ec62032cabc44a2b57a6a497c1286d79c6a555f30155ad03b171d382f19034"
+    },
+    {
+      "id": 18285,
+      "stem": "P[AM_M_2730]_Metal",
+      "source": 2,
+      "index": 1353,
+      "operation": "copy",
+      "sha256": "9e67593da93e9ecfa8ef3ec28d96fa29b04c2e6efb7e9dff73488a07d5ab7c8f"
+    },
+    {
+      "id": 18286,
+      "stem": "P[AM_M_2730]_Belt",
+      "source": 2,
+      "index": 1351,
+      "operation": "copy",
+      "sha256": "b5df9f8e34203cdb66e047caf7cdfacb4ca8670455fbb05710b9a1667b2b076a"
+    },
+    {
+      "id": 18287,
+      "stem": "P[AM_M_2050]_Rich",
+      "source": 1,
+      "index": 11845,
+      "operation": "copy",
+      "sha256": "718493002e3e7d57a676c28dbbcb28f2531f188e72cf42ba5b298115923012ce"
+    },
+    {
+      "id": 18288,
+      "stem": "P[AM_M_2830]_Metal",
+      "source": 2,
+      "index": 1370,
+      "operation": "copy",
+      "sha256": "6b1da6dadb3ec9f202e0ab71bdb20f54624f807e55983e59ad4bbf4189e13bdb"
+    },
+    {
+      "id": 18289,
+      "stem": "P[AM_M_2830]_Leather",
+      "source": 2,
+      "index": 1369,
+      "operation": "copy",
+      "sha256": "303eaa2dc09a78de6f572a90e7c37fd8b1a6891290887813440fe64886b93eff"
+    },
+    {
+      "id": 18290,
+      "stem": "P[AM_M_2830]_Hair",
+      "source": 2,
+      "index": 1368,
+      "operation": "copy",
+      "sha256": "350c592549bc94e02e4cb1910923a48e7332916660baa905e107699e34e9ab66"
+    },
+    {
+      "id": 18291,
+      "stem": "P[AM_M_3090]_Leather",
+      "source": 2,
+      "index": 1396,
+      "operation": "copy",
+      "sha256": "967c8969b39f08c46aa3c24d92de1937836ff8478902fc1d731e5b78f950bb13"
+    },
+    {
+      "id": 18292,
+      "stem": "P[AM_M_3130]_Fabric",
+      "source": 2,
+      "index": 1401,
+      "operation": "copy",
+      "sha256": "85fa9b1582937c4e31ddf7de75c3b8235142ad382b544da266d0ebd5e390047a"
+    },
+    {
+      "id": 18293,
+      "stem": "P[AM_M_2750]_Fabric",
+      "source": 2,
+      "index": 1354,
+      "operation": "copy",
+      "sha256": "18ed369ac4cb71e5a268b252a0263790edb5067f625c69df5168710f2a534443"
+    },
+    {
+      "id": 18294,
+      "stem": "P[AM_M_2750]_Metal",
+      "source": 2,
+      "index": 1356,
+      "operation": "copy",
+      "sha256": "49a00a1bf9aa8253e58fc6473d413f7cc624e8be0a993bbc5b9534a69b0da80a"
+    },
+    {
+      "id": 18295,
+      "stem": "P[AM_M_2750]_Hair",
+      "source": 2,
+      "index": 1355,
+      "operation": "copy",
+      "sha256": "b9c27b11fb4ca182fe35d2b51f761c1ed2f3bdf9671e64893807fda6f9b19665"
+    },
+    {
+      "id": 18296,
+      "stem": "P[AM_M_2710]_Metal",
+      "source": 2,
+      "index": 1348,
+      "operation": "copy",
+      "sha256": "4915ded47cf72e5324d2ff8968ac862eaa2a52d553403dc7ebecd7830c807ae6"
+    },
+    {
+      "id": 18297,
+      "stem": "P[AM_M_2710]_Leather",
+      "source": 2,
+      "index": 1347,
+      "operation": "copy",
+      "sha256": "0d28cc02271316ee7fea4ba512d41eceb8d86d5aee6e0071ff1c590c0ad116e5"
+    },
+    {
+      "id": 18298,
+      "stem": "P[AM_M_2710]_Belt",
+      "source": 2,
+      "index": 1346,
+      "operation": "copy",
+      "sha256": "8ea0837694ce1eaaf22bb94d04e09e1fab6948b230bd862281906756a09f837a"
+    },
+    {
+      "id": 18299,
+      "stem": "P[AM_M_3110]_Metal",
+      "source": 2,
+      "index": 1400,
+      "operation": "copy",
+      "sha256": "eecc08ef3cb97927929d6ba46bc02274816b83ce8d7d0ce2729bbc52da58daa5"
+    },
+    {
+      "id": 18300,
+      "stem": "P[AM_M_3110]_Leather",
+      "source": 2,
+      "index": 1399,
+      "operation": "copy",
+      "sha256": "5db75c23e563bd43c25c53584b69ce8b4ee859e83f6b05e9b010d502168ba862"
+    },
+    {
+      "id": 18301,
+      "stem": "P[LG_M_2800]_Fabric",
+      "source": 2,
+      "index": 1802,
+      "operation": "copy",
+      "sha256": "1ee2a6d9a8b2368dace609ad6b032f6f9405f8087566b67738ef8adce33b6570"
+    },
+    {
+      "id": 18302,
+      "stem": "P[LG_M_2800]_Leather",
+      "source": 2,
+      "index": 1803,
+      "operation": "copy",
+      "sha256": "569b250adcc552d0c6954cca002d78e2920762c226799e58cda4bfb48475d3ae"
+    },
+    {
+      "id": 18303,
+      "stem": "P[LG_M_3020]_Metal",
+      "source": 2,
+      "index": 1836,
+      "operation": "copy",
+      "sha256": "1302cdc0dde56474d52240f1823986de2763daed3f2a3fcfdc12d1398ae65f8c"
+    },
+    {
+      "id": 18304,
+      "stem": "P[LG_M_3020]_Fabric",
+      "source": 2,
+      "index": 1834,
+      "operation": "copy",
+      "sha256": "51fa72be4f10265ad303ef8efa2c0821e3bda705c3325e76ff90514b91130461"
+    },
+    {
+      "id": 18305,
+      "stem": "P[LG_M_3020]_Fabric_Cloth",
+      "source": 2,
+      "index": 1835,
+      "operation": "copy",
+      "sha256": "202f993bd5f6bd2d42eb158fbd1e2f44387bc90fcea5a29f0a57a47273b1e279"
+    },
+    {
+      "id": 18306,
+      "stem": "P[LG_M_3060]_Metal",
+      "source": 2,
+      "index": 1849,
+      "operation": "copy",
+      "sha256": "3521a274f94c84cad5123f8499c452074d1928c08ead0dbc9098fdc548d55fec"
+    },
+    {
+      "id": 18307,
+      "stem": "P[LG_M_3060]_Fabric",
+      "source": 2,
+      "index": 1847,
+      "operation": "copy",
+      "sha256": "e1f6c9c10e2ee6f4344741fdee2db01b6415446ef097dbfa1f528e8532fc0e32"
+    },
+    {
+      "id": 18308,
+      "stem": "P[LG_M_3060]_Leather",
+      "source": 2,
+      "index": 1848,
+      "operation": "copy",
+      "sha256": "86f80cd61ee5d0ee5865ee363af36a0af98d6b9333d0f9688bfff7668d53bf44"
+    },
+    {
+      "id": 18309,
+      "stem": "P[LG_M_3060]_Belt",
+      "source": 2,
+      "index": 1846,
+      "operation": "copy",
+      "sha256": "068a035d273d5cea5fed6ef510794e41d81373988ce025741aecf613654a5fa6"
+    },
+    {
+      "id": 18310,
+      "stem": "P[LG_M_3070]_Fabric",
+      "source": 2,
+      "index": 1851,
+      "operation": "copy",
+      "sha256": "ea85ef77d9c7c40483c3077bf8f6bf1ebb59dea3a20a032304dd6ca20061c859"
+    },
+    {
+      "id": 18311,
+      "stem": "P[LG_M_3070]_Leather",
+      "source": 2,
+      "index": 1852,
+      "operation": "copy",
+      "sha256": "bd644d109f6d81b073a4065f0a999545497c47e9ffeb2acc5277d415f54de040"
+    },
+    {
+      "id": 18312,
+      "stem": "P[LG_M_3070]_Belt",
+      "source": 2,
+      "index": 1850,
+      "operation": "copy",
+      "sha256": "360e2394de7c1d548ddedc2e3cf264ec4e1103fb03988608f18698f31e88e8fb"
+    },
+    {
+      "id": 18313,
+      "stem": "P[LG_M_3070]_Metal",
+      "source": 2,
+      "index": 1853,
+      "operation": "copy",
+      "sha256": "6c4d44f1fefc9fc88f0800b3284d8ef03f1c15dc67e8eb5a63d7df993e260980"
+    },
+    {
+      "id": 18314,
+      "stem": "P[LG_F_2760]_Fabric",
+      "source": 2,
+      "index": 1775,
+      "operation": "copy",
+      "sha256": "51fd027f4725444ac54935d7fbc71ec4b1a5a7f95b277945a97b3cee3a2dbe64"
+    },
+    {
+      "id": 18315,
+      "stem": "P[LG_F_2760]_Metal",
+      "source": 2,
+      "index": 1776,
+      "operation": "copy",
+      "sha256": "102aea57a81258e0e3d8f5cfbdb322ac45e90931391450eceaa5856d79b73b0b"
+    },
+    {
+      "id": 18316,
+      "stem": "P[LG_M_3010]_Metal",
+      "source": 2,
+      "index": 1833,
+      "operation": "copy",
+      "sha256": "f3c70c8d7055a2c0dd42dcbe1b229d3ba9a9747b9714209327158dbb8b20c177"
+    },
+    {
+      "id": 18317,
+      "stem": "P[LG_M_3010]_Fabric",
+      "source": 2,
+      "index": 1832,
+      "operation": "copy",
+      "sha256": "17f8df96304a223aed71dd32c76d20a978a11ebc64dec249cc00e547e2420ae9"
+    },
+    {
+      "id": 18318,
+      "stem": "P[LG_M_3010]_Chain",
+      "source": 2,
+      "index": 1829,
+      "operation": "copy",
+      "sha256": "c4d3ef944489103c6b9dc51240edbb46377eff63ac499573ce83b78c7d96bb32"
+    },
+    {
+      "id": 18319,
+      "stem": "P[LG_M_3010]_ChainSingle",
+      "source": 2,
+      "index": 1830,
+      "operation": "copy",
+      "sha256": "34e3a31cbca0df3b4963c6f630f67ded080a6a3b5361c1a10c9d7ae729709ac2"
+    },
+    {
+      "id": 18320,
+      "stem": "P[LG_M_3010]_Belt",
+      "source": 2,
+      "index": 1828,
+      "operation": "copy",
+      "sha256": "2be39521d1d87432d90100d36b5f131984ec6e889469cdcd9d46d12099d18839"
+    },
+    {
+      "id": 18321,
+      "stem": "P[LG_M_3010]_Chain_Cloth",
+      "source": 2,
+      "index": 1831,
+      "operation": "copy",
+      "sha256": "2f956d85f17be825dd2a3572988f02560716c3a3886eaffa9c0bdeee0e1face4"
+    },
+    {
+      "id": 18322,
+      "stem": "P[LG_M_3086]_Metal",
+      "source": 2,
+      "index": 1860,
+      "operation": "copy",
+      "sha256": "3bee021a173cc90f897a0dbc2bb53a2b969d2e7441f4cacd8dbfd9c535f5862b"
+    },
+    {
+      "id": 18323,
+      "stem": "P[LG_M_3086]_Fabric",
+      "source": 2,
+      "index": 1858,
+      "operation": "copy",
+      "sha256": "e2fd3b9683788b877709d1dea7207535eb95546d566d5d5ca161a9ec2210ebf3"
+    },
+    {
+      "id": 18324,
+      "stem": "P[LG_M_3086]_Fabric_Cloth",
+      "source": 2,
+      "index": 1859,
+      "operation": "copy",
+      "sha256": "f45375822bb0998e30d5cace499435b39bfe6140dc484d01e169bf6768119c19"
+    },
+    {
+      "id": 18325,
+      "stem": "P[LG_M_2700]_Fabric",
+      "source": 2,
+      "index": 1777,
+      "operation": "copy",
+      "sha256": "f50d5ff024d82977f1bf9f6049c005c796da1df859ca4cd68839804faead23e2"
+    },
+    {
+      "id": 18326,
+      "stem": "P[LG_M_2700]_Leather",
+      "source": 2,
+      "index": 1778,
+      "operation": "copy",
+      "sha256": "52fe35bca443103a620530f7260a3f30e88cd5ff6edede97fa3efd97a2d57668"
+    },
+    {
+      "id": 18327,
+      "stem": "P[LG_M_3100]_Metal",
+      "source": 2,
+      "index": 1865,
+      "operation": "copy",
+      "sha256": "467425b5c69c07a78d962ee5ad8408da8602b5cc493111f679b1e69d7dea0b2a"
+    },
+    {
+      "id": 18328,
+      "stem": "P[LG_M_3100]_Fabric",
+      "source": 2,
+      "index": 1863,
+      "operation": "copy",
+      "sha256": "301589144eeb1ba56c1f875fe37504adb193c5cc564e3504ef7965383609609b"
+    },
+    {
+      "id": 18329,
+      "stem": "P[LG_M_3100]_Fabric_Cloth",
+      "source": 2,
+      "index": 1864,
+      "operation": "copy",
+      "sha256": "64829bce90a2a3a8f29200420b1a784c28f6abc83dc590e2481288a13236547b"
+    },
+    {
+      "id": 18330,
+      "stem": "P[LG_M_2810]_Metal",
+      "source": 2,
+      "index": 1805,
+      "operation": "copy",
+      "sha256": "e84b46401b72b9ade04ec64ecda22874260ae6df754f079c749a1bf0e4bd1b11"
+    },
+    {
+      "id": 18331,
+      "stem": "P[LG_M_2810]_Leather",
+      "source": 2,
+      "index": 1804,
+      "operation": "copy",
+      "sha256": "0874c0f2bc001d04df7aedc85fd797373f03ac528600fe8c6ec5258db864fa44"
+    },
+    {
+      "id": 18332,
+      "stem": "P[LG_M_3000]_Metal",
+      "source": 2,
+      "index": 1827,
+      "operation": "copy",
+      "sha256": "ee606e1db8f6606347c35b3fb1bb8f5df6be93585ebdf50fd9e314c8e1211528"
+    },
+    {
+      "id": 18333,
+      "stem": "P[LG_M_3000]_Leather",
+      "source": 2,
+      "index": 1826,
+      "operation": "copy",
+      "sha256": "47553689e9befd3abe0199da734a58683795d4e3a5f2f4ca7933f6de268425e9"
+    },
+    {
+      "id": 18334,
+      "stem": "P[LG_M_3000]_Fur",
+      "source": 2,
+      "index": 1825,
+      "operation": "copy",
+      "sha256": "159726e7a447abf24264dd58784a9d508139a5312a51b6152d80de719caa9fea"
+    },
+    {
+      "id": 18335,
+      "stem": "P[LG_M_3000]_Fabric",
+      "source": 2,
+      "index": 1824,
+      "operation": "copy",
+      "sha256": "7013c584f29aa290376520979c8b3044a03ccd9154475fd3f1ffb2a65e4a227e"
+    },
+    {
+      "id": 18336,
+      "stem": "P[LG_M_3000]_Belt",
+      "source": 2,
+      "index": 1823,
+      "operation": "copy",
+      "sha256": "917551f1baac3a719500a50eaf29110068f4a804271248102af81e34a12ef4e7"
+    },
+    {
+      "id": 18337,
+      "stem": "P[LG_M_3040]_Metal",
+      "source": 2,
+      "index": 1841,
+      "operation": "copy",
+      "sha256": "19279a387daecf48d6f967f24b3a2273d590f7ddfd956aaf13a94217aa72858d"
+    },
+    {
+      "id": 18338,
+      "stem": "P[LG_M_3040]_Fabric",
+      "source": 2,
+      "index": 1839,
+      "operation": "copy",
+      "sha256": "25ffa72565a727df5fb9b6dc41993913cb3b94c6d25915c697e76a1b1b8f8332"
+    },
+    {
+      "id": 18339,
+      "stem": "P[LG_M_3040]_Fabric_Cloth",
+      "source": 2,
+      "index": 1840,
+      "operation": "copy",
+      "sha256": "14518e274690609c70712f2830163943dca99635462c7619b692c4d6269ca6ac"
+    },
+    {
+      "id": 18340,
+      "stem": "P[LG_M_2780]_Metal",
+      "source": 2,
+      "index": 1799,
+      "operation": "copy",
+      "sha256": "9fbaaf5434a541891cf8630ee65a1c27ec7dc145b774c9a108b3e85ef9ea1e93"
+    },
+    {
+      "id": 18341,
+      "stem": "P[LG_M_2780]_Chain",
+      "source": 2,
+      "index": 1797,
+      "operation": "copy",
+      "sha256": "08f240ee8b801fc213900a82aa3c9f512e7582d28dbf8c259636573dac4bec43"
+    },
+    {
+      "id": 18342,
+      "stem": "P[LG_M_2780]_Belt",
+      "source": 2,
+      "index": 1796,
+      "operation": "copy",
+      "sha256": "e59fa2aa61e51e1a9b602448f947e431d1bc0c028ac8ac811195dc58ca71036a"
+    },
+    {
+      "id": 18343,
+      "stem": "P[LG_M_2780]_Fabric",
+      "source": 2,
+      "index": 1798,
+      "operation": "copy",
+      "sha256": "1ab804b1c45fbad7bfcabfb992083b24b3254de5e083cc31a9ecdcd6ef870b10"
+    },
+    {
+      "id": 18344,
+      "stem": "P[LG_M_2820]_Metal",
+      "source": 2,
+      "index": 1810,
+      "operation": "copy",
+      "sha256": "871fb4b10431bbb97d760a003788c77a1e0e848d055ffe6a1b5fe4fd7289c985"
+    },
+    {
+      "id": 18345,
+      "stem": "P[LG_M_2820]_belt",
+      "source": 2,
+      "index": 1806,
+      "operation": "copy",
+      "sha256": "09a06d85d2a608c0b57df88200c8b65d0b08b3525ae53f6ef1db83e4100f4441"
+    },
+    {
+      "id": 18346,
+      "stem": "P[LG_M_2820]_Chain",
+      "source": 2,
+      "index": 1807,
+      "operation": "copy",
+      "sha256": "3411f6d94930706df9c838584fc4e97ce0294ab2ad85305536d7e4e95c0da78d"
+    },
+    {
+      "id": 18347,
+      "stem": "P[LG_M_2820]_Fabric",
+      "source": 2,
+      "index": 1808,
+      "operation": "copy",
+      "sha256": "607eb8df78b14231463d4578f376b8f99a23a559648fe3db935758feca53165f"
+    },
+    {
+      "id": 18348,
+      "stem": "P[LG_M_2820]_Leather",
+      "source": 2,
+      "index": 1809,
+      "operation": "copy",
+      "sha256": "ca81add3e5186180f228ee76c74ee061e605d536e79d83f86c3ae6eae2d4d589"
+    },
+    {
+      "id": 18349,
+      "stem": "P[LG_M_2770]_Leather",
+      "source": 2,
+      "index": 1795,
+      "operation": "copy",
+      "sha256": "e8cee34115e19b3c33ffa0e7725b46df1e1e5bfbe62ba1fc58ef6a8e376eb485"
+    },
+    {
+      "id": 18350,
+      "stem": "P[LG_M_2770]_Fabric",
+      "source": 2,
+      "index": 1794,
+      "operation": "copy",
+      "sha256": "f2a09437ab93d9ed47573dd81486153a34b60c4a13b14b453a0f3df3512934e9"
+    },
+    {
+      "id": 18351,
+      "stem": "P[LG_M_3080]_Metal",
+      "source": 2,
+      "index": 1857,
+      "operation": "copy",
+      "sha256": "8a17d487bb2d6e6a0bbf59b6947ffa072cd636633dc149f25795805a494d6f0b"
+    },
+    {
+      "id": 18352,
+      "stem": "P[LG_M_3080]_Fabric",
+      "source": 2,
+      "index": 1854,
+      "operation": "copy",
+      "sha256": "f2347ee66ccb1300b62f60fa7ffcaae850f3833a3e2c2496673e8918e68d5a25"
+    },
+    {
+      "id": 18353,
+      "stem": "P[LG_M_3080]_Leather",
+      "source": 2,
+      "index": 1856,
+      "operation": "copy",
+      "sha256": "cdbe7cea4c694ad22dfa69601e14a132bf83f71197262e33a596cd95a0f6001a"
+    },
+    {
+      "id": 18354,
+      "stem": "P[LG_M_3080]_Fabric_Cloth",
+      "source": 2,
+      "index": 1855,
+      "operation": "copy",
+      "sha256": "b8ac79c3f7e739963d68124253f7f237fae00d3387c8b2b904c56b4d35d89239"
+    },
+    {
+      "id": 18355,
+      "stem": "P[LG_M_2850]_fabric",
+      "source": 2,
+      "index": 1816,
+      "operation": "copy",
+      "sha256": "0acb30f30b422e12e792c3dd8902f809557140bc0fd8cc28111121c7516ce08d"
+    },
+    {
+      "id": 18356,
+      "stem": "P[LG_M_2850]_fabric_cloth",
+      "source": 2,
+      "index": 1817,
+      "operation": "copy",
+      "sha256": "3f8e588877d577984f53029daec3bbc0bc2469ef12776e269042a449f6085ddb"
+    },
+    {
+      "id": 18357,
+      "stem": "P[LG_M_2720]_Metal",
+      "source": 2,
+      "index": 1785,
+      "operation": "copy",
+      "sha256": "dd1d7f03cb15cfcb6af7f03392b3691a5642a7cb3b12b7ab9c829ef575196966"
+    },
+    {
+      "id": 18358,
+      "stem": "P[LG_M_2720]_Leather",
+      "source": 2,
+      "index": 1784,
+      "operation": "copy",
+      "sha256": "550307899b55f0185ec3e6eedff87a3b4c2d81cb0d66c8bc505255a94ad5820b"
+    },
+    {
+      "id": 18359,
+      "stem": "P[LG_M_2720]_Fabric",
+      "source": 2,
+      "index": 1783,
+      "operation": "copy",
+      "sha256": "9abf699501b236ae91863f926061ad11bfa924d51db9813b85e61168046514cc"
+    },
+    {
+      "id": 18360,
+      "stem": "P[LG_M_2860]_Leather",
+      "source": 2,
+      "index": 1821,
+      "operation": "copy",
+      "sha256": "0f721123a1ac983da4d897e22a27b7f2751a146991601b8129c9625e19aa11b8"
+    },
+    {
+      "id": 18361,
+      "stem": "P[LG_M_2860]_Fur",
+      "source": 2,
+      "index": 1820,
+      "operation": "copy",
+      "sha256": "21043f3d967e0686d76a71d73475ddd83a53fe9cb229425d72798a11f10fb2e7"
+    },
+    {
+      "id": 18362,
+      "stem": "P[LG_M_2860]_Fabric",
+      "source": 2,
+      "index": 1818,
+      "operation": "copy",
+      "sha256": "6fefb19daad0788a282682595a85c0bafccc490037b5a54911465b16e3fedffa"
+    },
+    {
+      "id": 18363,
+      "stem": "P[LG_M_2860]_Fabric_Cloth",
+      "source": 2,
+      "index": 1819,
+      "operation": "copy",
+      "sha256": "a0d4eba0df8cc8eab194a85639b76e26465120bccbfcdbd3ee5f23fcca070b8e"
+    },
+    {
+      "id": 18364,
+      "stem": "P[LG_M_2860]_Leather_Cloth",
+      "source": 2,
+      "index": 1822,
+      "operation": "copy",
+      "sha256": "404c99c019458849ba061e2298ff03ca66faf0605d998d5e3c92236ee9496a04"
+    },
+    {
+      "id": 18365,
+      "stem": "P[LG_M_3050]_Leather",
+      "source": 2,
+      "index": 1844,
+      "operation": "copy",
+      "sha256": "97b1cb50e12bf8e00446b730f2e9ef93a0baadee4e402121c5fafc893aa0bd2e"
+    },
+    {
+      "id": 18366,
+      "stem": "P[LG_M_3050]_Metal",
+      "source": 2,
+      "index": 1845,
+      "operation": "copy",
+      "sha256": "9b90db0ae6bd28c428f6a47e4c5e6397901f7d6367f6a7b187b5ce2142cc635f"
+    },
+    {
+      "id": 18367,
+      "stem": "P[LG_M_3050]_Fabric",
+      "source": 2,
+      "index": 1843,
+      "operation": "copy",
+      "sha256": "87eb983f8ac9f0c576f0fc9285bf688112240d1eba04f7cefcf02442f9e85cc0"
+    },
+    {
+      "id": 18368,
+      "stem": "P[LG_M_3050]_Belt",
+      "source": 2,
+      "index": 1842,
+      "operation": "copy",
+      "sha256": "3afda803d82eedc74b01686d37a45c5d19c72f8476f08248822a5b5d0f734ccd"
+    },
+    {
+      "id": 18369,
+      "stem": "P[LG_M_3030]_Metal",
+      "source": 2,
+      "index": 1838,
+      "operation": "copy",
+      "sha256": "65ced7a1805b93a754bde85e35a0e16fb717eae704976024c756226f980e2003"
+    },
+    {
+      "id": 18370,
+      "stem": "P[LG_M_3030]_Fabric",
+      "source": 2,
+      "index": 1837,
+      "operation": "copy",
+      "sha256": "6f513e4a2cf0e080815b85a80df8da0a83f8d518bca4fe6f04379996642d400f"
+    },
+    {
+      "id": 18371,
+      "stem": "P[LG_M_2730]_Metal",
+      "source": 2,
+      "index": 1789,
+      "operation": "copy",
+      "sha256": "21adb5a6a8e7b0c211a98db0966f1d9427dd7c8ac34933eb09f9449ea9511c71"
+    },
+    {
+      "id": 18372,
+      "stem": "P[LG_M_2730]_Leather",
+      "source": 2,
+      "index": 1788,
+      "operation": "copy",
+      "sha256": "5f3a4ff5a749a89e59073f11ca58e2c212680e14993b754dccc43c49fce2dc9f"
+    },
+    {
+      "id": 18373,
+      "stem": "P[LG_M_2730]_Belt",
+      "source": 2,
+      "index": 1786,
+      "operation": "copy",
+      "sha256": "ef0fc9050d5da0840385b14c124d4c43f299b17bd651ec5d5e6c358de9e35e1d"
+    },
+    {
+      "id": 18374,
+      "stem": "P[LG_M_2730]_Fabric",
+      "source": 2,
+      "index": 1787,
+      "operation": "copy",
+      "sha256": "a4bd48596a10bbe1e85cad30f95969613a7e068862c554392a1394cae9d1e3b2"
+    },
+    {
+      "id": 18375,
+      "stem": "P[LG_M_2830]_Metal",
+      "source": 2,
+      "index": 1815,
+      "operation": "copy",
+      "sha256": "434e07b82e58fbac4425e6444f0823df38771444d12a0970d870a1b07753dd86"
+    },
+    {
+      "id": 18376,
+      "stem": "P[LG_M_2830]_Fabric",
+      "source": 2,
+      "index": 1812,
+      "operation": "copy",
+      "sha256": "81a52ff83a17224f3b3f8e988a71781711150450fa08ab3da34d382fb13e8f9c"
+    },
+    {
+      "id": 18377,
+      "stem": "P[LG_M_2830]_Leather",
+      "source": 2,
+      "index": 1814,
+      "operation": "copy",
+      "sha256": "e3f002cb4d7710df21bcabe18fbcc38ccfd65d94d7abb98eae4f50cf58707355"
+    },
+    {
+      "id": 18378,
+      "stem": "P[LG_M_2830]_Belt",
+      "source": 2,
+      "index": 1811,
+      "operation": "copy",
+      "sha256": "ffcb39b64c194543d106848693259fc3f2506422332217376367d4f696380dc5"
+    },
+    {
+      "id": 18379,
+      "stem": "P[LG_M_2830]_Hair",
+      "source": 2,
+      "index": 1813,
+      "operation": "copy",
+      "sha256": "0bff05bb067a8aae6753373b6ec13b097455bb57d226d3148365f997b46cb3bf"
+    },
+    {
+      "id": 18380,
+      "stem": "P[LG_M_3090]_Metal",
+      "source": 2,
+      "index": 1862,
+      "operation": "copy",
+      "sha256": "f50a3446a959ea43a8b3e91cc1b09f8cdc09e3cafef6ec4c884e3fea7c0d5c65"
+    },
+    {
+      "id": 18381,
+      "stem": "P[LG_M_3090]_Fabric",
+      "source": 2,
+      "index": 1861,
+      "operation": "copy",
+      "sha256": "4bdf286649ebd9ba5ee20a1612228b543c3f4558b715d4feec2d3ee4fe0cff39"
+    },
+    {
+      "id": 18382,
+      "stem": "P[LG_M_3130]_Fabric",
+      "source": 2,
+      "index": 1872,
+      "operation": "copy",
+      "sha256": "022a5144774dd57a9e5cfc4949be2196fb3d9c4c95ee132c651ad8b63b31e006"
+    },
+    {
+      "id": 18383,
+      "stem": "P[LG_M_2790]_Fabric",
+      "source": 2,
+      "index": 1800,
+      "operation": "copy",
+      "sha256": "c1daea2972b0f7b43a97b7f55e1e35e1862cb67f1fb3f446a08570a1fd397c0d"
+    },
+    {
+      "id": 18384,
+      "stem": "P[LG_M_2790]_Fabric_cloth",
+      "source": 2,
+      "index": 1801,
+      "operation": "copy",
+      "sha256": "412397e0709327ed6432853e4608c35525e9941924e14440ec28639f185d18c6"
+    },
+    {
+      "id": 18385,
+      "stem": "P[LG_M_2750]_Fabric",
+      "source": 2,
+      "index": 1790,
+      "operation": "copy",
+      "sha256": "7c9dbd4b6a40452c485eeb572da45646034d4808c7dce3af66127d6831169303"
+    },
+    {
+      "id": 18386,
+      "stem": "P[LG_M_2750]_Metal",
+      "source": 2,
+      "index": 1793,
+      "operation": "copy",
+      "sha256": "b2377f9e413e41b90c67c024c570e8982c9ccbf8df66953ce968282996d95c6e"
+    },
+    {
+      "id": 18387,
+      "stem": "P[LG_M_2750]_Leather",
+      "source": 2,
+      "index": 1792,
+      "operation": "copy",
+      "sha256": "ee40d2c5a7d8b97c784b45b1b39a83395b7bc9315edbeec2702c4dc05593440b"
+    },
+    {
+      "id": 18388,
+      "stem": "P[LG_M_2750]_Hair",
+      "source": 2,
+      "index": 1791,
+      "operation": "copy",
+      "sha256": "7ae1d1b42e915ad11fdbade5379402295a74abf678ae108ffc22fdd054436d54"
+    },
+    {
+      "id": 18389,
+      "stem": "P[LG_M_2710]_Metal",
+      "source": 2,
+      "index": 1782,
+      "operation": "copy",
+      "sha256": "34e8cbc92a6c4d305bc7e9dd5c8c5ddba5322de11183225a2832c854c71086f2"
+    },
+    {
+      "id": 18390,
+      "stem": "P[LG_M_2710]_Leather",
+      "source": 2,
+      "index": 1781,
+      "operation": "copy",
+      "sha256": "18ac3ffa876dfedf4e973dc2e82cf5357f96b7d7a023c4a1adb5bd7f95e005ca"
+    },
+    {
+      "id": 18391,
+      "stem": "P[LG_M_2710]_Fabric",
+      "source": 2,
+      "index": 1780,
+      "operation": "copy",
+      "sha256": "d15a2e02925e016efdf796c53b7f2ee65eaddf1763aa231a0bc72b3c52126abc"
+    },
+    {
+      "id": 18392,
+      "stem": "P[LG_M_2710]_Belt",
+      "source": 2,
+      "index": 1779,
+      "operation": "copy",
+      "sha256": "0941180cfa321a4368a58a524aa2d9acbb9114a3edd70e8c48c788863f9bc914"
+    },
+    {
+      "id": 18393,
+      "stem": "P[LG_M_3110]_Metal",
+      "source": 2,
+      "index": 1871,
+      "operation": "copy",
+      "sha256": "97054457d47bf12fe4947a111068b5f57a7f17b2a3bfec2294acaecfcfd9a0a6"
+    },
+    {
+      "id": 18394,
+      "stem": "P[LG_M_3110]_Fabric",
+      "source": 2,
+      "index": 1867,
+      "operation": "copy",
+      "sha256": "ad1476673e386e18b440b0547116b8fe9e0fdfe95f42589324b2d0bd1679773a"
+    },
+    {
+      "id": 18395,
+      "stem": "P[LG_M_3110]_Leather",
+      "source": 2,
+      "index": 1870,
+      "operation": "copy",
+      "sha256": "5074d51607a7334ac327559de7e4c31be82315503493e087ffb32ffec3f36033"
+    },
+    {
+      "id": 18396,
+      "stem": "P[LG_M_3110]_Belt",
+      "source": 2,
+      "index": 1866,
+      "operation": "copy",
+      "sha256": "c21175bd8fe4ad528c4ecf88ba9bfec8cd052699dc9b75f46719af5ae2a1245a"
+    },
+    {
+      "id": 18397,
+      "stem": "P[LG_M_3110]_Fur_cloth",
+      "source": 2,
+      "index": 1869,
+      "operation": "copy",
+      "sha256": "e1430622a0dc38d3c64b51b5b5045afbe66c05e820d03aee3dee496ff7d1766b"
+    },
+    {
+      "id": 18398,
+      "stem": "P[LG_M_3110]_Fur",
+      "source": 2,
+      "index": 1868,
+      "operation": "copy",
+      "sha256": "12806530fed9539256b193d1d1af7802465de279a1ea3a52fcc135f0a3e3e991"
+    },
+    {
+      "id": 18399,
+      "stem": "P[BD_F_1560]_Frayed",
+      "source": 0,
+      "index": 13913,
+      "operation": "plainShader",
+      "sha256": "c95a7f4f0ebc6f8132024ccbb0f4e6ba87b4a55b90f6c96c66b428da7c0be59f"
+    },
+    {
+      "id": 18400,
+      "stem": "P[BD_M_1010]_Fabric_Accessorie",
+      "source": 0,
+      "index": 14009,
+      "operation": "plainShader",
+      "sha256": "705c005a005b42f04f12f39827afd7f151612b688f6d00b06f144c0a06290569"
+    },
+    {
+      "id": 18401,
+      "stem": "P[BD_M_1100]_feather",
+      "source": 0,
+      "index": 14017,
+      "operation": "plainShader",
+      "sha256": "1fd240481bd21850ea99950470c7b5553a062b37c6da25f931fe7c5c8e9fe4f4"
+    },
+    {
+      "id": 18402,
+      "stem": "P[BD_M_1260]_SurcoatFur",
+      "source": 0,
+      "index": 14141,
+      "operation": "plainShader",
+      "sha256": "48b41ae56a372f8182e17474de0900d44eefcebebd979c3848f1f3aed84b32df"
+    },
+    {
+      "id": 18403,
+      "stem": "P[BD_M_1560]_Frayed",
+      "source": 0,
+      "index": 14375,
+      "operation": "plainShader",
+      "sha256": "586df88e08eb7d903e5945765fd4df77a35fd64effe91301d1facd55b1657b8e"
+    },
+    {
+      "id": 18404,
+      "stem": "P[BD_M_1570]_ChainSingle",
+      "source": 0,
+      "index": 14382,
+      "operation": "plainShader",
+      "sha256": "a0d68d9f78f6ece89ddd83f0d6b43c66606e3b263ccd32d499389ec7c15d09e9"
+    },
+    {
+      "id": 18405,
+      "stem": "P[BD_M_1730]_Fur",
+      "source": 0,
+      "index": 14510,
+      "operation": "plainShader",
+      "sha256": "7b33a1a66b0130b75ba53673ba1c3a7689bc847cec0d090e311ea1b7e7d074d5"
+    },
+    {
+      "id": 18406,
+      "stem": "P[BD_M_1790]_Fabric4",
+      "source": 0,
+      "index": 14550,
+      "operation": "plainShader",
+      "sha256": "69e19c43b7146db534f1c949b54f60aa9393e792f58b2b70e6bfb3ca70be1569"
+    },
+    {
+      "id": 18407,
+      "stem": "P[BD_M_1831]_chain",
+      "source": 0,
+      "index": 14597,
+      "operation": "plainShader",
+      "sha256": "b2b07245c70380bab1d19b96c5da793c5a51f754140eaa2e6e99b96646b76c3b"
+    },
+    {
+      "id": 18408,
+      "stem": "P[BD_M_2110]_Cloak_Hair",
+      "source": 0,
+      "index": 14736,
+      "operation": "plainShader",
+      "sha256": "f8f428f592d84b470996159987ae0aec28c8d6ca6cfd73fff041c4fd2c0ee699"
+    },
+    {
+      "id": 18409,
+      "stem": "P[HD_M_1170]_crystal",
+      "source": 0,
+      "index": 15800,
+      "operation": "plainShader",
+      "sha256": "7550c6adec0c4db804c4da06cce7c274fe3dedfbff0f6a9e86c08c907a395714"
+    },
+    {
+      "id": 18410,
+      "stem": "P[HD_M_1270]_Fur",
+      "source": 0,
+      "index": 15827,
+      "operation": "plainShader",
+      "sha256": "fa8876d7314ff24fdc16e2ebd4b44fa39a51cc60a0a70c8b7398b18ddefacb17"
+    },
+    {
+      "id": 18411,
+      "stem": "P[HD_M_1840]Fur",
+      "source": 0,
+      "index": 16043,
+      "operation": "plainShader",
+      "sha256": "78ccd55a10e6929f113b0b92a49e67ad0d863d3b2b1357d24ee4941abb0262b3"
+    },
+    {
+      "id": 18412,
+      "stem": "P[HD_M_9050]_DF",
+      "source": 0,
+      "index": 16240,
+      "operation": "plainShader",
+      "sha256": "a8db4c379a8c700e066acd108e822c217ef1b5dba05e4e14cbc05a43f5b0309e"
+    },
+    {
+      "id": 18413,
+      "stem": "P[HD_M_3060]_Fur",
+      "source": 2,
+      "index": 1704,
+      "operation": "plainShader",
+      "sha256": "59635bef1314a9083bc28da8f02b99768ff4e3249de6731bd0975005522128ce"
+    },
+    {
+      "id": 18414,
+      "stem": "P[HD_M_2830]_Hair",
+      "source": 2,
+      "index": 1670,
+      "operation": "plainShader",
+      "sha256": "01fc318e5fc9eae7e118627816aa4fcaf51e97c479a740601fdb0d1de7386913"
+    },
+    {
+      "id": 18415,
+      "stem": "P[HD_M_2800]_Fur",
+      "source": 2,
+      "index": 1659,
+      "operation": "plainShader",
+      "sha256": "95edc98005d106b3aefa855aaa5e2ba4f9a73f306a29fda0e95b8aa8b8aa2d96"
+    },
+    {
+      "id": 18416,
+      "stem": "P[BD_M_2820]_Chain_02",
+      "source": 2,
+      "index": 1494,
+      "operation": "plainShader",
+      "sha256": "2efab0cde58ebdc0df60ab70651511119c74f6f18527a3d8ec1c186e8b44a2d4"
+    },
+    {
+      "id": 18417,
+      "stem": "P[BD_M_3060]_ChainSingle",
+      "source": 2,
+      "index": 1568,
+      "operation": "plainShader",
+      "sha256": "ca0103bd7d986d8e10ad04a5166dd3fa68e878329fd6e3836c89dbc99a7fa67a"
+    },
+    {
+      "id": 18418,
+      "stem": "P[BD_M_2790]_Fur",
+      "source": 2,
+      "index": 1477,
+      "operation": "plainShader",
+      "sha256": "d72181e86d1c356110c033c85495bb7f933ece67b8d4090d372604a7b5f0d74f"
+    },
+    {
+      "id": 18419,
+      "stem": "P[BD_M_3010]_Fur",
+      "source": 2,
+      "index": 1542,
+      "operation": "plainShader",
+      "sha256": "0d350ca26f17929f2a4f92913af1ab96591d87a9dfb2e83ce2ea8df18386b566"
+    }
+  ]
+}

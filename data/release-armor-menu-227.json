@@ -1,0 +1,3619 @@
+{
+  "pieces": [
+    {
+      "slot": 0,
+      "newRow": 8160000,
+      "name": "Alberich's Pointed Hat"
+    },
+    {
+      "slot": 0,
+      "newRow": 8161000,
+      "name": "Alberich's Pointed Hat (Altered)"
+    },
+    {
+      "slot": 0,
+      "newRow": 9250000,
+      "name": "Albinauric Mask"
+    },
+    {
+      "slot": 0,
+      "newRow": 8210000,
+      "name": "All-Knowing Helm"
+    },
+    {
+      "slot": 0,
+      "newRow": 8870000,
+      "name": "Aristocrat Hat"
+    },
+    {
+      "slot": 0,
+      "newRow": 8860000,
+      "name": "Aristocrat Headband"
+    },
+    {
+      "slot": 0,
+      "newRow": 9550000,
+      "name": "Ash-of-War Scarab"
+    },
+    {
+      "slot": 0,
+      "newRow": 8250000,
+      "name": "Astrologer Hood"
+    },
+    {
+      "slot": 0,
+      "newRow": 9125000,
+      "name": "Azur's Glintstone Crown"
+    },
+    {
+      "slot": 0,
+      "newRow": 8561000,
+      "name": "Bandit Mask"
+    },
+    {
+      "slot": 0,
+      "newRow": 8650000,
+      "name": "Banished Knight Helm"
+    },
+    {
+      "slot": 0,
+      "newRow": 8651000,
+      "name": "Banished Knight Helm (Altered)"
+    },
+    {
+      "slot": 0,
+      "newRow": 8330000,
+      "name": "Beast Champion Helm"
+    },
+    {
+      "slot": 0,
+      "newRow": 9620000,
+      "name": "Black Dumpling"
+    },
+    {
+      "slot": 0,
+      "newRow": 8560000,
+      "name": "Black Hood"
+    },
+    {
+      "slot": 0,
+      "newRow": 8610000,
+      "name": "Black Knife Hood"
+    },
+    {
+      "slot": 0,
+      "newRow": 10060000,
+      "name": "Black Knight Helm"
+    },
+    {
+      "slot": 0,
+      "newRow": 8600000,
+      "name": "Black Wolf Mask"
+    },
+    {
+      "slot": 0,
+      "newRow": 8825000,
+      "name": "Blackflame Monk Hood"
+    },
+    {
+      "slot": 0,
+      "newRow": 8415000,
+      "name": "Blackguard's Iron Mask"
+    },
+    {
+      "slot": 0,
+      "newRow": 8850000,
+      "name": "Bloodhound Knight Helm"
+    },
+    {
+      "slot": 0,
+      "newRow": 8486000,
+      "name": "Bloodsoaked Mask"
+    },
+    {
+      "slot": 0,
+      "newRow": 8290000,
+      "name": "Blue Cloth Cowl"
+    },
+    {
+      "slot": 0,
+      "newRow": 9135000,
+      "name": "Blue Festive Hood"
+    },
+    {
+      "slot": 0,
+      "newRow": 8700000,
+      "name": "Blue Silver Mail Hood"
+    },
+    {
+      "slot": 0,
+      "newRow": 8320000,
+      "name": "Brave's Cord Circlet"
+    },
+    {
+      "slot": 0,
+      "newRow": 8325000,
+      "name": "Brave's Leather Helm"
+    },
+    {
+      "slot": 0,
+      "newRow": 8670000,
+      "name": "Briar Helm"
+    },
+    {
+      "slot": 0,
+      "newRow": 8180000,
+      "name": "Bull-Goat Helm"
+    },
+    {
+      "slot": 0,
+      "newRow": 8500000,
+      "name": "Carian Knight Helm"
+    },
+    {
+      "slot": 0,
+      "newRow": 9790000,
+      "name": "Caterpillar Mask"
+    },
+    {
+      "slot": 0,
+      "newRow": 9560000,
+      "name": "Cerulean Tear Scarab"
+    },
+    {
+      "slot": 0,
+      "newRow": 8540000,
+      "name": "Chain Coif"
+    },
+    {
+      "slot": 0,
+      "newRow": 8380000,
+      "name": "Champion Headband"
+    },
+    {
+      "slot": 0,
+      "newRow": 10120000,
+      "name": "Circlet of Light"
+    },
+    {
+      "slot": 0,
+      "newRow": 8810000,
+      "name": "Cleanrot Helm"
+    },
+    {
+      "slot": 0,
+      "newRow": 8811000,
+      "name": "Cleanrot Helm (Altered)"
+    },
+    {
+      "slot": 0,
+      "newRow": 10070000,
+      "name": "Common Soldier Helm"
+    },
+    {
+      "slot": 0,
+      "newRow": 9140000,
+      "name": "Commoner's Headband"
+    },
+    {
+      "slot": 0,
+      "newRow": 9141000,
+      "name": "Commoner's Headband (Altered)"
+    },
+    {
+      "slot": 0,
+      "newRow": 8400000,
+      "name": "Confessor Hood"
+    },
+    {
+      "slot": 0,
+      "newRow": 8401000,
+      "name": "Confessor Hood (Altered)"
+    },
+    {
+      "slot": 0,
+      "newRow": 8480000,
+      "name": "Consort's Mask"
+    },
+    {
+      "slot": 0,
+      "newRow": 8390000,
+      "name": "Crimson Hood"
+    },
+    {
+      "slot": 0,
+      "newRow": 9555000,
+      "name": "Crimson Tear Scarab"
+    },
+    {
+      "slot": 0,
+      "newRow": 9110000,
+      "name": "Crucible Axe Helm"
+    },
+    {
+      "slot": 0,
+      "newRow": 10150000,
+      "name": "Crucible Hammer-Helm"
+    },
+    {
+      "slot": 0,
+      "newRow": 9115000,
+      "name": "Crucible Tree Helm"
+    },
+    {
+      "slot": 0,
+      "newRow": 9400000,
+      "name": "Cuckoo Knight Helm"
+    },
+    {
+      "slot": 0,
+      "newRow": 10020000,
+      "name": "Curseblade Mask"
+    },
+    {
+      "slot": 0,
+      "newRow": 9760000,
+      "name": "Dancer's Hood"
+    },
+    {
+      "slot": 0,
+      "newRow": 9700000,
+      "name": "Dane's Hat"
+    },
+    {
+      "slot": 0,
+      "newRow": 10010000,
+      "name": "Death Knight Helm"
+    },
+    {
+      "slot": 0,
+      "newRow": 10105000,
+      "name": "Death Mask Helm"
+    },
+    {
+      "slot": 0,
+      "newRow": 9080000,
+      "name": "Depraved Perfumer Headscarf"
+    },
+    {
+      "slot": 0,
+      "newRow": 8275000,
+      "name": "Diallos's Mask"
+    },
+    {
+      "slot": 0,
+      "newRow": 10140000,
+      "name": "Divine Beast Head"
+    },
+    {
+      "slot": 0,
+      "newRow": 10085000,
+      "name": "Divine Beast Helm"
+    },
+    {
+      "slot": 0,
+      "newRow": 10086000,
+      "name": "Divine Bird Helm"
+    },
+    {
+      "slot": 0,
+      "newRow": 8100000,
+      "name": "Drake Knight Helm"
+    },
+    {
+      "slot": 0,
+      "newRow": 8101000,
+      "name": "Drake Knight Helm (Altered)"
+    },
+    {
+      "slot": 0,
+      "newRow": 8770000,
+      "name": "Duelist Helm"
+    },
+    {
+      "slot": 0,
+      "newRow": 8460000,
+      "name": "Eccentric's Hood"
+    },
+    {
+      "slot": 0,
+      "newRow": 8461000,
+      "name": "Eccentric's Hood (Altered)"
+    },
+    {
+      "slot": 0,
+      "newRow": 9000000,
+      "name": "Elden Lord Crown"
+    },
+    {
+      "slot": 0,
+      "newRow": 9150000,
+      "name": "Envoy Crown"
+    },
+    {
+      "slot": 0,
+      "newRow": 8640000,
+      "name": "Exile Hood"
+    },
+    {
+      "slot": 0,
+      "newRow": 9721000,
+      "name": "Fang Helm"
+    },
+    {
+      "slot": 0,
+      "newRow": 9130000,
+      "name": "Festive Hood"
+    },
+    {
+      "slot": 0,
+      "newRow": 9131000,
+      "name": "Festive Hood (Altered)"
+    },
+    {
+      "slot": 0,
+      "newRow": 8595000,
+      "name": "Fia's Hood"
+    },
+    {
+      "slot": 0,
+      "newRow": 8425000,
+      "name": "Finger Maiden Fillet"
+    },
+    {
+      "slot": 0,
+      "newRow": 8470000,
+      "name": "Fingerprint Helm"
+    },
+    {
+      "slot": 0,
+      "newRow": 10100000,
+      "name": "Fire Knight Helm"
+    },
+    {
+      "slot": 0,
+      "newRow": 8820000,
+      "name": "Fire Monk Hood"
+    },
+    {
+      "slot": 0,
+      "newRow": 8830000,
+      "name": "Fire Prelate Helm"
+    },
+    {
+      "slot": 0,
+      "newRow": 9450000,
+      "name": "Foot Soldier Cap"
+    },
+    {
+      "slot": 0,
+      "newRow": 9480000,
+      "name": "Foot Soldier Helm"
+    },
+    {
+      "slot": 0,
+      "newRow": 9460000,
+      "name": "Foot Soldier Helmet"
+    },
+    {
+      "slot": 0,
+      "newRow": 9810000,
+      "name": "Freyja's Helm"
+    },
+    {
+      "slot": 0,
+      "newRow": 10000000,
+      "name": "Gaius's Helm"
+    },
+    {
+      "slot": 0,
+      "newRow": 9380000,
+      "name": "Gelmir Knight Helm"
+    },
+    {
+      "slot": 0,
+      "newRow": 9470000,
+      "name": "Gilded Foot Soldier Cap"
+    },
+    {
+      "slot": 0,
+      "newRow": 9552000,
+      "name": "Glintstone Scarab"
+    },
+    {
+      "slot": 0,
+      "newRow": 9390000,
+      "name": "Godrick Knight Helm"
+    },
+    {
+      "slot": 0,
+      "newRow": 9320000,
+      "name": "Godrick Soldier Helm"
+    },
+    {
+      "slot": 0,
+      "newRow": 9060000,
+      "name": "Godskin Apostle Hood"
+    },
+    {
+      "slot": 0,
+      "newRow": 9070000,
+      "name": "Godskin Noble Hood"
+    },
+    {
+      "slot": 0,
+      "newRow": 8440000,
+      "name": "Grass Hair Ornament"
+    },
+    {
+      "slot": 0,
+      "newRow": 10040000,
+      "name": "Gravebird Helm"
+    },
+    {
+      "slot": 0,
+      "newRow": 8760000,
+      "name": "Great Horned Headband"
+    },
+    {
+      "slot": 0,
+      "newRow": 8545000,
+      "name": "Greathelm"
+    },
+    {
+      "slot": 0,
+      "newRow": 8580000,
+      "name": "Greathood"
+    },
+    {
+      "slot": 0,
+      "newRow": 10160000,
+      "name": "Greatjar"
+    },
+    {
+      "slot": 0,
+      "newRow": 8800000,
+      "name": "Guardian Mask"
+    },
+    {
+      "slot": 0,
+      "newRow": 8200000,
+      "name": "Guilty Hood"
+    },
+    {
+      "slot": 0,
+      "newRow": 8520000,
+      "name": "Haima Glintstone Crown"
+    },
+    {
+      "slot": 0,
+      "newRow": 9370000,
+      "name": "Haligtree Helm"
+    },
+    {
+      "slot": 0,
+      "newRow": 9440000,
+      "name": "Haligtree Knight Helm"
+    },
+    {
+      "slot": 0,
+      "newRow": 9780000,
+      "name": "Helm of Night"
+    },
+    {
+      "slot": 0,
+      "newRow": 9820000,
+      "name": "Helm of Solitude"
+    },
+    {
+      "slot": 0,
+      "newRow": 8510000,
+      "name": "Hierodas Glintstone Crown"
+    },
+    {
+      "slot": 0,
+      "newRow": 8685000,
+      "name": "High Page Hood"
+    },
+    {
+      "slot": 0,
+      "newRow": 9770000,
+      "name": "High Priest Hat"
+    },
+    {
+      "slot": 0,
+      "newRow": 9505000,
+      "name": "Highwayman Hood"
+    },
+    {
+      "slot": 0,
+      "newRow": 10080000,
+      "name": "Horned Warrior Helm"
+    },
+    {
+      "slot": 0,
+      "newRow": 8270000,
+      "name": "Hoslow's Helm"
+    },
+    {
+      "slot": 0,
+      "newRow": 9850000,
+      "name": "Igon's Helm"
+    },
+    {
+      "slot": 0,
+      "newRow": 9851000,
+      "name": "Igon's Helm (Altered)"
+    },
+    {
+      "slot": 0,
+      "newRow": 8555000,
+      "name": "Iji's Mirrorhelm"
+    },
+    {
+      "slot": 0,
+      "newRow": 9270000,
+      "name": "Imp Head (Cat)"
+    },
+    {
+      "slot": 0,
+      "newRow": 9570000,
+      "name": "Imp Head (Corpse)"
+    },
+    {
+      "slot": 0,
+      "newRow": 9580000,
+      "name": "Imp Head (Elder)"
+    },
+    {
+      "slot": 0,
+      "newRow": 9510000,
+      "name": "Imp Head (Fanged)"
+    },
+    {
+      "slot": 0,
+      "newRow": 10170000,
+      "name": "Imp Head (Lion)"
+    },
+    {
+      "slot": 0,
+      "newRow": 9520000,
+      "name": "Imp Head (Long-Tongued)"
+    },
+    {
+      "slot": 0,
+      "newRow": 9575000,
+      "name": "Imp Head (Wolf)"
+    },
+    {
+      "slot": 0,
+      "newRow": 9551000,
+      "name": "Incantation Scarab"
+    },
+    {
+      "slot": 0,
+      "newRow": 8010000,
+      "name": "Iron Helmet"
+    },
+    {
+      "slot": 0,
+      "newRow": 8190000,
+      "name": "Iron Kasa"
+    },
+    {
+      "slot": 0,
+      "newRow": 9300000,
+      "name": "Jar"
+    },
+    {
+      "slot": 0,
+      "newRow": 9220000,
+      "name": "Juvenile Scholar Cap"
+    },
+    {
+      "slot": 0,
+      "newRow": 8840000,
+      "name": "Kaiden Helm"
+    },
+    {
+      "slot": 0,
+      "newRow": 9175000,
+      "name": "Karolos Glintstone Crown"
+    },
+    {
+      "slot": 0,
+      "newRow": 8570000,
+      "name": "Knight Helm"
+    },
+    {
+      "slot": 0,
+      "newRow": 8360000,
+      "name": "Land of Reeds Helm"
+    },
+    {
+      "slot": 0,
+      "newRow": 9170000,
+      "name": "Lazuli Glintstone Crown"
+    },
+    {
+      "slot": 0,
+      "newRow": 9861000,
+      "name": "Leather Crown"
+    },
+    {
+      "slot": 0,
+      "newRow": 9860000,
+      "name": "Leather Headband"
+    },
+    {
+      "slot": 0,
+      "newRow": 9410000,
+      "name": "Leyndell Knight Helm"
+    },
+    {
+      "slot": 0,
+      "newRow": 9340000,
+      "name": "Leyndell Soldier Helm"
+    },
+    {
+      "slot": 0,
+      "newRow": 8260000,
+      "name": "Lionel's Helm"
+    },
+    {
+      "slot": 0,
+      "newRow": 9120000,
+      "name": "Lusat's Glintstone Crown"
+    },
+    {
+      "slot": 0,
+      "newRow": 8630000,
+      "name": "Malenia's Winged Helm"
+    },
+    {
+      "slot": 0,
+      "newRow": 8720000,
+      "name": "Malformed Dragon Helm"
+    },
+    {
+      "slot": 0,
+      "newRow": 8620000,
+      "name": "Maliketh's Helm"
+    },
+    {
+      "slot": 0,
+      "newRow": 8485000,
+      "name": "Marais Mask"
+    },
+    {
+      "slot": 0,
+      "newRow": 9180000,
+      "name": "Marionette Soldier Birdhelm"
+    },
+    {
+      "slot": 0,
+      "newRow": 9190000,
+      "name": "Marionette Soldier Helm"
+    },
+    {
+      "slot": 0,
+      "newRow": 8431000,
+      "name": "Mask of Confidence"
+    },
+    {
+      "slot": 0,
+      "newRow": 10050000,
+      "name": "Messmer Soldier Helm"
+    },
+    {
+      "slot": 0,
+      "newRow": 10030000,
+      "name": "Messmer's Helm"
+    },
+    {
+      "slot": 0,
+      "newRow": 10031000,
+      "name": "Messmer's Helm (Altered)"
+    },
+    {
+      "slot": 0,
+      "newRow": 9610000,
+      "name": "Mushroom Crown"
+    },
+    {
+      "slot": 0,
+      "newRow": 9310000,
+      "name": "Mushroom Head"
+    },
+    {
+      "slot": 0,
+      "newRow": 8395000,
+      "name": "Navy Hood"
+    },
+    {
+      "slot": 0,
+      "newRow": 9630000,
+      "name": "Night Maiden Twin Crown"
+    },
+    {
+      "slot": 0,
+      "newRow": 8690000,
+      "name": "Night's Cavalry Helm"
+    },
+    {
+      "slot": 0,
+      "newRow": 8691000,
+      "name": "Night's Cavalry Helm (Altered)"
+    },
+    {
+      "slot": 0,
+      "newRow": 8710000,
+      "name": "Nomadic Merchant's Chapeau"
+    },
+    {
+      "slot": 0,
+      "newRow": 8550000,
+      "name": "Nox Mirrorhelm"
+    },
+    {
+      "slot": 0,
+      "newRow": 8750000,
+      "name": "Nox Monk Hood"
+    },
+    {
+      "slot": 0,
+      "newRow": 8751000,
+      "name": "Nox Monk Hood (Altered)"
+    },
+    {
+      "slot": 0,
+      "newRow": 8755000,
+      "name": "Nox Swordstress Crown"
+    },
+    {
+      "slot": 0,
+      "newRow": 8756000,
+      "name": "Nox Swordstress Crown (Altered)"
+    },
+    {
+      "slot": 0,
+      "newRow": 9730000,
+      "name": "Oathseeker Knight Helm"
+    },
+    {
+      "slot": 0,
+      "newRow": 9290000,
+      "name": "Octopus Head"
+    },
+    {
+      "slot": 0,
+      "newRow": 8365000,
+      "name": "Okina Mask"
+    },
+    {
+      "slot": 0,
+      "newRow": 8880000,
+      "name": "Old Aristocrat Cowl"
+    },
+    {
+      "slot": 0,
+      "newRow": 9165000,
+      "name": "Olivinus Glintstone Crown"
+    },
+    {
+      "slot": 0,
+      "newRow": 8490000,
+      "name": "Omen Helm"
+    },
+    {
+      "slot": 0,
+      "newRow": 9530000,
+      "name": "Omensmirk Mask"
+    },
+    {
+      "slot": 0,
+      "newRow": 8680000,
+      "name": "Page Hood"
+    },
+    {
+      "slot": 0,
+      "newRow": 9720000,
+      "name": "Pelt of Ralva"
+    },
+    {
+      "slot": 0,
+      "newRow": 8130000,
+      "name": "Perfumer Hood"
+    },
+    {
+      "slot": 0,
+      "newRow": 8430000,
+      "name": "Preceptor's Big Hat"
+    },
+    {
+      "slot": 0,
+      "newRow": 8410000,
+      "name": "Prisoner Iron Mask"
+    },
+    {
+      "slot": 0,
+      "newRow": 8240000,
+      "name": "Prophet Blindfold"
+    },
+    {
+      "slot": 0,
+      "newRow": 8950000,
+      "name": "Pumpkin Helm"
+    },
+    {
+      "slot": 0,
+      "newRow": 9050000,
+      "name": "Queen's Crescent Crown"
+    },
+    {
+      "slot": 0,
+      "newRow": 9350000,
+      "name": "Radahn Soldier Helm"
+    },
+    {
+      "slot": 0,
+      "newRow": 9010000,
+      "name": "Radahn's Redmane Helm"
+    },
+    {
+      "slot": 0,
+      "newRow": 9230000,
+      "name": "Radiant Gold Mask"
+    },
+    {
+      "slot": 0,
+      "newRow": 8230000,
+      "name": "Ragged Hat"
+    },
+    {
+      "slot": 0,
+      "newRow": 8231000,
+      "name": "Ragged Hat (Altered)"
+    },
+    {
+      "slot": 0,
+      "newRow": 8350000,
+      "name": "Raging Wolf Helm"
+    },
+    {
+      "slot": 0,
+      "newRow": 9830000,
+      "name": "Rakshasa Helm"
+    },
+    {
+      "slot": 0,
+      "newRow": 9330000,
+      "name": "Raya Lucarian Helm"
+    },
+    {
+      "slot": 0,
+      "newRow": 9420000,
+      "name": "Redmane Knight Helm"
+    },
+    {
+      "slot": 0,
+      "newRow": 10090000,
+      "name": "Rellana's Helm"
+    },
+    {
+      "slot": 0,
+      "newRow": 8775000,
+      "name": "Rotten Duelist Helm"
+    },
+    {
+      "slot": 0,
+      "newRow": 8740000,
+      "name": "Royal Knight Helm"
+    },
+    {
+      "slot": 0,
+      "newRow": 8310000,
+      "name": "Royal Remains Helm"
+    },
+    {
+      "slot": 0,
+      "newRow": 8530000,
+      "name": "Ruler's Mask"
+    },
+    {
+      "slot": 0,
+      "newRow": 9500000,
+      "name": "Sacred Crown Helm"
+    },
+    {
+      "slot": 0,
+      "newRow": 8940000,
+      "name": "Sage Hood"
+    },
+    {
+      "slot": 0,
+      "newRow": 10107000,
+      "name": "Salza's Hood"
+    },
+    {
+      "slot": 0,
+      "newRow": 8790000,
+      "name": "Sanguine Noble Hood"
+    },
+    {
+      "slot": 0,
+      "newRow": 8120000,
+      "name": "Scaled Helm"
+    },
+    {
+      "slot": 0,
+      "newRow": 10130000,
+      "name": "Shadow Militiaman Helm"
+    },
+    {
+      "slot": 0,
+      "newRow": 8765000,
+      "name": "Shining Horned Headband"
+    },
+    {
+      "slot": 0,
+      "newRow": 9280000,
+      "name": "Silver Tear Mask"
+    },
+    {
+      "slot": 0,
+      "newRow": 8450000,
+      "name": "Skeletal Mask"
+    },
+    {
+      "slot": 0,
+      "newRow": 9200000,
+      "name": "Snow Witch Hat"
+    },
+    {
+      "slot": 0,
+      "newRow": 8170000,
+      "name": "Spellblade's Pointed Hat"
+    },
+    {
+      "slot": 0,
+      "newRow": 9870000,
+      "name": "St. Trina's Blossom"
+    },
+    {
+      "slot": 0,
+      "newRow": 9750000,
+      "name": "Thiollier's Mask"
+    },
+    {
+      "slot": 0,
+      "newRow": 8140000,
+      "name": "Traveler's Hat"
+    },
+    {
+      "slot": 0,
+      "newRow": 8420000,
+      "name": "Traveling Maiden Hood"
+    },
+    {
+      "slot": 0,
+      "newRow": 8730000,
+      "name": "Tree Sentinel Helm"
+    },
+    {
+      "slot": 0,
+      "newRow": 8220000,
+      "name": "Twinned Helm"
+    },
+    {
+      "slot": 0,
+      "newRow": 9160000,
+      "name": "Twinsage Glintstone Crown"
+    },
+    {
+      "slot": 0,
+      "newRow": 8280000,
+      "name": "Vagabond Knight Helm"
+    },
+    {
+      "slot": 0,
+      "newRow": 9710000,
+      "name": "Verdigris Helm"
+    },
+    {
+      "slot": 0,
+      "newRow": 8660000,
+      "name": "Veteran's Helm"
+    },
+    {
+      "slot": 0,
+      "newRow": 8930000,
+      "name": "Vulgar Militia Helm"
+    },
+    {
+      "slot": 0,
+      "newRow": 8300000,
+      "name": "White Mask"
+    },
+    {
+      "slot": 0,
+      "newRow": 10106000,
+      "name": "Winged Serpent Helm"
+    },
+    {
+      "slot": 0,
+      "newRow": 9800000,
+      "name": "Wise Man's Mask"
+    },
+    {
+      "slot": 0,
+      "newRow": 9540000,
+      "name": "Witch's Glintstone Crown"
+    },
+    {
+      "slot": 0,
+      "newRow": 10110000,
+      "name": "Young Lion's Helm"
+    },
+    {
+      "slot": 0,
+      "newRow": 9260000,
+      "name": "Zamor Mask"
+    },
+    {
+      "slot": 1,
+      "newRow": 8160100,
+      "name": "Alberich's Robe"
+    },
+    {
+      "slot": 1,
+      "newRow": 8161100,
+      "name": "Alberich's Robe (Altered)"
+    },
+    {
+      "slot": 1,
+      "newRow": 8210100,
+      "name": "All-Knowing Armor"
+    },
+    {
+      "slot": 1,
+      "newRow": 8211100,
+      "name": "All-Knowing Armor (Altered)"
+    },
+    {
+      "slot": 1,
+      "newRow": 9800100,
+      "name": "Ansbach's Attire"
+    },
+    {
+      "slot": 1,
+      "newRow": 9801100,
+      "name": "Ansbach's Attire (Altered)"
+    },
+    {
+      "slot": 1,
+      "newRow": 8870100,
+      "name": "Aristocrat Coat"
+    },
+    {
+      "slot": 1,
+      "newRow": 8860100,
+      "name": "Aristocrat Garb"
+    },
+    {
+      "slot": 1,
+      "newRow": 8861100,
+      "name": "Aristocrat Garb (Altered)"
+    },
+    {
+      "slot": 1,
+      "newRow": 9780100,
+      "name": "Armor of Night"
+    },
+    {
+      "slot": 1,
+      "newRow": 9820100,
+      "name": "Armor of Solitude"
+    },
+    {
+      "slot": 1,
+      "newRow": 9821100,
+      "name": "Armor of Solitude (Altered)"
+    },
+    {
+      "slot": 1,
+      "newRow": 10020100,
+      "name": "Ascetic's Loincloth"
+    },
+    {
+      "slot": 1,
+      "newRow": 8250100,
+      "name": "Astrologer Robe"
+    },
+    {
+      "slot": 1,
+      "newRow": 8251100,
+      "name": "Astrologer Robe (Altered)"
+    },
+    {
+      "slot": 1,
+      "newRow": 9125100,
+      "name": "Azur's Glintstone Robe"
+    },
+    {
+      "slot": 1,
+      "newRow": 8451100,
+      "name": "Bandit Garb"
+    },
+    {
+      "slot": 1,
+      "newRow": 8650100,
+      "name": "Banished Knight Armor"
+    },
+    {
+      "slot": 1,
+      "newRow": 8651100,
+      "name": "Banished Knight Armor (Altered)"
+    },
+    {
+      "slot": 1,
+      "newRow": 8520100,
+      "name": "Battlemage Robe"
+    },
+    {
+      "slot": 1,
+      "newRow": 8330100,
+      "name": "Beast Champion Armor"
+    },
+    {
+      "slot": 1,
+      "newRow": 8331100,
+      "name": "Beast Champion Armor (Altered)"
+    },
+    {
+      "slot": 1,
+      "newRow": 8610100,
+      "name": "Black Knife Armor"
+    },
+    {
+      "slot": 1,
+      "newRow": 8611100,
+      "name": "Black Knife Armor (Altered)"
+    },
+    {
+      "slot": 1,
+      "newRow": 10060100,
+      "name": "Black Knight Armor"
+    },
+    {
+      "slot": 1,
+      "newRow": 8825100,
+      "name": "Blackflame Monk Armor"
+    },
+    {
+      "slot": 1,
+      "newRow": 8600100,
+      "name": "Blaidd's Armor"
+    },
+    {
+      "slot": 1,
+      "newRow": 8601100,
+      "name": "Blaidd's Armor (Altered)"
+    },
+    {
+      "slot": 1,
+      "newRow": 8850100,
+      "name": "Bloodhound Knight Armor"
+    },
+    {
+      "slot": 1,
+      "newRow": 8851100,
+      "name": "Bloodhound Knight Armor (Altered)"
+    },
+    {
+      "slot": 1,
+      "newRow": 9490100,
+      "name": "Bloodsoaked Tabard"
+    },
+    {
+      "slot": 1,
+      "newRow": 8290100,
+      "name": "Blue Cloth Vest"
+    },
+    {
+      "slot": 1,
+      "newRow": 9135100,
+      "name": "Blue Festive Garb"
+    },
+    {
+      "slot": 1,
+      "newRow": 8700100,
+      "name": "Blue Silver Mail Armor"
+    },
+    {
+      "slot": 1,
+      "newRow": 8701100,
+      "name": "Blue Silver Mail Armor (Altered)"
+    },
+    {
+      "slot": 1,
+      "newRow": 9790100,
+      "name": "Braided Cord Robe"
+    },
+    {
+      "slot": 1,
+      "newRow": 8320100,
+      "name": "Brave's Battlewear"
+    },
+    {
+      "slot": 1,
+      "newRow": 8321100,
+      "name": "Brave's Battlewear (Altered)"
+    },
+    {
+      "slot": 1,
+      "newRow": 8670100,
+      "name": "Briar Armor"
+    },
+    {
+      "slot": 1,
+      "newRow": 8671100,
+      "name": "Briar Armor (Altered)"
+    },
+    {
+      "slot": 1,
+      "newRow": 8180100,
+      "name": "Bull-Goat Armor"
+    },
+    {
+      "slot": 1,
+      "newRow": 8500100,
+      "name": "Carian Knight Armor"
+    },
+    {
+      "slot": 1,
+      "newRow": 8501100,
+      "name": "Carian Knight Armor (Altered)"
+    },
+    {
+      "slot": 1,
+      "newRow": 8540100,
+      "name": "Chain Armor"
+    },
+    {
+      "slot": 1,
+      "newRow": 9450100,
+      "name": "Chain-Draped Tabard"
+    },
+    {
+      "slot": 1,
+      "newRow": 8380100,
+      "name": "Champion Pauldron"
+    },
+    {
+      "slot": 1,
+      "newRow": 8810100,
+      "name": "Cleanrot Armor"
+    },
+    {
+      "slot": 1,
+      "newRow": 8811100,
+      "name": "Cleanrot Armor (Altered)"
+    },
+    {
+      "slot": 1,
+      "newRow": 8200100,
+      "name": "Cloth Garb"
+    },
+    {
+      "slot": 1,
+      "newRow": 10070100,
+      "name": "Common Soldier Cloth Armor"
+    },
+    {
+      "slot": 1,
+      "newRow": 9140100,
+      "name": "Commoner's Garb"
+    },
+    {
+      "slot": 1,
+      "newRow": 9141100,
+      "name": "Commoner's Garb (Altered)"
+    },
+    {
+      "slot": 1,
+      "newRow": 9145100,
+      "name": "Commoner's Simple Garb"
+    },
+    {
+      "slot": 1,
+      "newRow": 9146100,
+      "name": "Commoner's Simple Garb (Altered)"
+    },
+    {
+      "slot": 1,
+      "newRow": 8400100,
+      "name": "Confessor Armor"
+    },
+    {
+      "slot": 1,
+      "newRow": 8401100,
+      "name": "Confessor Armor (Altered)"
+    },
+    {
+      "slot": 1,
+      "newRow": 8480100,
+      "name": "Consort's Robe"
+    },
+    {
+      "slot": 1,
+      "newRow": 8240100,
+      "name": "Corhyn's Robe"
+    },
+    {
+      "slot": 1,
+      "newRow": 9110100,
+      "name": "Crucible Axe Armor"
+    },
+    {
+      "slot": 1,
+      "newRow": 9111100,
+      "name": "Crucible Axe Armor (Altered)"
+    },
+    {
+      "slot": 1,
+      "newRow": 9115100,
+      "name": "Crucible Tree Armor"
+    },
+    {
+      "slot": 1,
+      "newRow": 9116100,
+      "name": "Crucible Tree Armor (Altered)"
+    },
+    {
+      "slot": 1,
+      "newRow": 9400100,
+      "name": "Cuckoo Knight Armor"
+    },
+    {
+      "slot": 1,
+      "newRow": 9401100,
+      "name": "Cuckoo Knight Armor (Altered)"
+    },
+    {
+      "slot": 1,
+      "newRow": 9330100,
+      "name": "Cuckoo Surcoat"
+    },
+    {
+      "slot": 1,
+      "newRow": 9760100,
+      "name": "Dancer's Dress"
+    },
+    {
+      "slot": 1,
+      "newRow": 9761100,
+      "name": "Dancer's Dress (Altered)"
+    },
+    {
+      "slot": 1,
+      "newRow": 10010100,
+      "name": "Death Knight Armor"
+    },
+    {
+      "slot": 1,
+      "newRow": 8590100,
+      "name": "Deathbed Dress"
+    },
+    {
+      "slot": 1,
+      "newRow": 9080100,
+      "name": "Depraved Perfumer Robe"
+    },
+    {
+      "slot": 1,
+      "newRow": 9081100,
+      "name": "Depraved Perfumer Robe (Altered)"
+    },
+    {
+      "slot": 1,
+      "newRow": 9250100,
+      "name": "Dirty Chainmail"
+    },
+    {
+      "slot": 1,
+      "newRow": 10085100,
+      "name": "Divine Beast Warrior Armor"
+    },
+    {
+      "slot": 1,
+      "newRow": 10086100,
+      "name": "Divine Bird Warrior Armor"
+    },
+    {
+      "slot": 1,
+      "newRow": 8100100,
+      "name": "Drake Knight Armor"
+    },
+    {
+      "slot": 1,
+      "newRow": 8101100,
+      "name": "Drake Knight Armor (Altered)"
+    },
+    {
+      "slot": 1,
+      "newRow": 9700100,
+      "name": "Dryleaf Robe"
+    },
+    {
+      "slot": 1,
+      "newRow": 9701100,
+      "name": "Dryleaf Robe (Altered)"
+    },
+    {
+      "slot": 1,
+      "newRow": 8460100,
+      "name": "Eccentric's Armor"
+    },
+    {
+      "slot": 1,
+      "newRow": 9000100,
+      "name": "Elden Lord Armor"
+    },
+    {
+      "slot": 1,
+      "newRow": 9001100,
+      "name": "Elden Lord Armor (Altered)"
+    },
+    {
+      "slot": 1,
+      "newRow": 9340100,
+      "name": "Erdtree Surcoat"
+    },
+    {
+      "slot": 1,
+      "newRow": 8510100,
+      "name": "Errant Sorcerer Robe"
+    },
+    {
+      "slot": 1,
+      "newRow": 8511100,
+      "name": "Errant Sorcerer Robe (Altered)"
+    },
+    {
+      "slot": 1,
+      "newRow": 8640100,
+      "name": "Exile Armor"
+    },
+    {
+      "slot": 1,
+      "newRow": 8545100,
+      "name": "Eye Surcoat"
+    },
+    {
+      "slot": 1,
+      "newRow": 9240100,
+      "name": "Fell Omen Cloak"
+    },
+    {
+      "slot": 1,
+      "newRow": 9130100,
+      "name": "Festive Garb"
+    },
+    {
+      "slot": 1,
+      "newRow": 9131100,
+      "name": "Festive Garb (Altered)"
+    },
+    {
+      "slot": 1,
+      "newRow": 8595100,
+      "name": "Fia's Robe"
+    },
+    {
+      "slot": 1,
+      "newRow": 8596100,
+      "name": "Fia's Robe (Altered)"
+    },
+    {
+      "slot": 1,
+      "newRow": 8425100,
+      "name": "Finger Maiden Robe"
+    },
+    {
+      "slot": 1,
+      "newRow": 8426100,
+      "name": "Finger Maiden Robe (Altered)"
+    },
+    {
+      "slot": 1,
+      "newRow": 9775100,
+      "name": "Finger Robe"
+    },
+    {
+      "slot": 1,
+      "newRow": 8470100,
+      "name": "Fingerprint Armor"
+    },
+    {
+      "slot": 1,
+      "newRow": 8471100,
+      "name": "Fingerprint Armor (Altered)"
+    },
+    {
+      "slot": 1,
+      "newRow": 10100100,
+      "name": "Fire Knight Armor"
+    },
+    {
+      "slot": 1,
+      "newRow": 10101100,
+      "name": "Fire Knight Armor (Altered)"
+    },
+    {
+      "slot": 1,
+      "newRow": 8820100,
+      "name": "Fire Monk Armor"
+    },
+    {
+      "slot": 1,
+      "newRow": 8830100,
+      "name": "Fire Prelate Armor"
+    },
+    {
+      "slot": 1,
+      "newRow": 8831100,
+      "name": "Fire Prelate Armor (Altered)"
+    },
+    {
+      "slot": 1,
+      "newRow": 9460100,
+      "name": "Foot Soldier Tabard"
+    },
+    {
+      "slot": 1,
+      "newRow": 9810100,
+      "name": "Freyja's Armor"
+    },
+    {
+      "slot": 1,
+      "newRow": 9811100,
+      "name": "Freyja's Armor (Altered)"
+    },
+    {
+      "slot": 1,
+      "newRow": 8760100,
+      "name": "Fur Raiment"
+    },
+    {
+      "slot": 1,
+      "newRow": 10000100,
+      "name": "Gaius's Armor"
+    },
+    {
+      "slot": 1,
+      "newRow": 9380100,
+      "name": "Gelmir Knight Armor"
+    },
+    {
+      "slot": 1,
+      "newRow": 9381100,
+      "name": "Gelmir Knight Armor (Altered)"
+    },
+    {
+      "slot": 1,
+      "newRow": 9860100,
+      "name": "Gloried Attire"
+    },
+    {
+      "slot": 1,
+      "newRow": 9390100,
+      "name": "Godrick Knight Armor"
+    },
+    {
+      "slot": 1,
+      "newRow": 9391100,
+      "name": "Godrick Knight Armor (Altered)"
+    },
+    {
+      "slot": 1,
+      "newRow": 9060100,
+      "name": "Godskin Apostle Robe"
+    },
+    {
+      "slot": 1,
+      "newRow": 9070100,
+      "name": "Godskin Noble Robe"
+    },
+    {
+      "slot": 1,
+      "newRow": 9230100,
+      "name": "Goldmask's Rags"
+    },
+    {
+      "slot": 1,
+      "newRow": 10041100,
+      "name": "Gravebird Armor"
+    },
+    {
+      "slot": 1,
+      "newRow": 10040100,
+      "name": "Gravebird's Blackquill Armor"
+    },
+    {
+      "slot": 1,
+      "newRow": 8770100,
+      "name": "Gravekeeper Cloak"
+    },
+    {
+      "slot": 1,
+      "newRow": 8771100,
+      "name": "Gravekeeper Cloak (Altered)"
+    },
+    {
+      "slot": 1,
+      "newRow": 8801100,
+      "name": "Guardian Garb"
+    },
+    {
+      "slot": 1,
+      "newRow": 8800100,
+      "name": "Guardian Garb (Full Bloom)"
+    },
+    {
+      "slot": 1,
+      "newRow": 9370100,
+      "name": "Haligtree Crest Surcoat"
+    },
+    {
+      "slot": 1,
+      "newRow": 9440100,
+      "name": "Haligtree Knight Armor"
+    },
+    {
+      "slot": 1,
+      "newRow": 9441100,
+      "name": "Haligtree Knight Armor (Altered)"
+    },
+    {
+      "slot": 1,
+      "newRow": 8685100,
+      "name": "High Page Clothes"
+    },
+    {
+      "slot": 1,
+      "newRow": 8686100,
+      "name": "High Page Clothes (Altered)"
+    },
+    {
+      "slot": 1,
+      "newRow": 9770100,
+      "name": "High Priest Robe"
+    },
+    {
+      "slot": 1,
+      "newRow": 9861100,
+      "name": "Highland Attire"
+    },
+    {
+      "slot": 1,
+      "newRow": 9505100,
+      "name": "Highwayman Cloth Armor"
+    },
+    {
+      "slot": 1,
+      "newRow": 10080100,
+      "name": "Horned Warrior Armor"
+    },
+    {
+      "slot": 1,
+      "newRow": 8270100,
+      "name": "Hoslow's Armor"
+    },
+    {
+      "slot": 1,
+      "newRow": 8271100,
+      "name": "Hoslow's Armor (Altered)"
+    },
+    {
+      "slot": 1,
+      "newRow": 9850100,
+      "name": "Igon's Armor"
+    },
+    {
+      "slot": 1,
+      "newRow": 9851100,
+      "name": "Igon's Armor (Altered)"
+    },
+    {
+      "slot": 1,
+      "newRow": 9720100,
+      "name": "Iron Rivet Armor"
+    },
+    {
+      "slot": 1,
+      "newRow": 9500100,
+      "name": "Ivory-Draped Tabard"
+    },
+    {
+      "slot": 1,
+      "newRow": 9220100,
+      "name": "Juvenile Scholar Robe"
+    },
+    {
+      "slot": 1,
+      "newRow": 8840100,
+      "name": "Kaiden Armor"
+    },
+    {
+      "slot": 1,
+      "newRow": 8570100,
+      "name": "Knight Armor"
+    },
+    {
+      "slot": 1,
+      "newRow": 8360100,
+      "name": "Land of Reeds Armor"
+    },
+    {
+      "slot": 1,
+      "newRow": 8361100,
+      "name": "Land of Reeds Armor (Altered)"
+    },
+    {
+      "slot": 1,
+      "newRow": 9640100,
+      "name": "Lazuli Robe"
+    },
+    {
+      "slot": 1,
+      "newRow": 8560100,
+      "name": "Leather Armor"
+    },
+    {
+      "slot": 1,
+      "newRow": 9470100,
+      "name": "Leather-Draped Tabard"
+    },
+    {
+      "slot": 1,
+      "newRow": 9730100,
+      "name": "Leda's Armor"
+    },
+    {
+      "slot": 1,
+      "newRow": 9410100,
+      "name": "Leyndell Knight Armor"
+    },
+    {
+      "slot": 1,
+      "newRow": 9411100,
+      "name": "Leyndell Knight Armor (Altered)"
+    },
+    {
+      "slot": 1,
+      "newRow": 8260100,
+      "name": "Lionel's Armor"
+    },
+    {
+      "slot": 1,
+      "newRow": 8261100,
+      "name": "Lionel's Armor (Altered)"
+    },
+    {
+      "slot": 1,
+      "newRow": 9020100,
+      "name": "Lord of Blood's Robe"
+    },
+    {
+      "slot": 1,
+      "newRow": 9021100,
+      "name": "Lord of Blood's Robe (Altered)"
+    },
+    {
+      "slot": 1,
+      "newRow": 9120100,
+      "name": "Lusat's Robe"
+    },
+    {
+      "slot": 1,
+      "newRow": 8630100,
+      "name": "Malenia's Armor"
+    },
+    {
+      "slot": 1,
+      "newRow": 8631100,
+      "name": "Malenia's Armor (Altered)"
+    },
+    {
+      "slot": 1,
+      "newRow": 8720100,
+      "name": "Malformed Dragon Armor"
+    },
+    {
+      "slot": 1,
+      "newRow": 8620100,
+      "name": "Maliketh's Armor"
+    },
+    {
+      "slot": 1,
+      "newRow": 8621100,
+      "name": "Maliketh's Armor (Altered)"
+    },
+    {
+      "slot": 1,
+      "newRow": 8485100,
+      "name": "Marais Robe"
+    },
+    {
+      "slot": 1,
+      "newRow": 9190100,
+      "name": "Marionette Soldier Armor"
+    },
+    {
+      "slot": 1,
+      "newRow": 9430100,
+      "name": "Mausoleum Knight Armor"
+    },
+    {
+      "slot": 1,
+      "newRow": 9431100,
+      "name": "Mausoleum Knight Armor (Altered)"
+    },
+    {
+      "slot": 1,
+      "newRow": 9360100,
+      "name": "Mausoleum Surcoat"
+    },
+    {
+      "slot": 1,
+      "newRow": 10050100,
+      "name": "Messmer Soldier Armor"
+    },
+    {
+      "slot": 1,
+      "newRow": 10051100,
+      "name": "Messmer Soldier Armor (Altered)"
+    },
+    {
+      "slot": 1,
+      "newRow": 10030100,
+      "name": "Messmer's Armor"
+    },
+    {
+      "slot": 1,
+      "newRow": 9590100,
+      "name": "Millicent's Robe"
+    },
+    {
+      "slot": 1,
+      "newRow": 9600100,
+      "name": "Millicent's Tunic"
+    },
+    {
+      "slot": 1,
+      "newRow": 9310100,
+      "name": "Mushroom Body"
+    },
+    {
+      "slot": 1,
+      "newRow": 9630100,
+      "name": "Night Maiden Armor"
+    },
+    {
+      "slot": 1,
+      "newRow": 8690100,
+      "name": "Night's Cavalry Armor"
+    },
+    {
+      "slot": 1,
+      "newRow": 8691100,
+      "name": "Night's Cavalry Armor (Altered)"
+    },
+    {
+      "slot": 1,
+      "newRow": 8390100,
+      "name": "Noble's Traveling Garb"
+    },
+    {
+      "slot": 1,
+      "newRow": 8710100,
+      "name": "Nomadic Merchant's Finery"
+    },
+    {
+      "slot": 1,
+      "newRow": 8711100,
+      "name": "Nomadic Merchant's Finery (Altered)"
+    },
+    {
+      "slot": 1,
+      "newRow": 8750100,
+      "name": "Nox Monk Armor"
+    },
+    {
+      "slot": 1,
+      "newRow": 8751100,
+      "name": "Nox Monk Armor (Altered)"
+    },
+    {
+      "slot": 1,
+      "newRow": 8755100,
+      "name": "Nox Swordstress Armor"
+    },
+    {
+      "slot": 1,
+      "newRow": 8756100,
+      "name": "Nox Swordstress Armor (Altered)"
+    },
+    {
+      "slot": 1,
+      "newRow": 9735100,
+      "name": "Oathseeker Knight Armor"
+    },
+    {
+      "slot": 1,
+      "newRow": 8486100,
+      "name": "Official's Attire"
+    },
+    {
+      "slot": 1,
+      "newRow": 8880100,
+      "name": "Old Aristocrat Gown"
+    },
+    {
+      "slot": 1,
+      "newRow": 8490100,
+      "name": "Omen Armor"
+    },
+    {
+      "slot": 1,
+      "newRow": 9530100,
+      "name": "Omenkiller Robe"
+    },
+    {
+      "slot": 1,
+      "newRow": 8680100,
+      "name": "Page Garb"
+    },
+    {
+      "slot": 1,
+      "newRow": 8681100,
+      "name": "Page Garb (Altered)"
+    },
+    {
+      "slot": 1,
+      "newRow": 8130100,
+      "name": "Perfumer Robe"
+    },
+    {
+      "slot": 1,
+      "newRow": 8131100,
+      "name": "Perfumer Robe (Altered)"
+    },
+    {
+      "slot": 1,
+      "newRow": 8140100,
+      "name": "Perfumer's Traveling Garb"
+    },
+    {
+      "slot": 1,
+      "newRow": 8141100,
+      "name": "Perfumer's Traveling Garb (Altered)"
+    },
+    {
+      "slot": 1,
+      "newRow": 8430100,
+      "name": "Preceptor's Long Gown"
+    },
+    {
+      "slot": 1,
+      "newRow": 8431100,
+      "name": "Preceptor's Long Gown (Altered)"
+    },
+    {
+      "slot": 1,
+      "newRow": 8410100,
+      "name": "Prisoner Clothing"
+    },
+    {
+      "slot": 1,
+      "newRow": 8245100,
+      "name": "Prophet Robe"
+    },
+    {
+      "slot": 1,
+      "newRow": 8241100,
+      "name": "Prophet Robe (Altered)"
+    },
+    {
+      "slot": 1,
+      "newRow": 9050100,
+      "name": "Queen's Robe"
+    },
+    {
+      "slot": 1,
+      "newRow": 9010100,
+      "name": "Radahn's Lion Armor"
+    },
+    {
+      "slot": 1,
+      "newRow": 9011100,
+      "name": "Radahn's Lion Armor (Altered)"
+    },
+    {
+      "slot": 1,
+      "newRow": 8230100,
+      "name": "Ragged Armor"
+    },
+    {
+      "slot": 1,
+      "newRow": 8231100,
+      "name": "Ragged Armor (Altered)"
+    },
+    {
+      "slot": 1,
+      "newRow": 8350100,
+      "name": "Raging Wolf Armor"
+    },
+    {
+      "slot": 1,
+      "newRow": 8351100,
+      "name": "Raging Wolf Armor (Altered)"
+    },
+    {
+      "slot": 1,
+      "newRow": 9830100,
+      "name": "Rakshasa Armor"
+    },
+    {
+      "slot": 1,
+      "newRow": 8450100,
+      "name": "Raptor's Black Feathers"
+    },
+    {
+      "slot": 1,
+      "newRow": 9160100,
+      "name": "Raya Lucarian Robe"
+    },
+    {
+      "slot": 1,
+      "newRow": 9420100,
+      "name": "Redmane Knight Armor"
+    },
+    {
+      "slot": 1,
+      "newRow": 9421100,
+      "name": "Redmane Knight Armor (Altered)"
+    },
+    {
+      "slot": 1,
+      "newRow": 9350100,
+      "name": "Redmane Surcoat"
+    },
+    {
+      "slot": 1,
+      "newRow": 10090100,
+      "name": "Rellana's Armor"
+    },
+    {
+      "slot": 1,
+      "newRow": 8190100,
+      "name": "Ronin's Armor"
+    },
+    {
+      "slot": 1,
+      "newRow": 8191100,
+      "name": "Ronin's Armor (Altered)"
+    },
+    {
+      "slot": 1,
+      "newRow": 8775100,
+      "name": "Rotten Gravekeeper Cloak"
+    },
+    {
+      "slot": 1,
+      "newRow": 8776100,
+      "name": "Rotten Gravekeeper Cloak (Altered)"
+    },
+    {
+      "slot": 1,
+      "newRow": 8740100,
+      "name": "Royal Knight Armor"
+    },
+    {
+      "slot": 1,
+      "newRow": 8741100,
+      "name": "Royal Knight Armor (Altered)"
+    },
+    {
+      "slot": 1,
+      "newRow": 8310100,
+      "name": "Royal Remains Armor"
+    },
+    {
+      "slot": 1,
+      "newRow": 8530100,
+      "name": "Ruler's Robe"
+    },
+    {
+      "slot": 1,
+      "newRow": 8940100,
+      "name": "Sage Robe"
+    },
+    {
+      "slot": 1,
+      "newRow": 8790100,
+      "name": "Sanguine Noble Robe"
+    },
+    {
+      "slot": 1,
+      "newRow": 8010100,
+      "name": "Scale Armor"
+    },
+    {
+      "slot": 1,
+      "newRow": 8120100,
+      "name": "Scaled Armor"
+    },
+    {
+      "slot": 1,
+      "newRow": 8121100,
+      "name": "Scaled Armor (Altered)"
+    },
+    {
+      "slot": 1,
+      "newRow": 9480100,
+      "name": "Scarlet Tabard"
+    },
+    {
+      "slot": 1,
+      "newRow": 10130100,
+      "name": "Shadow Militiaman Armor"
+    },
+    {
+      "slot": 1,
+      "newRow": 8765100,
+      "name": "Shaman Furs"
+    },
+    {
+      "slot": 1,
+      "newRow": 9200100,
+      "name": "Snow Witch Robe"
+    },
+    {
+      "slot": 1,
+      "newRow": 9201100,
+      "name": "Snow Witch Robe (Altered)"
+    },
+    {
+      "slot": 1,
+      "newRow": 8170100,
+      "name": "Spellblade's Traveling Attire"
+    },
+    {
+      "slot": 1,
+      "newRow": 8171100,
+      "name": "Spellblade's Traveling Attire (Altered)"
+    },
+    {
+      "slot": 1,
+      "newRow": 9750100,
+      "name": "Thiollier's Garb"
+    },
+    {
+      "slot": 1,
+      "newRow": 9751100,
+      "name": "Thiollier's Garb (Altered)"
+    },
+    {
+      "slot": 1,
+      "newRow": 9210100,
+      "name": "Traveler's Clothes"
+    },
+    {
+      "slot": 1,
+      "newRow": 8420100,
+      "name": "Traveling Maiden Robe"
+    },
+    {
+      "slot": 1,
+      "newRow": 8421100,
+      "name": "Traveling Maiden Robe (Altered)"
+    },
+    {
+      "slot": 1,
+      "newRow": 8730100,
+      "name": "Tree Sentinel Armor"
+    },
+    {
+      "slot": 1,
+      "newRow": 8731100,
+      "name": "Tree Sentinel Armor (Altered)"
+    },
+    {
+      "slot": 1,
+      "newRow": 8546100,
+      "name": "Tree Surcoat"
+    },
+    {
+      "slot": 1,
+      "newRow": 9320100,
+      "name": "Tree-and-Beast Surcoat"
+    },
+    {
+      "slot": 1,
+      "newRow": 8220100,
+      "name": "Twinned Armor"
+    },
+    {
+      "slot": 1,
+      "newRow": 8221100,
+      "name": "Twinned Armor (Altered)"
+    },
+    {
+      "slot": 1,
+      "newRow": 8531100,
+      "name": "Upper-Class Robe"
+    },
+    {
+      "slot": 1,
+      "newRow": 8280100,
+      "name": "Vagabond Knight Armor"
+    },
+    {
+      "slot": 1,
+      "newRow": 8281100,
+      "name": "Vagabond Knight Armor (Altered)"
+    },
+    {
+      "slot": 1,
+      "newRow": 9710100,
+      "name": "Verdigris Armor"
+    },
+    {
+      "slot": 1,
+      "newRow": 8660100,
+      "name": "Veteran's Armor"
+    },
+    {
+      "slot": 1,
+      "newRow": 8661100,
+      "name": "Veteran's Armor (Altered)"
+    },
+    {
+      "slot": 1,
+      "newRow": 8930100,
+      "name": "Vulgar Militia Armor"
+    },
+    {
+      "slot": 1,
+      "newRow": 8300100,
+      "name": "War Surgeon Gown"
+    },
+    {
+      "slot": 1,
+      "newRow": 8301100,
+      "name": "War Surgeon Gown (Altered)"
+    },
+    {
+      "slot": 1,
+      "newRow": 8365100,
+      "name": "White Reed Armor"
+    },
+    {
+      "slot": 1,
+      "newRow": 10110100,
+      "name": "Young Lion's Armor"
+    },
+    {
+      "slot": 1,
+      "newRow": 10111100,
+      "name": "Young Lion's Armor (Altered)"
+    },
+    {
+      "slot": 1,
+      "newRow": 9260100,
+      "name": "Zamor Armor"
+    },
+    {
+      "slot": 2,
+      "newRow": 8160200,
+      "name": "Alberich's Bracers"
+    },
+    {
+      "slot": 2,
+      "newRow": 8210200,
+      "name": "All-Knowing Gauntlets"
+    },
+    {
+      "slot": 2,
+      "newRow": 9800200,
+      "name": "Ansbach's Manchettes"
+    },
+    {
+      "slot": 2,
+      "newRow": 10020200,
+      "name": "Ascetic's Wrist Guards"
+    },
+    {
+      "slot": 2,
+      "newRow": 8250200,
+      "name": "Astrologer Gloves"
+    },
+    {
+      "slot": 2,
+      "newRow": 9125200,
+      "name": "Azur's Manchettes"
+    },
+    {
+      "slot": 2,
+      "newRow": 8450200,
+      "name": "Bandit Manchettes"
+    },
+    {
+      "slot": 2,
+      "newRow": 8650200,
+      "name": "Banished Knight Gauntlets"
+    },
+    {
+      "slot": 2,
+      "newRow": 8520200,
+      "name": "Battlemage Manchettes"
+    },
+    {
+      "slot": 2,
+      "newRow": 8330200,
+      "name": "Beast Champion Gauntlets"
+    },
+    {
+      "slot": 2,
+      "newRow": 8610200,
+      "name": "Black Knife Gauntlets"
+    },
+    {
+      "slot": 2,
+      "newRow": 10060200,
+      "name": "Black Knight Gauntlets"
+    },
+    {
+      "slot": 2,
+      "newRow": 8825200,
+      "name": "Blackflame Monk Gauntlets"
+    },
+    {
+      "slot": 2,
+      "newRow": 8600200,
+      "name": "Blaidd's Gauntlets"
+    },
+    {
+      "slot": 2,
+      "newRow": 8850200,
+      "name": "Bloodhound Knight Gauntlets"
+    },
+    {
+      "slot": 2,
+      "newRow": 8485200,
+      "name": "Bloodsoaked Manchettes"
+    },
+    {
+      "slot": 2,
+      "newRow": 8700200,
+      "name": "Blue Silver Bracelets"
+    },
+    {
+      "slot": 2,
+      "newRow": 9790200,
+      "name": "Braided Arm Wraps"
+    },
+    {
+      "slot": 2,
+      "newRow": 8320200,
+      "name": "Brave's Bracer"
+    },
+    {
+      "slot": 2,
+      "newRow": 8670200,
+      "name": "Briar Gauntlets"
+    },
+    {
+      "slot": 2,
+      "newRow": 8180200,
+      "name": "Bull-Goat Gauntlets"
+    },
+    {
+      "slot": 2,
+      "newRow": 8500200,
+      "name": "Carian Knight Gauntlets"
+    },
+    {
+      "slot": 2,
+      "newRow": 8540200,
+      "name": "Chain Gauntlets"
+    },
+    {
+      "slot": 2,
+      "newRow": 8380200,
+      "name": "Champion Bracers"
+    },
+    {
+      "slot": 2,
+      "newRow": 8810200,
+      "name": "Cleanrot Gauntlets"
+    },
+    {
+      "slot": 2,
+      "newRow": 10070200,
+      "name": "Common Soldier Gauntlets"
+    },
+    {
+      "slot": 2,
+      "newRow": 8400200,
+      "name": "Confessor Gloves"
+    },
+    {
+      "slot": 2,
+      "newRow": 9110200,
+      "name": "Crucible Gauntlets"
+    },
+    {
+      "slot": 2,
+      "newRow": 9400200,
+      "name": "Cuckoo Knight Gauntlets"
+    },
+    {
+      "slot": 2,
+      "newRow": 9760200,
+      "name": "Dancer's Bracer"
+    },
+    {
+      "slot": 2,
+      "newRow": 10010200,
+      "name": "Death Knight Gauntlets"
+    },
+    {
+      "slot": 2,
+      "newRow": 9080200,
+      "name": "Depraved Perfumer Gloves"
+    },
+    {
+      "slot": 2,
+      "newRow": 10086200,
+      "name": "Divine Bird Warrior Gauntlets"
+    },
+    {
+      "slot": 2,
+      "newRow": 8100200,
+      "name": "Drake Knight Gauntlets"
+    },
+    {
+      "slot": 2,
+      "newRow": 9700200,
+      "name": "Dryleaf Arm Wraps"
+    },
+    {
+      "slot": 2,
+      "newRow": 8460200,
+      "name": "Eccentric's Manchettes"
+    },
+    {
+      "slot": 2,
+      "newRow": 9000200,
+      "name": "Elden Lord Bracers"
+    },
+    {
+      "slot": 2,
+      "newRow": 8510200,
+      "name": "Errant Sorcerer Manchettes"
+    },
+    {
+      "slot": 2,
+      "newRow": 8640200,
+      "name": "Exile Gauntlets"
+    },
+    {
+      "slot": 2,
+      "newRow": 8470200,
+      "name": "Fingerprint Gauntlets"
+    },
+    {
+      "slot": 2,
+      "newRow": 10100200,
+      "name": "Fire Knight Gauntlets"
+    },
+    {
+      "slot": 2,
+      "newRow": 8820200,
+      "name": "Fire Monk Gauntlets"
+    },
+    {
+      "slot": 2,
+      "newRow": 8830200,
+      "name": "Fire Prelate Gauntlets"
+    },
+    {
+      "slot": 2,
+      "newRow": 9450200,
+      "name": "Foot Soldier Gauntlets"
+    },
+    {
+      "slot": 2,
+      "newRow": 9810200,
+      "name": "Freyja's Gauntlets"
+    },
+    {
+      "slot": 2,
+      "newRow": 10000200,
+      "name": "Gaius's Gauntlets"
+    },
+    {
+      "slot": 2,
+      "newRow": 9780200,
+      "name": "Gauntlets of Night"
+    },
+    {
+      "slot": 2,
+      "newRow": 9820200,
+      "name": "Gauntlets of Solitude"
+    },
+    {
+      "slot": 2,
+      "newRow": 9380200,
+      "name": "Gelmir Knight Gauntlets"
+    },
+    {
+      "slot": 2,
+      "newRow": 9390200,
+      "name": "Godrick Knight Gauntlets"
+    },
+    {
+      "slot": 2,
+      "newRow": 9320200,
+      "name": "Godrick Soldier Gauntlets"
+    },
+    {
+      "slot": 2,
+      "newRow": 9060200,
+      "name": "Godskin Apostle Bracelets"
+    },
+    {
+      "slot": 2,
+      "newRow": 9070200,
+      "name": "Godskin Noble Bracelets"
+    },
+    {
+      "slot": 2,
+      "newRow": 9230200,
+      "name": "Gold Bracelets"
+    },
+    {
+      "slot": 2,
+      "newRow": 9600200,
+      "name": "Golden Prosthetic"
+    },
+    {
+      "slot": 2,
+      "newRow": 10040200,
+      "name": "Gravebird Bracelets"
+    },
+    {
+      "slot": 2,
+      "newRow": 8800200,
+      "name": "Guardian Bracers"
+    },
+    {
+      "slot": 2,
+      "newRow": 9370200,
+      "name": "Haligtree Gauntlets"
+    },
+    {
+      "slot": 2,
+      "newRow": 9440200,
+      "name": "Haligtree Knight Gauntlets"
+    },
+    {
+      "slot": 2,
+      "newRow": 9770200,
+      "name": "High Priest Gloves"
+    },
+    {
+      "slot": 2,
+      "newRow": 9505200,
+      "name": "Highwayman Gauntlets"
+    },
+    {
+      "slot": 2,
+      "newRow": 10080200,
+      "name": "Horned Warrior Gauntlets"
+    },
+    {
+      "slot": 2,
+      "newRow": 8270200,
+      "name": "Hoslow's Gauntlets"
+    },
+    {
+      "slot": 2,
+      "newRow": 9850200,
+      "name": "Igon's Gauntlets"
+    },
+    {
+      "slot": 2,
+      "newRow": 8010200,
+      "name": "Iron Gauntlets"
+    },
+    {
+      "slot": 2,
+      "newRow": 9720200,
+      "name": "Iron Rivet Gauntlets"
+    },
+    {
+      "slot": 2,
+      "newRow": 8840200,
+      "name": "Kaiden Gauntlets"
+    },
+    {
+      "slot": 2,
+      "newRow": 8570200,
+      "name": "Knight Gauntlets"
+    },
+    {
+      "slot": 2,
+      "newRow": 8360200,
+      "name": "Land of Reeds Gauntlets"
+    },
+    {
+      "slot": 2,
+      "newRow": 9860200,
+      "name": "Leather Arm Wraps"
+    },
+    {
+      "slot": 2,
+      "newRow": 8560200,
+      "name": "Leather Gloves"
+    },
+    {
+      "slot": 2,
+      "newRow": 9410200,
+      "name": "Leyndell Knight Gauntlets"
+    },
+    {
+      "slot": 2,
+      "newRow": 9340200,
+      "name": "Leyndell Soldier Gauntlets"
+    },
+    {
+      "slot": 2,
+      "newRow": 8260200,
+      "name": "Lionel's Gauntlets"
+    },
+    {
+      "slot": 2,
+      "newRow": 9120200,
+      "name": "Lusat's Manchettes"
+    },
+    {
+      "slot": 2,
+      "newRow": 8630200,
+      "name": "Malenia's Gauntlet"
+    },
+    {
+      "slot": 2,
+      "newRow": 8720200,
+      "name": "Malformed Dragon Gauntlets"
+    },
+    {
+      "slot": 2,
+      "newRow": 8620200,
+      "name": "Maliketh's Gauntlets"
+    },
+    {
+      "slot": 2,
+      "newRow": 9360200,
+      "name": "Mausoleum Gauntlets"
+    },
+    {
+      "slot": 2,
+      "newRow": 9430200,
+      "name": "Mausoleum Knight Gauntlets"
+    },
+    {
+      "slot": 2,
+      "newRow": 10050200,
+      "name": "Messmer Soldier Gauntlets"
+    },
+    {
+      "slot": 2,
+      "newRow": 10030200,
+      "name": "Messmer's Gauntlets"
+    },
+    {
+      "slot": 2,
+      "newRow": 9590200,
+      "name": "Millicent's Gloves"
+    },
+    {
+      "slot": 2,
+      "newRow": 9310200,
+      "name": "Mushroom Arms"
+    },
+    {
+      "slot": 2,
+      "newRow": 8690200,
+      "name": "Night's Cavalry Gauntlets"
+    },
+    {
+      "slot": 2,
+      "newRow": 8390200,
+      "name": "Noble's Gloves"
+    },
+    {
+      "slot": 2,
+      "newRow": 8750200,
+      "name": "Nox Bracelets"
+    },
+    {
+      "slot": 2,
+      "newRow": 9730200,
+      "name": "Oathseeker Knight Gauntlets"
+    },
+    {
+      "slot": 2,
+      "newRow": 8490200,
+      "name": "Omen Gauntlets"
+    },
+    {
+      "slot": 2,
+      "newRow": 9530200,
+      "name": "Omenkiller Long Gloves"
+    },
+    {
+      "slot": 2,
+      "newRow": 8130200,
+      "name": "Perfumer Gloves"
+    },
+    {
+      "slot": 2,
+      "newRow": 8430200,
+      "name": "Preceptor's Gloves"
+    },
+    {
+      "slot": 2,
+      "newRow": 9050200,
+      "name": "Queen's Bracelets"
+    },
+    {
+      "slot": 2,
+      "newRow": 9350200,
+      "name": "Radahn Soldier Gauntlets"
+    },
+    {
+      "slot": 2,
+      "newRow": 9010200,
+      "name": "Radahn's Gauntlets"
+    },
+    {
+      "slot": 2,
+      "newRow": 8230200,
+      "name": "Ragged Gloves"
+    },
+    {
+      "slot": 2,
+      "newRow": 8350200,
+      "name": "Raging Wolf Gauntlets"
+    },
+    {
+      "slot": 2,
+      "newRow": 9830200,
+      "name": "Rakshasa Gauntlets"
+    },
+    {
+      "slot": 2,
+      "newRow": 9330200,
+      "name": "Raya Lucarian Gauntlets"
+    },
+    {
+      "slot": 2,
+      "newRow": 9420200,
+      "name": "Redmane Knight Gauntlets"
+    },
+    {
+      "slot": 2,
+      "newRow": 10090200,
+      "name": "Rellana's Gloves"
+    },
+    {
+      "slot": 2,
+      "newRow": 8190200,
+      "name": "Ronin's Gauntlets"
+    },
+    {
+      "slot": 2,
+      "newRow": 8740200,
+      "name": "Royal Knight Gauntlets"
+    },
+    {
+      "slot": 2,
+      "newRow": 8310200,
+      "name": "Royal Remains Gauntlets"
+    },
+    {
+      "slot": 2,
+      "newRow": 8120200,
+      "name": "Scaled Gauntlets"
+    },
+    {
+      "slot": 2,
+      "newRow": 10130200,
+      "name": "Shadow Militiaman Gauntlets"
+    },
+    {
+      "slot": 2,
+      "newRow": 9160200,
+      "name": "Sorcerer Manchettes"
+    },
+    {
+      "slot": 2,
+      "newRow": 8170200,
+      "name": "Spellblade's Gloves"
+    },
+    {
+      "slot": 2,
+      "newRow": 9750200,
+      "name": "Thiollier's Gloves"
+    },
+    {
+      "slot": 2,
+      "newRow": 8140200,
+      "name": "Traveler's Gloves"
+    },
+    {
+      "slot": 2,
+      "newRow": 9210200,
+      "name": "Traveler's Manchettes"
+    },
+    {
+      "slot": 2,
+      "newRow": 8420200,
+      "name": "Traveling Maiden Gloves"
+    },
+    {
+      "slot": 2,
+      "newRow": 8730200,
+      "name": "Tree Sentinel Gauntlets"
+    },
+    {
+      "slot": 2,
+      "newRow": 8220200,
+      "name": "Twinned Gauntlets"
+    },
+    {
+      "slot": 2,
+      "newRow": 8280200,
+      "name": "Vagabond Knight Gauntlets"
+    },
+    {
+      "slot": 2,
+      "newRow": 9710200,
+      "name": "Verdigris Gauntlets"
+    },
+    {
+      "slot": 2,
+      "newRow": 8660200,
+      "name": "Veteran's Gauntlets"
+    },
+    {
+      "slot": 2,
+      "newRow": 8930200,
+      "name": "Vulgar Militia Gauntlets"
+    },
+    {
+      "slot": 2,
+      "newRow": 8300200,
+      "name": "War Surgeon Gloves"
+    },
+    {
+      "slot": 2,
+      "newRow": 8290200,
+      "name": "Warrior Gauntlets"
+    },
+    {
+      "slot": 2,
+      "newRow": 8365200,
+      "name": "White Reed Gauntlets"
+    },
+    {
+      "slot": 2,
+      "newRow": 10110200,
+      "name": "Young Lion's Gauntlets"
+    },
+    {
+      "slot": 2,
+      "newRow": 9260200,
+      "name": "Zamor Bracelets"
+    },
+    {
+      "slot": 3,
+      "newRow": 8160300,
+      "name": "Alberich's Trousers"
+    },
+    {
+      "slot": 3,
+      "newRow": 8210300,
+      "name": "All-Knowing Greaves"
+    },
+    {
+      "slot": 3,
+      "newRow": 9800300,
+      "name": "Ansbach's Boots"
+    },
+    {
+      "slot": 3,
+      "newRow": 8860300,
+      "name": "Aristocrat Boots"
+    },
+    {
+      "slot": 3,
+      "newRow": 10020300,
+      "name": "Ascetic's Ankle Guards"
+    },
+    {
+      "slot": 3,
+      "newRow": 8250300,
+      "name": "Astrologer Trousers"
+    },
+    {
+      "slot": 3,
+      "newRow": 8450300,
+      "name": "Bandit Boots"
+    },
+    {
+      "slot": 3,
+      "newRow": 8650300,
+      "name": "Banished Knight Greaves"
+    },
+    {
+      "slot": 3,
+      "newRow": 8520300,
+      "name": "Battlemage Legwraps"
+    },
+    {
+      "slot": 3,
+      "newRow": 8330300,
+      "name": "Beast Champion Greaves"
+    },
+    {
+      "slot": 3,
+      "newRow": 8610300,
+      "name": "Black Knife Greaves"
+    },
+    {
+      "slot": 3,
+      "newRow": 10060300,
+      "name": "Black Knight Greaves"
+    },
+    {
+      "slot": 3,
+      "newRow": 8825300,
+      "name": "Blackflame Monk Greaves"
+    },
+    {
+      "slot": 3,
+      "newRow": 8600300,
+      "name": "Blaidd's Greaves"
+    },
+    {
+      "slot": 3,
+      "newRow": 8850300,
+      "name": "Bloodhound Knight Greaves"
+    },
+    {
+      "slot": 3,
+      "newRow": 8700300,
+      "name": "Blue Silver Mail Skirt"
+    },
+    {
+      "slot": 3,
+      "newRow": 8320300,
+      "name": "Brave's Legwraps"
+    },
+    {
+      "slot": 3,
+      "newRow": 8670300,
+      "name": "Briar Greaves"
+    },
+    {
+      "slot": 3,
+      "newRow": 8180300,
+      "name": "Bull-Goat Greaves"
+    },
+    {
+      "slot": 3,
+      "newRow": 8500300,
+      "name": "Carian Knight Greaves"
+    },
+    {
+      "slot": 3,
+      "newRow": 8540300,
+      "name": "Chain Leggings"
+    },
+    {
+      "slot": 3,
+      "newRow": 8380300,
+      "name": "Champion Gaiters"
+    },
+    {
+      "slot": 3,
+      "newRow": 8810300,
+      "name": "Cleanrot Greaves"
+    },
+    {
+      "slot": 3,
+      "newRow": 8200300,
+      "name": "Cloth Trousers"
+    },
+    {
+      "slot": 3,
+      "newRow": 10070300,
+      "name": "Common Soldier Greaves"
+    },
+    {
+      "slot": 3,
+      "newRow": 9140300,
+      "name": "Commoner's Shoes"
+    },
+    {
+      "slot": 3,
+      "newRow": 8400300,
+      "name": "Confessor Boots"
+    },
+    {
+      "slot": 3,
+      "newRow": 8480300,
+      "name": "Consort's Trousers"
+    },
+    {
+      "slot": 3,
+      "newRow": 9110300,
+      "name": "Crucible Greaves"
+    },
+    {
+      "slot": 3,
+      "newRow": 9400300,
+      "name": "Cuckoo Knight Greaves"
+    },
+    {
+      "slot": 3,
+      "newRow": 9760300,
+      "name": "Dancer's Trousers"
+    },
+    {
+      "slot": 3,
+      "newRow": 10010300,
+      "name": "Death Knight Greaves"
+    },
+    {
+      "slot": 3,
+      "newRow": 8590300,
+      "name": "Deathbed Smalls"
+    },
+    {
+      "slot": 3,
+      "newRow": 9080300,
+      "name": "Depraved Perfumer Trousers"
+    },
+    {
+      "slot": 3,
+      "newRow": 10086300,
+      "name": "Divine Bird Warrior Greaves"
+    },
+    {
+      "slot": 3,
+      "newRow": 8100300,
+      "name": "Drake Knight Greaves"
+    },
+    {
+      "slot": 3,
+      "newRow": 9700300,
+      "name": "Dryleaf Cuissardes"
+    },
+    {
+      "slot": 3,
+      "newRow": 8770300,
+      "name": "Duelist Greaves"
+    },
+    {
+      "slot": 3,
+      "newRow": 8460300,
+      "name": "Eccentric's Breeches"
+    },
+    {
+      "slot": 3,
+      "newRow": 9000300,
+      "name": "Elden Lord Greaves"
+    },
+    {
+      "slot": 3,
+      "newRow": 8510300,
+      "name": "Errant Sorcerer Boots"
+    },
+    {
+      "slot": 3,
+      "newRow": 8640300,
+      "name": "Exile Greaves"
+    },
+    {
+      "slot": 3,
+      "newRow": 8425300,
+      "name": "Finger Maiden Shoes"
+    },
+    {
+      "slot": 3,
+      "newRow": 8470300,
+      "name": "Fingerprint Greaves"
+    },
+    {
+      "slot": 3,
+      "newRow": 10100300,
+      "name": "Fire Knight Greaves"
+    },
+    {
+      "slot": 3,
+      "newRow": 8820300,
+      "name": "Fire Monk Greaves"
+    },
+    {
+      "slot": 3,
+      "newRow": 8830300,
+      "name": "Fire Prelate Greaves"
+    },
+    {
+      "slot": 3,
+      "newRow": 9450300,
+      "name": "Foot Soldier Greaves"
+    },
+    {
+      "slot": 3,
+      "newRow": 9810300,
+      "name": "Freyja's Greaves"
+    },
+    {
+      "slot": 3,
+      "newRow": 8760300,
+      "name": "Fur Leggings"
+    },
+    {
+      "slot": 3,
+      "newRow": 10000300,
+      "name": "Gaius's Greaves"
+    },
+    {
+      "slot": 3,
+      "newRow": 9380300,
+      "name": "Gelmir Knight Greaves"
+    },
+    {
+      "slot": 3,
+      "newRow": 9390300,
+      "name": "Godrick Knight Greaves"
+    },
+    {
+      "slot": 3,
+      "newRow": 9320300,
+      "name": "Godrick Soldier Greaves"
+    },
+    {
+      "slot": 3,
+      "newRow": 9060300,
+      "name": "Godskin Apostle Trousers"
+    },
+    {
+      "slot": 3,
+      "newRow": 9070300,
+      "name": "Godskin Noble Trousers"
+    },
+    {
+      "slot": 3,
+      "newRow": 9230300,
+      "name": "Gold Waistwrap"
+    },
+    {
+      "slot": 3,
+      "newRow": 10040300,
+      "name": "Gravebird Anklets"
+    },
+    {
+      "slot": 3,
+      "newRow": 9780300,
+      "name": "Greaves of Night"
+    },
+    {
+      "slot": 3,
+      "newRow": 9820300,
+      "name": "Greaves of Solitude"
+    },
+    {
+      "slot": 3,
+      "newRow": 8800300,
+      "name": "Guardian Greaves"
+    },
+    {
+      "slot": 3,
+      "newRow": 9370300,
+      "name": "Haligtree Greaves"
+    },
+    {
+      "slot": 3,
+      "newRow": 9440300,
+      "name": "Haligtree Knight Greaves"
+    },
+    {
+      "slot": 3,
+      "newRow": 9770300,
+      "name": "High Priest Undergarments"
+    },
+    {
+      "slot": 3,
+      "newRow": 10080300,
+      "name": "Horned Warrior Greaves"
+    },
+    {
+      "slot": 3,
+      "newRow": 8270300,
+      "name": "Hoslow's Greaves"
+    },
+    {
+      "slot": 3,
+      "newRow": 9850300,
+      "name": "Igon's Loincloth"
+    },
+    {
+      "slot": 3,
+      "newRow": 9720300,
+      "name": "Iron Rivet Greaves"
+    },
+    {
+      "slot": 3,
+      "newRow": 8840300,
+      "name": "Kaiden Trousers"
+    },
+    {
+      "slot": 3,
+      "newRow": 8570300,
+      "name": "Knight Greaves"
+    },
+    {
+      "slot": 3,
+      "newRow": 8360300,
+      "name": "Land of Reeds Greaves"
+    },
+    {
+      "slot": 3,
+      "newRow": 8560300,
+      "name": "Leather Boots"
+    },
+    {
+      "slot": 3,
+      "newRow": 9860300,
+      "name": "Leather Leg Wraps"
+    },
+    {
+      "slot": 3,
+      "newRow": 8010300,
+      "name": "Leather Trousers"
+    },
+    {
+      "slot": 3,
+      "newRow": 9410300,
+      "name": "Leyndell Knight Greaves"
+    },
+    {
+      "slot": 3,
+      "newRow": 9340300,
+      "name": "Leyndell Soldier Greaves"
+    },
+    {
+      "slot": 3,
+      "newRow": 8260300,
+      "name": "Lionel's Greaves"
+    },
+    {
+      "slot": 3,
+      "newRow": 8630300,
+      "name": "Malenia's Greaves"
+    },
+    {
+      "slot": 3,
+      "newRow": 8720300,
+      "name": "Malformed Dragon Greaves"
+    },
+    {
+      "slot": 3,
+      "newRow": 8620300,
+      "name": "Maliketh's Greaves"
+    },
+    {
+      "slot": 3,
+      "newRow": 9360300,
+      "name": "Mausoleum Greaves"
+    },
+    {
+      "slot": 3,
+      "newRow": 9430300,
+      "name": "Mausoleum Knight Greaves"
+    },
+    {
+      "slot": 3,
+      "newRow": 10050300,
+      "name": "Messmer Soldier Greaves"
+    },
+    {
+      "slot": 3,
+      "newRow": 10030300,
+      "name": "Messmer's Greaves"
+    },
+    {
+      "slot": 3,
+      "newRow": 9590300,
+      "name": "Millicent's Boots"
+    },
+    {
+      "slot": 3,
+      "newRow": 9310300,
+      "name": "Mushroom Legs"
+    },
+    {
+      "slot": 3,
+      "newRow": 8690300,
+      "name": "Night's Cavalry Greaves"
+    },
+    {
+      "slot": 3,
+      "newRow": 8390300,
+      "name": "Noble's Trousers"
+    },
+    {
+      "slot": 3,
+      "newRow": 8710300,
+      "name": "Nomadic Merchant's Trousers"
+    },
+    {
+      "slot": 3,
+      "newRow": 8750300,
+      "name": "Nox Greaves"
+    },
+    {
+      "slot": 3,
+      "newRow": 9730300,
+      "name": "Oathseeker Knight Greaves"
+    },
+    {
+      "slot": 3,
+      "newRow": 8880300,
+      "name": "Old Aristocrat Shoes"
+    },
+    {
+      "slot": 3,
+      "newRow": 9120300,
+      "name": "Old Sorcerer's Legwraps"
+    },
+    {
+      "slot": 3,
+      "newRow": 8490300,
+      "name": "Omen Greaves"
+    },
+    {
+      "slot": 3,
+      "newRow": 9530300,
+      "name": "Omenkiller Boots"
+    },
+    {
+      "slot": 3,
+      "newRow": 8680300,
+      "name": "Page Trousers"
+    },
+    {
+      "slot": 3,
+      "newRow": 8130300,
+      "name": "Perfumer Sarong"
+    },
+    {
+      "slot": 3,
+      "newRow": 8430300,
+      "name": "Preceptor's Trousers"
+    },
+    {
+      "slot": 3,
+      "newRow": 8410300,
+      "name": "Prisoner Trousers"
+    },
+    {
+      "slot": 3,
+      "newRow": 8240300,
+      "name": "Prophet Trousers"
+    },
+    {
+      "slot": 3,
+      "newRow": 9050300,
+      "name": "Queen's Leggings"
+    },
+    {
+      "slot": 3,
+      "newRow": 9350300,
+      "name": "Radahn Soldier Greaves"
+    },
+    {
+      "slot": 3,
+      "newRow": 9010300,
+      "name": "Radahn's Greaves"
+    },
+    {
+      "slot": 3,
+      "newRow": 8230300,
+      "name": "Ragged Loincloth"
+    },
+    {
+      "slot": 3,
+      "newRow": 8350300,
+      "name": "Raging Wolf Greaves"
+    },
+    {
+      "slot": 3,
+      "newRow": 9830300,
+      "name": "Rakshasa Greaves"
+    },
+    {
+      "slot": 3,
+      "newRow": 9330300,
+      "name": "Raya Lucarian Greaves"
+    },
+    {
+      "slot": 3,
+      "newRow": 9420300,
+      "name": "Redmane Knight Greaves"
+    },
+    {
+      "slot": 3,
+      "newRow": 10090300,
+      "name": "Rellana's Greaves"
+    },
+    {
+      "slot": 3,
+      "newRow": 8190300,
+      "name": "Ronin's Greaves"
+    },
+    {
+      "slot": 3,
+      "newRow": 8775300,
+      "name": "Rotten Duelist Greaves"
+    },
+    {
+      "slot": 3,
+      "newRow": 8740300,
+      "name": "Royal Knight Greaves"
+    },
+    {
+      "slot": 3,
+      "newRow": 8310300,
+      "name": "Royal Remains Greaves"
+    },
+    {
+      "slot": 3,
+      "newRow": 8940300,
+      "name": "Sage Trousers"
+    },
+    {
+      "slot": 3,
+      "newRow": 8790300,
+      "name": "Sanguine Noble Waistcloth"
+    },
+    {
+      "slot": 3,
+      "newRow": 8120300,
+      "name": "Scaled Greaves"
+    },
+    {
+      "slot": 3,
+      "newRow": 10130300,
+      "name": "Shadow Militiaman Greaves"
+    },
+    {
+      "slot": 3,
+      "newRow": 8765300,
+      "name": "Shaman Leggings"
+    },
+    {
+      "slot": 3,
+      "newRow": 9200300,
+      "name": "Snow Witch Skirt"
+    },
+    {
+      "slot": 3,
+      "newRow": 9790300,
+      "name": "Soiled Loincloth"
+    },
+    {
+      "slot": 3,
+      "newRow": 9160300,
+      "name": "Sorcerer Leggings"
+    },
+    {
+      "slot": 3,
+      "newRow": 8170300,
+      "name": "Spellblade's Trousers"
+    },
+    {
+      "slot": 3,
+      "newRow": 9750300,
+      "name": "Thiollier's Trousers"
+    },
+    {
+      "slot": 3,
+      "newRow": 9210300,
+      "name": "Traveler's Boots"
+    },
+    {
+      "slot": 3,
+      "newRow": 8140300,
+      "name": "Traveler's Slops"
+    },
+    {
+      "slot": 3,
+      "newRow": 8420300,
+      "name": "Traveling Maiden Boots"
+    },
+    {
+      "slot": 3,
+      "newRow": 8730300,
+      "name": "Tree Sentinel Greaves"
+    },
+    {
+      "slot": 3,
+      "newRow": 8220300,
+      "name": "Twinned Greaves"
+    },
+    {
+      "slot": 3,
+      "newRow": 8280300,
+      "name": "Vagabond Knight Greaves"
+    },
+    {
+      "slot": 3,
+      "newRow": 9710300,
+      "name": "Verdigris Greaves"
+    },
+    {
+      "slot": 3,
+      "newRow": 8660300,
+      "name": "Veteran's Greaves"
+    },
+    {
+      "slot": 3,
+      "newRow": 8930300,
+      "name": "Vulgar Militia Greaves"
+    },
+    {
+      "slot": 3,
+      "newRow": 8300300,
+      "name": "War Surgeon Trousers"
+    },
+    {
+      "slot": 3,
+      "newRow": 8290300,
+      "name": "Warrior Greaves"
+    },
+    {
+      "slot": 3,
+      "newRow": 8365300,
+      "name": "White Reed Greaves"
+    },
+    {
+      "slot": 3,
+      "newRow": 10110300,
+      "name": "Young Lion's Greaves"
+    },
+    {
+      "slot": 3,
+      "newRow": 9260300,
+      "name": "Zamor Legwraps"
+    }
+  ]
+}

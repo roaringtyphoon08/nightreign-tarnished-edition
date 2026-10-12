@@ -1,0 +1,1188 @@
+{
+  "schemaVersion": 1,
+  "baselineBuild": 227,
+  "files": [
+    {
+      "game": "ER",
+      "source": "menu/04_000_chrmake_top.gfx",
+      "target": "menu/04_000_chrmake_top.gfx",
+      "sha256": "ca97026ab884927b2aaeba99fe0634c460978281243937d207201ef696e9ca8d"
+    },
+    {
+      "game": "ER",
+      "source": "menu/04_010_chrmake_commandlist.gfx",
+      "target": "menu/04_010_chrmake_commandlist.gfx",
+      "sha256": "8d8b910a8ed90754d10b9b607f97ad43c09c97c6a5517f1d06c3e3c28f56cb9b"
+    },
+    {
+      "game": "ER",
+      "source": "menu/04_021_chrmake_textselect_center.gfx",
+      "target": "menu/04_021_chrmake_textselect_center.gfx",
+      "sha256": "6ac7e6d8fe2ad90675a87d20e2aa0f5d479113c3dbc129bb9a82b8dd91643ffc"
+    },
+    {
+      "game": "ER",
+      "source": "menu/04_030_chrmake_colorselect.gfx",
+      "target": "menu/04_030_chrmake_colorselect.gfx",
+      "sha256": "eb6a4f7ac96495f5a074e61bfcc2fbaa23800c43de964f1899e1857d27b64ae9"
+    },
+    {
+      "game": "ER",
+      "source": "menu/04_031_chrmake_coloreditor.gfx",
+      "target": "menu/04_031_chrmake_coloreditor.gfx",
+      "sha256": "aff2268c84f326e11d714a733a82ce0bd45d4f9cb825e34e2afa9f6aa6d4faf1"
+    },
+    {
+      "game": "ER",
+      "source": "menu/04_040_chrmake_multislider.gfx",
+      "target": "menu/04_040_chrmake_multislider.gfx",
+      "sha256": "c9cee88e6357d312cf365e043160d92e9d415eec44bf32d1b80f6add630d994f"
+    },
+    {
+      "game": "ER",
+      "source": "menu/04_050_chrmake_icongrid.gfx",
+      "target": "menu/04_050_chrmake_icongrid.gfx",
+      "sha256": "8e1779474226eb8a8eafd5e10f1b6570f421d460c7b46bc307fb3bfa1261dd68"
+    },
+    {
+      "game": "ER",
+      "source": "menu/04_060_chrmake_childcommandlist.gfx",
+      "target": "menu/04_060_chrmake_childcommandlist.gfx",
+      "sha256": "4eb3756ff644b3d7a26f2f28dfc05038bf0792f96e615c415323f6be88f5eae3"
+    },
+    {
+      "game": "ER",
+      "source": "menu/04_100_chrmake_bg.gfx",
+      "target": "menu/04_100_chrmake_bg.gfx",
+      "sha256": "052c6cee6acda4dff87661e0f9e87b05ce6b031e30759b28f05e7f787bc90eb8"
+    },
+    {
+      "game": "ER",
+      "source": "menu/04_200_chrmake_basechrselect.gfx",
+      "target": "menu/04_200_chrmake_basechrselect.gfx",
+      "sha256": "11e383b4972fd06301ff97a3623608697f94d0071160d54af3fd0ef35d9062ef"
+    },
+    {
+      "game": "ER",
+      "source": "menu/hi/03_chrmake.tpf.dcx",
+      "target": "menu/hi/03_chrmake.tpf.dcx",
+      "sha256": "1f5d397bdfc9c4e7a14adb2fdfacbae44c5db2a8530e0c2a7706ca1026ee2609"
+    },
+    {
+      "game": "ER",
+      "source": "menu/low/03_chrmake.tpf.dcx",
+      "target": "menu/low/03_chrmake.tpf.dcx",
+      "sha256": "1f5d397bdfc9c4e7a14adb2fdfacbae44c5db2a8530e0c2a7706ca1026ee2609"
+    },
+    {
+      "game": "ER",
+      "source": "menu/win/04_030_chrmake_colorselect.gfx",
+      "target": "menu/win/04_030_chrmake_colorselect.gfx",
+      "sha256": "56c40d29f35777dd44cfcb8180d7f4859fb9d4eb3100aed4141b65fd4ee1eade"
+    },
+    {
+      "game": "ER",
+      "source": "parts/fg_a_0100.partsbnd.dcx",
+      "target": "parts/fg_a_0100.partsbnd.dcx",
+      "sha256": "06a5a27a7302ebb70c3e5698f25bcba8b2f5faa33e67685366ca74035a0dd028"
+    },
+    {
+      "game": "ER",
+      "source": "parts/fg_a_0101.partsbnd.dcx",
+      "target": "parts/fg_a_0101.partsbnd.dcx",
+      "sha256": "4925b8b1e60c10a8cc30b6da6ee31f7f5663e803336b25ba791403b17ac81a6e"
+    },
+    {
+      "game": "ER",
+      "source": "parts/fg_a_0102.partsbnd.dcx",
+      "target": "parts/fg_a_0102.partsbnd.dcx",
+      "sha256": "95d5c18734722cfb0e69f2f077ed26464cac1ab5d9b4f4426e4bb92986e0ac3d"
+    },
+    {
+      "game": "ER",
+      "source": "parts/fg_a_0110.partsbnd.dcx",
+      "target": "parts/fg_a_0110.partsbnd.dcx",
+      "sha256": "fe20036792d014ab13371765a803b9c71684a07f513aa8206c92feef98957e75"
+    },
+    {
+      "game": "ER",
+      "source": "parts/fg_a_0111.partsbnd.dcx",
+      "target": "parts/fg_a_0111.partsbnd.dcx",
+      "sha256": "866d2e8deca37e029b78e775c7371b4e209894750bcf58e0228734a1ce92af4f"
+    },
+    {
+      "game": "ER",
+      "source": "parts/fg_a_0112.partsbnd.dcx",
+      "target": "parts/fg_a_0112.partsbnd.dcx",
+      "sha256": "7bf986cb17f18c7bf214879b69f5257ff780c9efc970847779f465a2a1cade7e"
+    },
+    {
+      "game": "ER",
+      "source": "parts/fg_a_0120.partsbnd.dcx",
+      "target": "parts/fg_a_0120.partsbnd.dcx",
+      "sha256": "d82410ea75d355fc8d999c013ec76374693ac2331f824b2740cb0ed132e9af5c"
+    },
+    {
+      "game": "ER",
+      "source": "parts/fg_a_0121.partsbnd.dcx",
+      "target": "parts/fg_a_0121.partsbnd.dcx",
+      "sha256": "151ad5d448cf43f5b485885d2bce5f7e6dd9dd38339b7f3811361fdf7a3a24cb"
+    },
+    {
+      "game": "ER",
+      "source": "parts/fg_a_0122.partsbnd.dcx",
+      "target": "parts/fg_a_0122.partsbnd.dcx",
+      "sha256": "a1b720604c98e5cc510ff358a878bf90b8fdbdf790a4deefa7946759c99e035a"
+    },
+    {
+      "game": "ER",
+      "source": "parts/fg_a_0130.partsbnd.dcx",
+      "target": "parts/fg_a_0130.partsbnd.dcx",
+      "sha256": "b4ebd2408ba6bdf067260baac439096b84e0feb8b17397c5963b0388af681bae"
+    },
+    {
+      "game": "ER",
+      "source": "parts/fg_a_0131.partsbnd.dcx",
+      "target": "parts/fg_a_0131.partsbnd.dcx",
+      "sha256": "25b2d33c8ab42c6191496c57cd2e7db5d568e898159e45a9d044d0cd6176707e"
+    },
+    {
+      "game": "ER",
+      "source": "parts/fg_a_0132.partsbnd.dcx",
+      "target": "parts/fg_a_0132.partsbnd.dcx",
+      "sha256": "5a7e87330c5d26559269ec346865e59ffa35b4775609ccc3745f530a5794d273"
+    },
+    {
+      "game": "ER",
+      "source": "parts/fg_a_0140.partsbnd.dcx",
+      "target": "parts/fg_a_0140.partsbnd.dcx",
+      "sha256": "792cef0e7911f0ad8548e5df6666bc93bec5850fb5bf6e6870a588ea659134bf"
+    },
+    {
+      "game": "ER",
+      "source": "parts/fg_a_0141.partsbnd.dcx",
+      "target": "parts/fg_a_0141.partsbnd.dcx",
+      "sha256": "eb911e62f3945eae745e9c3f19f4de9e50c6a0cffafbe5a36d95bf4d4aa792e6"
+    },
+    {
+      "game": "ER",
+      "source": "parts/fg_a_0142.partsbnd.dcx",
+      "target": "parts/fg_a_0142.partsbnd.dcx",
+      "sha256": "953654ef6597a5c07f4f9db2ce1850584af81e098584a46efacbd5e17301375e"
+    },
+    {
+      "game": "ER",
+      "source": "parts/fg_a_0150.partsbnd.dcx",
+      "target": "parts/fg_a_0150.partsbnd.dcx",
+      "sha256": "22f4fbfc2eafef1507cbe0f0f12064903a589d456eca0e7418695daaff39cb24"
+    },
+    {
+      "game": "ER",
+      "source": "parts/fg_a_0151.partsbnd.dcx",
+      "target": "parts/fg_a_0151.partsbnd.dcx",
+      "sha256": "a8bfef37aa40003e5736e68b6da5419133eef47cbc26e16b7264ef3e81b3ebbe"
+    },
+    {
+      "game": "ER",
+      "source": "parts/fg_a_0152.partsbnd.dcx",
+      "target": "parts/fg_a_0152.partsbnd.dcx",
+      "sha256": "71e93c29323d04aaae11b622dfb904c13259071cc2fcb61bc70a33a72339916a"
+    },
+    {
+      "game": "ER",
+      "source": "parts/fg_a_1500.partsbnd.dcx",
+      "target": "parts/fg_a_1500.partsbnd.dcx",
+      "sha256": "939569694312e8dc4c65e5a0ae40e58daa4954e0c0082813d5e1d42bcba3af04"
+    },
+    {
+      "game": "ER",
+      "source": "parts/fg_a_2000.partsbnd.dcx",
+      "target": "parts/fg_a_2000.partsbnd.dcx",
+      "sha256": "0fc27013bdf8c6362af5dc8ba506139cf28edbeb6ce2a4a78445b26c5cccdb09"
+    },
+    {
+      "game": "ER",
+      "source": "parts/fg_a_2001.partsbnd.dcx",
+      "target": "parts/fg_a_2001.partsbnd.dcx",
+      "sha256": "4d391106e819a2187a84031d3e59d84a1caa66e6cc688b8f7b9a704aa0adfc51"
+    },
+    {
+      "game": "ER",
+      "source": "parts/fg_a_2002.partsbnd.dcx",
+      "target": "parts/fg_a_2002.partsbnd.dcx",
+      "sha256": "99c8887f4f98b5d7ac1f363ca714cc116e54eb342d8c2e3c86aab1f669d64bed"
+    },
+    {
+      "game": "ER",
+      "source": "parts/fg_a_2003.partsbnd.dcx",
+      "target": "parts/fg_a_2003.partsbnd.dcx",
+      "sha256": "ca62e4b918cd12d18d36091c8b3a9f632db4e8a804b9d588c90867316e419c14"
+    },
+    {
+      "game": "ER",
+      "source": "parts/fg_a_2004.partsbnd.dcx",
+      "target": "parts/fg_a_2004.partsbnd.dcx",
+      "sha256": "35f414aa2d0a2aabd290b532019146c3af899e21633b50e447d5a949f5e4db8f"
+    },
+    {
+      "game": "ER",
+      "source": "parts/fg_a_2005.partsbnd.dcx",
+      "target": "parts/fg_a_2005.partsbnd.dcx",
+      "sha256": "7f19f2f6a40d25b2e69cee0837bff707870802dd5fca148794328889e781a53c"
+    },
+    {
+      "game": "ER",
+      "source": "parts/fg_a_2006.partsbnd.dcx",
+      "target": "parts/fg_a_2006.partsbnd.dcx",
+      "sha256": "d47402ee2522adb1fe965ca4ee87041349cd61ab6fe1cb4fb95d885e498aadbc"
+    },
+    {
+      "game": "ER",
+      "source": "parts/fg_a_2007.partsbnd.dcx",
+      "target": "parts/fg_a_2007.partsbnd.dcx",
+      "sha256": "9b79d27495f883031d0a3034c1f3a58be7dfb061c0724b98496d3b97692f680f"
+    },
+    {
+      "game": "ER",
+      "source": "parts/fg_a_2008.partsbnd.dcx",
+      "target": "parts/fg_a_2008.partsbnd.dcx",
+      "sha256": "55a071699d14032b7e3daf7afc8661c321c7b99123dd0b3707aa1d0cf99c6791"
+    },
+    {
+      "game": "ER",
+      "source": "parts/fg_a_2009.partsbnd.dcx",
+      "target": "parts/fg_a_2009.partsbnd.dcx",
+      "sha256": "919b4fff83be7df09c79f4e621d4e71b4c2140a05518d33c8f72436667d8b3fa"
+    },
+    {
+      "game": "ER",
+      "source": "parts/fg_a_2010.partsbnd.dcx",
+      "target": "parts/fg_a_2010.partsbnd.dcx",
+      "sha256": "e49cb51f2148c35d1c88bbc3e817fe2e8b4560024e8d1ed1fdd01948f4f3d907"
+    },
+    {
+      "game": "ER",
+      "source": "parts/fg_a_2011.partsbnd.dcx",
+      "target": "parts/fg_a_2011.partsbnd.dcx",
+      "sha256": "f7447404d909caaf9c1b292de1c80d7959ba846310dc2dd229c87fc83a891c54"
+    },
+    {
+      "game": "ER",
+      "source": "parts/fg_a_2012.partsbnd.dcx",
+      "target": "parts/fg_a_2012.partsbnd.dcx",
+      "sha256": "538165fce007a361c0ad5d52fa367e26dd2849adb7a0b8878c59cd265f3449b7"
+    },
+    {
+      "game": "ER",
+      "source": "parts/fg_a_2013.partsbnd.dcx",
+      "target": "parts/fg_a_2013.partsbnd.dcx",
+      "sha256": "81140965e0a1cb284edcdbb1a84761717761528d08cb710aa829c67abeede2db"
+    },
+    {
+      "game": "ER",
+      "source": "parts/fg_a_2014.partsbnd.dcx",
+      "target": "parts/fg_a_2014.partsbnd.dcx",
+      "sha256": "ed9c3fb994b877cc38e12cad73dd00d63b42be56582e4faba7c784f44154a1ef"
+    },
+    {
+      "game": "ER",
+      "source": "parts/fg_a_2015.partsbnd.dcx",
+      "target": "parts/fg_a_2015.partsbnd.dcx",
+      "sha256": "0e4a8ba78493b50c1159fba069565f269953d2cc97a17664400e8efe2eb53bd3"
+    },
+    {
+      "game": "ER",
+      "source": "parts/fg_a_2016.partsbnd.dcx",
+      "target": "parts/fg_a_2016.partsbnd.dcx",
+      "sha256": "ff34a07b49a2030221f13672e6abdd9988ccf93ffb9c44b0a38e5db17e84abbf"
+    },
+    {
+      "game": "ER",
+      "source": "parts/fg_a_3000.partsbnd.dcx",
+      "target": "parts/fg_a_3000.partsbnd.dcx",
+      "sha256": "0ae443c684ca843ac8c300504a88e1535a7e973287da8814c1732db1f1319ee5"
+    },
+    {
+      "game": "ER",
+      "source": "parts/fg_a_3000_l.partsbnd.dcx",
+      "target": "parts/fg_a_3000_l.partsbnd.dcx",
+      "sha256": "ab47e0835f02248f25b0a05cac7f6fbf3aa3aa2bc3aff985db5cb11ed28b3817"
+    },
+    {
+      "game": "ER",
+      "source": "parts/fg_a_3001.partsbnd.dcx",
+      "target": "parts/fg_a_3001.partsbnd.dcx",
+      "sha256": "a6ea6f70f1bc814179d32ca4b1fe07739d173185a39e40052c56fb9d5841ff16"
+    },
+    {
+      "game": "ER",
+      "source": "parts/fg_a_3001_l.partsbnd.dcx",
+      "target": "parts/fg_a_3001_l.partsbnd.dcx",
+      "sha256": "467f14d8cc0040496a773879f28c0a6ab77e8e1a66f0d4c965625c1ec280675a"
+    },
+    {
+      "game": "ER",
+      "source": "parts/fg_a_3002.partsbnd.dcx",
+      "target": "parts/fg_a_3002.partsbnd.dcx",
+      "sha256": "d031c288f4ce8b4c6493d4ca14d22d1f5b0ce8bdfc81b4d3f0ae97f24d5a5d46"
+    },
+    {
+      "game": "ER",
+      "source": "parts/fg_a_3002_l.partsbnd.dcx",
+      "target": "parts/fg_a_3002_l.partsbnd.dcx",
+      "sha256": "90ad42fe8de00e5d65ff78bb86d0b21a12b876ff9dc8ab6473456a0f2f813e16"
+    },
+    {
+      "game": "ER",
+      "source": "parts/fg_a_3003.partsbnd.dcx",
+      "target": "parts/fg_a_3003.partsbnd.dcx",
+      "sha256": "57668f2eb5b649ea27218c888a29d787b2ec8f3cfec5a02f980a1b49a9911a07"
+    },
+    {
+      "game": "ER",
+      "source": "parts/fg_a_3003_l.partsbnd.dcx",
+      "target": "parts/fg_a_3003_l.partsbnd.dcx",
+      "sha256": "fb1ed34d702fad2aebc9cd1f16fb2a0dc34c907d6a3043e15beb21415ef1713f"
+    },
+    {
+      "game": "ER",
+      "source": "parts/fg_a_3004.partsbnd.dcx",
+      "target": "parts/fg_a_3004.partsbnd.dcx",
+      "sha256": "d5c812189935a0b2cd39b041fed8037f9a6d33c34298de22425ad313441836d0"
+    },
+    {
+      "game": "ER",
+      "source": "parts/fg_a_3004_l.partsbnd.dcx",
+      "target": "parts/fg_a_3004_l.partsbnd.dcx",
+      "sha256": "db74c529fd5751a505a14fad54f3a2914a600b38e0150e88d6f9420b4f6a43ea"
+    },
+    {
+      "game": "ER",
+      "source": "parts/fg_a_3005.partsbnd.dcx",
+      "target": "parts/fg_a_3005.partsbnd.dcx",
+      "sha256": "6465c4776ac883126e698e7880012b1b7c0efa8fbbd0cd88f4b86b41913180e0"
+    },
+    {
+      "game": "ER",
+      "source": "parts/fg_a_3005_l.partsbnd.dcx",
+      "target": "parts/fg_a_3005_l.partsbnd.dcx",
+      "sha256": "433896a1f3a1761a3e607ab66f98a47609beda0bc70e7806c43c6c8fe48d33ad"
+    },
+    {
+      "game": "ER",
+      "source": "parts/fg_a_3006.partsbnd.dcx",
+      "target": "parts/fg_a_3006.partsbnd.dcx",
+      "sha256": "5e0f8d08409b72055c45bcf1f43574ceb4ca006ea238f870c60a011c86d1d157"
+    },
+    {
+      "game": "ER",
+      "source": "parts/fg_a_3006_l.partsbnd.dcx",
+      "target": "parts/fg_a_3006_l.partsbnd.dcx",
+      "sha256": "546974f32fc880f4af4a969f5c5a96ebe066cd1eeb2824bd474c7b9566850855"
+    },
+    {
+      "game": "ER",
+      "source": "parts/fg_a_3007.partsbnd.dcx",
+      "target": "parts/fg_a_3007.partsbnd.dcx",
+      "sha256": "6641c2ea815f889967008f7db2d9e5a0e2ff5fa32efbb97d278b7fa83e55cbc7"
+    },
+    {
+      "game": "ER",
+      "source": "parts/fg_a_3007_l.partsbnd.dcx",
+      "target": "parts/fg_a_3007_l.partsbnd.dcx",
+      "sha256": "029e7a5704a283cfc031036433697fd40bf392d1dca411047038e4a11f727317"
+    },
+    {
+      "game": "ER",
+      "source": "parts/fg_a_3008.partsbnd.dcx",
+      "target": "parts/fg_a_3008.partsbnd.dcx",
+      "sha256": "e5fd547d9c4afe03e274286a1909020d89579261f68bcee66863aabe798158d8"
+    },
+    {
+      "game": "ER",
+      "source": "parts/fg_a_3008_l.partsbnd.dcx",
+      "target": "parts/fg_a_3008_l.partsbnd.dcx",
+      "sha256": "e0c1bd3d0b9092b4bccf930a9be478737fd554825d51bbd7ffbcdf5c0a6ee4cc"
+    },
+    {
+      "game": "ER",
+      "source": "parts/fg_a_3009.partsbnd.dcx",
+      "target": "parts/fg_a_3009.partsbnd.dcx",
+      "sha256": "e632a681e73c22d80fb1cac4bf2f60fbb9f3d3c94fa43b4773a6a0b210d50d0f"
+    },
+    {
+      "game": "ER",
+      "source": "parts/fg_a_3009_l.partsbnd.dcx",
+      "target": "parts/fg_a_3009_l.partsbnd.dcx",
+      "sha256": "5e89349ab34ed2042b3f9548289ab7964485d0820ff17adfa6340a62dc4e6dec"
+    },
+    {
+      "game": "ER",
+      "source": "parts/fg_a_3010.partsbnd.dcx",
+      "target": "parts/fg_a_3010.partsbnd.dcx",
+      "sha256": "2ccf1ddbe9c3d36af85a5d02042b026b3d963f11f1cc48cc803956ad7e22d584"
+    },
+    {
+      "game": "ER",
+      "source": "parts/fg_a_3010_l.partsbnd.dcx",
+      "target": "parts/fg_a_3010_l.partsbnd.dcx",
+      "sha256": "d53695fde629b3266998a288ca8d7391fa045d828e5683d4cdda2c23b93df53a"
+    },
+    {
+      "game": "ER",
+      "source": "parts/fg_a_3011.partsbnd.dcx",
+      "target": "parts/fg_a_3011.partsbnd.dcx",
+      "sha256": "c66640a3a8e468ff10cf86a00b6348682ec37de6969505836b48a1ebba6ed0f8"
+    },
+    {
+      "game": "ER",
+      "source": "parts/fg_a_3011_l.partsbnd.dcx",
+      "target": "parts/fg_a_3011_l.partsbnd.dcx",
+      "sha256": "6aecbd012c0e4ac1c4f97f124daee785db02111eace1199e4afcf48b023ecdd6"
+    },
+    {
+      "game": "ER",
+      "source": "parts/fg_a_5000.partsbnd.dcx",
+      "target": "parts/fg_a_5000.partsbnd.dcx",
+      "sha256": "4cec62e4bac83df04aa94a1b663b29e4657240ea31ecba7c0c0e96a934634e27"
+    },
+    {
+      "game": "ER",
+      "source": "parts/fg_a_5000_l.partsbnd.dcx",
+      "target": "parts/fg_a_5000_l.partsbnd.dcx",
+      "sha256": "0a05f4cea3f33bc18f4fc74569c9f6a649dcbd4ea8b2ebde8501a7a326a6ce5a"
+    },
+    {
+      "game": "ER",
+      "source": "parts/fg_a_5001.partsbnd.dcx",
+      "target": "parts/fg_a_5001.partsbnd.dcx",
+      "sha256": "12b5d24837a9db2785ba66a442765cce9b5cdbc1df5bdc2e9a164f34878e9cc0"
+    },
+    {
+      "game": "ER",
+      "source": "parts/fg_a_5001_l.partsbnd.dcx",
+      "target": "parts/fg_a_5001_l.partsbnd.dcx",
+      "sha256": "c4c90fac116e94a55cb89e0509b49757071cb571c1fd8f06109e2af3da65cfb7"
+    },
+    {
+      "game": "ER",
+      "source": "parts/fg_a_5002.partsbnd.dcx",
+      "target": "parts/fg_a_5002.partsbnd.dcx",
+      "sha256": "93ffa5cdeeb55b703bcb80a0b5d50a038f797b1ca8d16f5c88fafdc32b4373e2"
+    },
+    {
+      "game": "ER",
+      "source": "parts/fg_a_5002_l.partsbnd.dcx",
+      "target": "parts/fg_a_5002_l.partsbnd.dcx",
+      "sha256": "08752aa6763fd9a5669b15d29dc590dffb47caf673e3bcd8104e12eebba3e0b0"
+    },
+    {
+      "game": "ER",
+      "source": "parts/fg_a_5010.partsbnd.dcx",
+      "target": "parts/fg_a_5010.partsbnd.dcx",
+      "sha256": "1e62f1f0ab5bd403c418ee32cb99a897fed7cd416bd9781751a87d2b8dbe2628"
+    },
+    {
+      "game": "ER",
+      "source": "parts/fg_a_5010_l.partsbnd.dcx",
+      "target": "parts/fg_a_5010_l.partsbnd.dcx",
+      "sha256": "afd83d2b9c344ecf116c230e81cc58b57b9c89c4fe103d003ef16a51099520c0"
+    },
+    {
+      "game": "ER",
+      "source": "parts/fg_a_6000.partsbnd.dcx",
+      "target": "parts/fg_a_6000.partsbnd.dcx",
+      "sha256": "a6118852771e650897b6906f2e5c33d0f17ebc693ba1def922d731b8bb730e0b"
+    },
+    {
+      "game": "ER",
+      "source": "parts/fg_a_6000_l.partsbnd.dcx",
+      "target": "parts/fg_a_6000_l.partsbnd.dcx",
+      "sha256": "29027cead43a639be6d1fa4a2bb587f72e033d403a20c70cc5f9fc09dd1828cb"
+    },
+    {
+      "game": "ER",
+      "source": "parts/fg_a_6001.partsbnd.dcx",
+      "target": "parts/fg_a_6001.partsbnd.dcx",
+      "sha256": "c529bd995bb776bf6f458cb407fda495433f584d4a14ba1dd68f54c2d74a4acf"
+    },
+    {
+      "game": "ER",
+      "source": "parts/fg_a_6001_l.partsbnd.dcx",
+      "target": "parts/fg_a_6001_l.partsbnd.dcx",
+      "sha256": "1c540d7f41268236ab85f333950da424533e9d40370da1dfa193dd620431f80c"
+    },
+    {
+      "game": "ER",
+      "source": "parts/fg_a_6002.partsbnd.dcx",
+      "target": "parts/fg_a_6002.partsbnd.dcx",
+      "sha256": "5f2c6f2ae4ad918b88d00e30d0c6945f35a5d5f989b5381f9484e9a0ce7d51a5"
+    },
+    {
+      "game": "ER",
+      "source": "parts/fg_a_6002_l.partsbnd.dcx",
+      "target": "parts/fg_a_6002_l.partsbnd.dcx",
+      "sha256": "a781f2c43a2107f356bfc1be903b97fce88cc0a0bfcb89eb4a974c7a62b663b9"
+    },
+    {
+      "game": "ER",
+      "source": "parts/fg_a_6003.partsbnd.dcx",
+      "target": "parts/fg_a_6003.partsbnd.dcx",
+      "sha256": "0152a7aa39c918e3dd934a8c7f23324480e4223d735082b27aa597d896a5c8e9"
+    },
+    {
+      "game": "ER",
+      "source": "parts/fg_a_6003_l.partsbnd.dcx",
+      "target": "parts/fg_a_6003_l.partsbnd.dcx",
+      "sha256": "1fd384cd77106f1a338b215cd903ed53ef1640f9c32af011f6d6c316bc8c16c2"
+    },
+    {
+      "game": "ER",
+      "source": "parts/fg_a_6004.partsbnd.dcx",
+      "target": "parts/fg_a_6004.partsbnd.dcx",
+      "sha256": "839d73842dee32055a8f2a264d25ba9e59d3f93ffdcb1f407a94d777ce5a80a0"
+    },
+    {
+      "game": "ER",
+      "source": "parts/fg_a_6004_l.partsbnd.dcx",
+      "target": "parts/fg_a_6004_l.partsbnd.dcx",
+      "sha256": "4852958b1039e0376ca85826dfc30e94c08ad1109f3d101e0aac01ce363f09ca"
+    },
+    {
+      "game": "ER",
+      "source": "parts/fg_a_6005.partsbnd.dcx",
+      "target": "parts/fg_a_6005.partsbnd.dcx",
+      "sha256": "95c97115b106a3127b2a5467dcb994fcc63c9e5b70b701bed7d831447d0972ea"
+    },
+    {
+      "game": "ER",
+      "source": "parts/fg_a_6005_l.partsbnd.dcx",
+      "target": "parts/fg_a_6005_l.partsbnd.dcx",
+      "sha256": "a1c6c7d5db95f0d07e9e8938ddeb9d6941321d1eefc45919270aa4a4b5f81ab8"
+    },
+    {
+      "game": "ER",
+      "source": "parts/fg_a_6006.partsbnd.dcx",
+      "target": "parts/fg_a_6006.partsbnd.dcx",
+      "sha256": "edf99d5e5d71ea2bc97ed2c6d0f353bc83dfe13138a780e5f69b2c0b7775b103"
+    },
+    {
+      "game": "ER",
+      "source": "parts/fg_a_6006_l.partsbnd.dcx",
+      "target": "parts/fg_a_6006_l.partsbnd.dcx",
+      "sha256": "02b91c0a545334287bd14cfcf663f78a8f9ac8f480f37a71e0df23bb34c586d0"
+    },
+    {
+      "game": "ER",
+      "source": "parts/fg_a_6007.partsbnd.dcx",
+      "target": "parts/fg_a_6007.partsbnd.dcx",
+      "sha256": "ee28b7c0e88933d831d14cc6fd5f47ffa36fcd3eff85ca6f3208d566385355c2"
+    },
+    {
+      "game": "ER",
+      "source": "parts/fg_a_6007_l.partsbnd.dcx",
+      "target": "parts/fg_a_6007_l.partsbnd.dcx",
+      "sha256": "57a6e61640bd2a8700cce633aacd395ee6e9fba4e4bda5c14e3dbfe83b9d8816"
+    },
+    {
+      "game": "ER",
+      "source": "parts/fg_a_6008.partsbnd.dcx",
+      "target": "parts/fg_a_6008.partsbnd.dcx",
+      "sha256": "d731431910af287b17ba3bd6ce96ddd62f6db4d95e82ee8b7a8acc79cb131128"
+    },
+    {
+      "game": "ER",
+      "source": "parts/fg_a_6008_l.partsbnd.dcx",
+      "target": "parts/fg_a_6008_l.partsbnd.dcx",
+      "sha256": "143c0adb4990074d257cbe7689fe113426fd14433035dd3c4d09895cee015b08"
+    },
+    {
+      "game": "ER",
+      "source": "parts/fg_a_6009.partsbnd.dcx",
+      "target": "parts/fg_a_6009.partsbnd.dcx",
+      "sha256": "4ffc30579f51d5c13d4c415ac3d627c04c9fcc844875f9fa7cd9d0c0fb011c12"
+    },
+    {
+      "game": "ER",
+      "source": "parts/fg_a_6009_l.partsbnd.dcx",
+      "target": "parts/fg_a_6009_l.partsbnd.dcx",
+      "sha256": "4dd1b29d50e4dfe72fe0e899c9667974b8a6fd38c81ba37faada4569fad3b855"
+    },
+    {
+      "game": "ER",
+      "source": "parts/fg_a_6010.partsbnd.dcx",
+      "target": "parts/fg_a_6010.partsbnd.dcx",
+      "sha256": "b0a30e54ac9ef1a143dcd972523d70d6451466daa24c8e5dab0787d944754ab9"
+    },
+    {
+      "game": "ER",
+      "source": "parts/fg_a_6010_l.partsbnd.dcx",
+      "target": "parts/fg_a_6010_l.partsbnd.dcx",
+      "sha256": "a9b834c1fad25d1f7cb95f2b8c571bffa022906041d2db8e5429ee02d6d9127a"
+    },
+    {
+      "game": "ER",
+      "source": "parts/fg_a_6011.partsbnd.dcx",
+      "target": "parts/fg_a_6011.partsbnd.dcx",
+      "sha256": "55a31cd1f5f9c43f1a533cf21b66465cec62651b208b100f6ac46e773e5222eb"
+    },
+    {
+      "game": "ER",
+      "source": "parts/fg_a_6011_l.partsbnd.dcx",
+      "target": "parts/fg_a_6011_l.partsbnd.dcx",
+      "sha256": "813fda2be3e357c66c31acfebdcb151e6f45f6d08683e4353450f7b7fd12231d"
+    },
+    {
+      "game": "ER",
+      "source": "parts/fg_a_6012.partsbnd.dcx",
+      "target": "parts/fg_a_6012.partsbnd.dcx",
+      "sha256": "845321095196d1cb34ea112ae0ad527f30ede77439dc2ee8f9bec79e77cdd5d8"
+    },
+    {
+      "game": "ER",
+      "source": "parts/fg_a_6012_l.partsbnd.dcx",
+      "target": "parts/fg_a_6012_l.partsbnd.dcx",
+      "sha256": "4e21718c80fd3f3fe1428cb3bb9c61231f187e2e12dbb75e6cb76202b3f09a83"
+    },
+    {
+      "game": "ER",
+      "source": "parts/fg_a_6013.partsbnd.dcx",
+      "target": "parts/fg_a_6013.partsbnd.dcx",
+      "sha256": "56ec755d08cda38e4a5c3bdcbbc879ba1dc8201b9a32d02cc53668c2c6b3026b"
+    },
+    {
+      "game": "ER",
+      "source": "parts/fg_a_6013_l.partsbnd.dcx",
+      "target": "parts/fg_a_6013_l.partsbnd.dcx",
+      "sha256": "b5478e4fa351c27533868eb33732079c85793d701a3cdfbac9370b02960fed87"
+    },
+    {
+      "game": "ER",
+      "source": "parts/fg_a_6014.partsbnd.dcx",
+      "target": "parts/fg_a_6014.partsbnd.dcx",
+      "sha256": "f132ba9cdb05d5437abce2302d38b226db80bd4e4574479648d85441081472ab"
+    },
+    {
+      "game": "ER",
+      "source": "parts/fg_a_6014_l.partsbnd.dcx",
+      "target": "parts/fg_a_6014_l.partsbnd.dcx",
+      "sha256": "f2f8fbea74e921a901f143f1633ab2394fc3a4c499eb18bb2cdf49aa58ff8667"
+    },
+    {
+      "game": "ER",
+      "source": "parts/fg_a_6015.partsbnd.dcx",
+      "target": "parts/fg_a_6015.partsbnd.dcx",
+      "sha256": "f97bd30d6be5a2e5a65d5133d98311599f4bf5ebb7a4d2977f84fc4a541b05f2"
+    },
+    {
+      "game": "ER",
+      "source": "parts/fg_a_6015_l.partsbnd.dcx",
+      "target": "parts/fg_a_6015_l.partsbnd.dcx",
+      "sha256": "9fdf5e9f2adc013d689a24cde975b13408977649e4cbebe58b6a4d9eebaaa22c"
+    },
+    {
+      "game": "ER",
+      "source": "parts/fg_a_6016.partsbnd.dcx",
+      "target": "parts/fg_a_6016.partsbnd.dcx",
+      "sha256": "9f6bd4ce0689f9deeb17d6177910ea97180e27371ce189d3e160c24534b14594"
+    },
+    {
+      "game": "ER",
+      "source": "parts/fg_a_6016_l.partsbnd.dcx",
+      "target": "parts/fg_a_6016_l.partsbnd.dcx",
+      "sha256": "44c075a7cfa50406ff624d209b4fd691ad231b2683663fb778c663f612c1ad8c"
+    },
+    {
+      "game": "ER",
+      "source": "parts/fg_a_6017.partsbnd.dcx",
+      "target": "parts/fg_a_6017.partsbnd.dcx",
+      "sha256": "1c49c5640b2a4f8d7e9d34555f0a9f0a93fd11e657caad44c54792c61b3d7a53"
+    },
+    {
+      "game": "ER",
+      "source": "parts/fg_a_6017_l.partsbnd.dcx",
+      "target": "parts/fg_a_6017_l.partsbnd.dcx",
+      "sha256": "ae3deefda277db18ebcb1260e85dd9bc8110d6befa650344ab4df4922534905d"
+    },
+    {
+      "game": "ER",
+      "source": "parts/fg_a_6018.partsbnd.dcx",
+      "target": "parts/fg_a_6018.partsbnd.dcx",
+      "sha256": "fe8ed880182d497ff62103b8e2011cf91a1de0c7e97231e1bf865a7299b4c855"
+    },
+    {
+      "game": "ER",
+      "source": "parts/fg_a_6018_l.partsbnd.dcx",
+      "target": "parts/fg_a_6018_l.partsbnd.dcx",
+      "sha256": "575c62c670995b397df54d2e4dde6f5c1dffc171c220c03637cc6a68c37b899f"
+    },
+    {
+      "game": "ER",
+      "source": "parts/fg_a_6020.partsbnd.dcx",
+      "target": "parts/fg_a_6020.partsbnd.dcx",
+      "sha256": "2c35aa07b78d3a5436cbc00aa2ff9b343a0527be68b88cdb5bfa18a565ae3132"
+    },
+    {
+      "game": "ER",
+      "source": "parts/fg_a_6020_l.partsbnd.dcx",
+      "target": "parts/fg_a_6020_l.partsbnd.dcx",
+      "sha256": "239bccdd2abf5d84a4680f5a1771c44b45d326d063b21c59c1016d24bff3776b"
+    },
+    {
+      "game": "ER",
+      "source": "parts/fg_a_6021.partsbnd.dcx",
+      "target": "parts/fg_a_6021.partsbnd.dcx",
+      "sha256": "5908a6a0a885669718829424fe20f0fe88e4b491906117d4beda5ee3a76331d7"
+    },
+    {
+      "game": "ER",
+      "source": "parts/fg_a_6021_l.partsbnd.dcx",
+      "target": "parts/fg_a_6021_l.partsbnd.dcx",
+      "sha256": "084402beb67131203215087ee7326132a4c5cfd41ea2210baaae055a1fcaa1bf"
+    },
+    {
+      "game": "ER",
+      "source": "parts/fg_a_6022.partsbnd.dcx",
+      "target": "parts/fg_a_6022.partsbnd.dcx",
+      "sha256": "7867632605efd397e252d35f15db7cbba2d4d6d36a2dd785f2eba318c5012416"
+    },
+    {
+      "game": "ER",
+      "source": "parts/fg_a_6022_l.partsbnd.dcx",
+      "target": "parts/fg_a_6022_l.partsbnd.dcx",
+      "sha256": "21a10412c7c020569eb1e1d02ff0bf653e3cc59b53e0a40c4889c7729fb3b8fd"
+    },
+    {
+      "game": "ER",
+      "source": "parts/fg_a_6023.partsbnd.dcx",
+      "target": "parts/fg_a_6023.partsbnd.dcx",
+      "sha256": "cf4074a5927e593c64a5ff8b4cf16a46d4adddd733d74dc21e66db7177508f3b"
+    },
+    {
+      "game": "ER",
+      "source": "parts/fg_a_6023_l.partsbnd.dcx",
+      "target": "parts/fg_a_6023_l.partsbnd.dcx",
+      "sha256": "b39808a1a8fea84c45820d1e021e309dbf11253f557133e34991d0ac3a3b7bca"
+    },
+    {
+      "game": "ER",
+      "source": "parts/fg_a_6024.partsbnd.dcx",
+      "target": "parts/fg_a_6024.partsbnd.dcx",
+      "sha256": "3efd974565cff0b2d55490a930b4087031a692ad4920cd908e0fa8331f81420f"
+    },
+    {
+      "game": "ER",
+      "source": "parts/fg_a_6024_l.partsbnd.dcx",
+      "target": "parts/fg_a_6024_l.partsbnd.dcx",
+      "sha256": "35ba007cb9d0de652216f4b46dc400bffc1115d25a7d653427f7b70fc1ba7fdd"
+    },
+    {
+      "game": "ER",
+      "source": "parts/fg_a_6025.partsbnd.dcx",
+      "target": "parts/fg_a_6025.partsbnd.dcx",
+      "sha256": "363e257b58dda814697b02d6606d6bb28d6ba09d9f7d9b9c96ff048fe7d33c51"
+    },
+    {
+      "game": "ER",
+      "source": "parts/fg_a_6025_l.partsbnd.dcx",
+      "target": "parts/fg_a_6025_l.partsbnd.dcx",
+      "sha256": "1871092a7346db3a1543c8f480c610a01386241f09818110bd4f3bbf993a543e"
+    },
+    {
+      "game": "ER",
+      "source": "parts/fg_a_6026.partsbnd.dcx",
+      "target": "parts/fg_a_6026.partsbnd.dcx",
+      "sha256": "b1cd24cb820bc42b7d52c79948bf38e76bd584cd936476ecf4f3f3eedf84d329"
+    },
+    {
+      "game": "ER",
+      "source": "parts/fg_a_6026_l.partsbnd.dcx",
+      "target": "parts/fg_a_6026_l.partsbnd.dcx",
+      "sha256": "f8c89e793f6b6f98edf8927231e2508bdd20d6b92ed9442fe2fb59578600a6ea"
+    },
+    {
+      "game": "ER",
+      "source": "parts/fg_a_6027.partsbnd.dcx",
+      "target": "parts/fg_a_6027.partsbnd.dcx",
+      "sha256": "4eca7582a1a99e42816ce630c1baf7c24bb1788e68beee60ac8fa136b43e3ea4"
+    },
+    {
+      "game": "ER",
+      "source": "parts/fg_a_6027_l.partsbnd.dcx",
+      "target": "parts/fg_a_6027_l.partsbnd.dcx",
+      "sha256": "c2ea325445a834231e916085dbe1a64580311635241faf74f86c9a9d4b0642ef"
+    },
+    {
+      "game": "ER",
+      "source": "parts/fg_a_6028.partsbnd.dcx",
+      "target": "parts/fg_a_6028.partsbnd.dcx",
+      "sha256": "6ba8a5d15dd4e358f23ec9eda40b8c26530baa6a091b6215d5b489b2993c67d4"
+    },
+    {
+      "game": "ER",
+      "source": "parts/fg_a_6028_l.partsbnd.dcx",
+      "target": "parts/fg_a_6028_l.partsbnd.dcx",
+      "sha256": "cc636f058e6bd087b9b26214c4815faf83aad0c7ff5d610235533be1b196f854"
+    },
+    {
+      "game": "ER",
+      "source": "parts/fg_a_6029.partsbnd.dcx",
+      "target": "parts/fg_a_6029.partsbnd.dcx",
+      "sha256": "538ef059821362fe3f99604053c231b23ad4ecfc7daaaab13408fa334e789dfe"
+    },
+    {
+      "game": "ER",
+      "source": "parts/fg_a_6029_l.partsbnd.dcx",
+      "target": "parts/fg_a_6029_l.partsbnd.dcx",
+      "sha256": "976154849c3c87e8c033355b04e594d2b76c693a41dd9f36a66d58c34aa7c30b"
+    },
+    {
+      "game": "ER",
+      "source": "parts/fg_a_6030.partsbnd.dcx",
+      "target": "parts/fg_a_6030.partsbnd.dcx",
+      "sha256": "bae7777b4df6e5eac5f1afd04073a1cf016dd79aa4bba811500acc667d70436d"
+    },
+    {
+      "game": "ER",
+      "source": "parts/fg_a_6030_l.partsbnd.dcx",
+      "target": "parts/fg_a_6030_l.partsbnd.dcx",
+      "sha256": "f684321191b8c3e39ec6621cb51cc2b01a7ed7a3b3ea1e38bf65edd6dac0849d"
+    },
+    {
+      "game": "ER",
+      "source": "parts/fg_a_6031.partsbnd.dcx",
+      "target": "parts/fg_a_6031.partsbnd.dcx",
+      "sha256": "f5e6e3ee268fab844f677a891ee65d6a465301bb0a955006d974e3b50e2be15b"
+    },
+    {
+      "game": "ER",
+      "source": "parts/fg_a_6031_l.partsbnd.dcx",
+      "target": "parts/fg_a_6031_l.partsbnd.dcx",
+      "sha256": "a1fca15d7a09e99e8c0ecb452d302be26561ac39292e493e399d307765aeb4e0"
+    },
+    {
+      "game": "ER",
+      "source": "parts/fg_a_6032.partsbnd.dcx",
+      "target": "parts/fg_a_6032.partsbnd.dcx",
+      "sha256": "0d31106b272bc9f62b3a2be66e16dabce287800ecb22c09e5d598ce4a0b15e76"
+    },
+    {
+      "game": "ER",
+      "source": "parts/fg_a_6032_l.partsbnd.dcx",
+      "target": "parts/fg_a_6032_l.partsbnd.dcx",
+      "sha256": "ade845a24ad23e1ea6f3223967b15eb6bafd338e55150aa6a66f9b3f834cd115"
+    },
+    {
+      "game": "ER",
+      "source": "parts/fg_a_6033.partsbnd.dcx",
+      "target": "parts/fg_a_6033.partsbnd.dcx",
+      "sha256": "f01bf9480c7aca30045139b7f564b23eb6f3fb4ab7d147b89a43c7bc4eec5a83"
+    },
+    {
+      "game": "ER",
+      "source": "parts/fg_a_6033_l.partsbnd.dcx",
+      "target": "parts/fg_a_6033_l.partsbnd.dcx",
+      "sha256": "dc187ef4d95513fb650d6a7487e65b3a550c6a850e94ab0ca2acc8b08eb96b9c"
+    },
+    {
+      "game": "ER",
+      "source": "parts/fg_a_6034.partsbnd.dcx",
+      "target": "parts/fg_a_6034.partsbnd.dcx",
+      "sha256": "e9281490f013966462457896d9c1052464cd7ba35d442545d60c2465377e646d"
+    },
+    {
+      "game": "ER",
+      "source": "parts/fg_a_6034_l.partsbnd.dcx",
+      "target": "parts/fg_a_6034_l.partsbnd.dcx",
+      "sha256": "0b7602e849defcf8db9a3dc2ea4e3c692c2974c49b327501318869b45ca810e9"
+    },
+    {
+      "game": "ER",
+      "source": "parts/fg_a_6035.partsbnd.dcx",
+      "target": "parts/fg_a_6035.partsbnd.dcx",
+      "sha256": "36de63fe18e1d8ef26f786b29f74088a82fb78f4b185d1b74377113df3dc7dcb"
+    },
+    {
+      "game": "ER",
+      "source": "parts/fg_a_6035_l.partsbnd.dcx",
+      "target": "parts/fg_a_6035_l.partsbnd.dcx",
+      "sha256": "4e96c33005cd6ffbc3c252c0a6891f5fb9438368f8fe3dbde92b47126ba5d962"
+    },
+    {
+      "game": "ER",
+      "source": "parts/fg_a_6036.partsbnd.dcx",
+      "target": "parts/fg_a_6036.partsbnd.dcx",
+      "sha256": "2909b9e78dd3f9c38b7598f3d960cd003fdce1aefa64a6e22639c85a917e11c3"
+    },
+    {
+      "game": "ER",
+      "source": "parts/fg_a_6036_l.partsbnd.dcx",
+      "target": "parts/fg_a_6036_l.partsbnd.dcx",
+      "sha256": "b4c02e897fb67a18e46977a32b6fc2b182a90931d6d3cb2b6a0f361454e89749"
+    },
+    {
+      "game": "ER",
+      "source": "parts/fg_a_6037.partsbnd.dcx",
+      "target": "parts/fg_a_6037.partsbnd.dcx",
+      "sha256": "39c2735dd126fc5c838bc8c13a23fa219ebe0951b12f475503743c98973e48e8"
+    },
+    {
+      "game": "ER",
+      "source": "parts/fg_a_6037_l.partsbnd.dcx",
+      "target": "parts/fg_a_6037_l.partsbnd.dcx",
+      "sha256": "afc35431350a3cc80218c7937616960d00da758567a7b795c9a1c7f549456c03"
+    },
+    {
+      "game": "ER",
+      "source": "parts/fg_a_6038.partsbnd.dcx",
+      "target": "parts/fg_a_6038.partsbnd.dcx",
+      "sha256": "a9fff6a8ed0ef583d308bea6282478c560516be87c07af8528aa66fb16f231c8"
+    },
+    {
+      "game": "ER",
+      "source": "parts/fg_a_6038_l.partsbnd.dcx",
+      "target": "parts/fg_a_6038_l.partsbnd.dcx",
+      "sha256": "379f526c17c89a6e9be6e79ad56405cc8f16c89b91a6215ffdfbcd83e6d09dcf"
+    },
+    {
+      "game": "ER",
+      "source": "parts/fg_a_7000.partsbnd.dcx",
+      "target": "parts/fg_a_7000.partsbnd.dcx",
+      "sha256": "6085e5674c65b4a09f72922ca319afa6756665b08d8ce4fbf627f389ca6f2a78"
+    },
+    {
+      "game": "ER",
+      "source": "parts/fg_a_7001.partsbnd.dcx",
+      "target": "parts/fg_a_7001.partsbnd.dcx",
+      "sha256": "3b79f2d4cca550df828c4dae42169e401cf2b7b0191adb88984cb4a5d40db5a8"
+    },
+    {
+      "game": "ER",
+      "source": "parts/fg_a_7002.partsbnd.dcx",
+      "target": "parts/fg_a_7002.partsbnd.dcx",
+      "sha256": "89df6adf168b96aba5bbd4c8b780a245b142d5b9a30c62ac37c40d3a0dc9795f"
+    },
+    {
+      "game": "ER",
+      "source": "parts/fg_a_7003.partsbnd.dcx",
+      "target": "parts/fg_a_7003.partsbnd.dcx",
+      "sha256": "77bc8bf78e5ecb35aa44438ebd4473745fc91d3d8b8473b5cdbc13eff82ace57"
+    },
+    {
+      "game": "ER",
+      "source": "parts/hr_a_0000.partsbnd.dcx",
+      "target": "parts/hr_a_0000.partsbnd.dcx",
+      "sha256": "fdc6e3558dd76c5d7529e7e2706fb7f9deea282126ab7a24be3f789763b49558"
+    },
+    {
+      "game": "ER",
+      "source": "parts/hr_a_0001.partsbnd.dcx",
+      "target": "parts/hr_a_0001.partsbnd.dcx",
+      "sha256": "07a92930228da6c59a313b48e5e56343fd08881f706768fd799b9a0540d07634"
+    },
+    {
+      "game": "ER",
+      "source": "parts/hr_a_0002.partsbnd.dcx",
+      "target": "parts/hr_a_0002.partsbnd.dcx",
+      "sha256": "95243a5114f467f95421699c9e0c22a2af75effe2fa87aae383250922060a8ee"
+    },
+    {
+      "game": "ER",
+      "source": "parts/hr_a_0003.partsbnd.dcx",
+      "target": "parts/hr_a_0003.partsbnd.dcx",
+      "sha256": "7a8a9d67400088e27612007379aa5c4ca61bcc8c4b9759b471f939d0a5c1f6fa"
+    },
+    {
+      "game": "ER",
+      "source": "parts/hr_a_0004.partsbnd.dcx",
+      "target": "parts/hr_a_0004.partsbnd.dcx",
+      "sha256": "5c3dfe945438232732c865acd8c5f107bd687d8245fe84b2d0a54a79264197ba"
+    },
+    {
+      "game": "ER",
+      "source": "parts/hr_a_0005.partsbnd.dcx",
+      "target": "parts/hr_a_0005.partsbnd.dcx",
+      "sha256": "68572be595f5f562979e0915557874344448235a28d8cc43bd02bad36487dba1"
+    },
+    {
+      "game": "ER",
+      "source": "parts/hr_a_0006.partsbnd.dcx",
+      "target": "parts/hr_a_0006.partsbnd.dcx",
+      "sha256": "3beae7e25273e7c9ef9466cd7b46758377bb23ba0cc81bc84f26aa840bc9695e"
+    },
+    {
+      "game": "ER",
+      "source": "parts/hr_a_0007.partsbnd.dcx",
+      "target": "parts/hr_a_0007.partsbnd.dcx",
+      "sha256": "191d376a82ede32614ddfbf0a7119847d298b8bda8fb54d05857446a332a15fc"
+    },
+    {
+      "game": "ER",
+      "source": "parts/hr_a_0008.partsbnd.dcx",
+      "target": "parts/hr_a_0008.partsbnd.dcx",
+      "sha256": "02346aa82691c9de37c0fa4a93410648a7303299f9085fa307ddfebcaffc350c"
+    },
+    {
+      "game": "ER",
+      "source": "parts/hr_a_0009.partsbnd.dcx",
+      "target": "parts/hr_a_0009.partsbnd.dcx",
+      "sha256": "df46af42f2d2d77db4fb5357b0c16aa2eb62172edc1c4fbb357b3f360eb23cc3"
+    },
+    {
+      "game": "ER",
+      "source": "parts/hr_a_0010.partsbnd.dcx",
+      "target": "parts/hr_a_0010.partsbnd.dcx",
+      "sha256": "442e0d59f1f366101bb6fff0e6af4f8145391336a6e775478453b80238a26b9c"
+    },
+    {
+      "game": "ER",
+      "source": "parts/hr_a_0100.partsbnd.dcx",
+      "target": "parts/hr_a_0100.partsbnd.dcx",
+      "sha256": "a08c732e110fb2a96db28ca80490d900cf4429b96cacd951490f9f40d5d8a16a"
+    },
+    {
+      "game": "ER",
+      "source": "parts/hr_a_0101.partsbnd.dcx",
+      "target": "parts/hr_a_0101.partsbnd.dcx",
+      "sha256": "ce3ebff1726e2c4af37a52c9047b6141184f9a24d33cd4f3767ef46ff584e2cd"
+    },
+    {
+      "game": "ER",
+      "source": "parts/hr_a_0102.partsbnd.dcx",
+      "target": "parts/hr_a_0102.partsbnd.dcx",
+      "sha256": "4fc9b02a8808a00b35b874d568f7e684a9caebb03db688be1514951847594650"
+    },
+    {
+      "game": "ER",
+      "source": "parts/hr_a_0103.partsbnd.dcx",
+      "target": "parts/hr_a_0103.partsbnd.dcx",
+      "sha256": "25c99c00262ea6bef04fe4b681282630121999c5fe60c0bdfeb62a6eb5cdc589"
+    },
+    {
+      "game": "ER",
+      "source": "parts/hr_a_0104.partsbnd.dcx",
+      "target": "parts/hr_a_0104.partsbnd.dcx",
+      "sha256": "bc99eb2bb04d47c008151157557603dda4e4cbca4c1f5fbc35a7c78fa6a5cd40"
+    },
+    {
+      "game": "ER",
+      "source": "parts/hr_a_0105.partsbnd.dcx",
+      "target": "parts/hr_a_0105.partsbnd.dcx",
+      "sha256": "f61ec4f84676b426837f59eee26eee0326ce65f787fb69351aab2cd5bc3bae07"
+    },
+    {
+      "game": "ER",
+      "source": "parts/hr_a_0106.partsbnd.dcx",
+      "target": "parts/hr_a_0106.partsbnd.dcx",
+      "sha256": "433f45df68c24bbbedf83456929b9c0f70971d436a47e546d8edbcf482c26612"
+    },
+    {
+      "game": "ER",
+      "source": "parts/hr_a_0107.partsbnd.dcx",
+      "target": "parts/hr_a_0107.partsbnd.dcx",
+      "sha256": "2e007997aaf46408002398f88c9fdc26a7f417197fa7f7fd49e344e4a66a95b6"
+    },
+    {
+      "game": "ER",
+      "source": "parts/hr_a_0108.partsbnd.dcx",
+      "target": "parts/hr_a_0108.partsbnd.dcx",
+      "sha256": "8f6c3fc00f055e9bb83929b80e4306f62486ad39bf8889540235454337950f3b"
+    },
+    {
+      "game": "ER",
+      "source": "parts/hr_a_0109.partsbnd.dcx",
+      "target": "parts/hr_a_0109.partsbnd.dcx",
+      "sha256": "cfd85121e6d83888f0ac7084c5b019bcd6c3c4f23538100a5aac04721b486d64"
+    },
+    {
+      "game": "ER",
+      "source": "parts/hr_a_0110.partsbnd.dcx",
+      "target": "parts/hr_a_0110.partsbnd.dcx",
+      "sha256": "eab53363ecc5564c61489e6986c5ca0fec46a3b0e1d87a575c7fd28be495b188"
+    },
+    {
+      "game": "ER",
+      "source": "parts/hr_a_0111.partsbnd.dcx",
+      "target": "parts/hr_a_0111.partsbnd.dcx",
+      "sha256": "f790620f873ba78728b05f9601c2030cab88d025986df3e38f30588fee699b2d"
+    },
+    {
+      "game": "ER",
+      "source": "parts/hr_a_0112.partsbnd.dcx",
+      "target": "parts/hr_a_0112.partsbnd.dcx",
+      "sha256": "58ebbbc258ee3e3b9bba64d39d56d146a37275b8621b1a9e78844e11e1e50351"
+    },
+    {
+      "game": "ER",
+      "source": "parts/hr_a_0114.partsbnd.dcx",
+      "target": "parts/hr_a_0114.partsbnd.dcx",
+      "sha256": "798aa46265919b2ac1e2c4637b1ede248dd2360b7ada3d3e4943c64940c10f8b"
+    },
+    {
+      "game": "ER",
+      "source": "parts/hr_a_0115.partsbnd.dcx",
+      "target": "parts/hr_a_0115.partsbnd.dcx",
+      "sha256": "5e919e3ef41a5fa1ebbab8b41d682d43a4dbf64a8c51404f096c91caa3ba4ad0"
+    },
+    {
+      "game": "ER",
+      "source": "parts/hr_a_0116.partsbnd.dcx",
+      "target": "parts/hr_a_0116.partsbnd.dcx",
+      "sha256": "fa96e436c0d957058be03c17b9f551dc8edb6825d230a6b8d8b7b5607aac723f"
+    },
+    {
+      "game": "ER",
+      "source": "parts/hr_a_0117.partsbnd.dcx",
+      "target": "parts/hr_a_0117.partsbnd.dcx",
+      "sha256": "80034105511beedb7ba096be495e3d225bb403c656e6aba6adf832663a37ce7c"
+    },
+    {
+      "game": "ER",
+      "source": "parts/hr_a_0118.partsbnd.dcx",
+      "target": "parts/hr_a_0118.partsbnd.dcx",
+      "sha256": "710ecb3b6f929e4b2dc553cc978af1a11e7a8fd75ea20fd3f4670586aa99a724"
+    },
+    {
+      "game": "ER",
+      "source": "parts/hr_a_0119.partsbnd.dcx",
+      "target": "parts/hr_a_0119.partsbnd.dcx",
+      "sha256": "44234f9a345dc07f583c52ed30d3524722edd8f1e9f9eb4928e21c1f61b63abe"
+    },
+    {
+      "game": "ER",
+      "source": "parts/hr_a_0120.partsbnd.dcx",
+      "target": "parts/hr_a_0120.partsbnd.dcx",
+      "sha256": "09d465ca3a67043aa6020e5d7ddbb87068d419e99906d98ca5c5529869f036b2"
+    },
+    {
+      "game": "ER",
+      "source": "parts/hr_a_0121.partsbnd.dcx",
+      "target": "parts/hr_a_0121.partsbnd.dcx",
+      "sha256": "0d1de3b87503f81055feb55ba9ca5ba0aef9cbaa574ba91a1025bf2361f067d5"
+    },
+    {
+      "game": "ER",
+      "source": "parts/hr_a_0122.partsbnd.dcx",
+      "target": "parts/hr_a_0122.partsbnd.dcx",
+      "sha256": "02784c283d7136d7427f653faa46089a73c10c4e540f2f9adea4230806630e21"
+    },
+    {
+      "game": "ER",
+      "source": "parts/hr_a_0123.partsbnd.dcx",
+      "target": "parts/hr_a_0123.partsbnd.dcx",
+      "sha256": "2aa59f96383d3038e9a6b26f2df92192968b97fb509521516d9578d7721f4eb0"
+    },
+    {
+      "game": "ER",
+      "source": "parts/hr_a_0124.partsbnd.dcx",
+      "target": "parts/hr_a_0124.partsbnd.dcx",
+      "sha256": "f428a10f56492450eef9ddd86234fb8ef108ec57dc80c15a57a8cd077c3ed481"
+    },
+    {
+      "game": "ER",
+      "source": "parts/hr_a_0125.partsbnd.dcx",
+      "target": "parts/hr_a_0125.partsbnd.dcx",
+      "sha256": "9a7a48c61c6e38bccbb46396ad2ac6530c7f685b52851dfed6136a55d79c0473"
+    }
+  ]
+}

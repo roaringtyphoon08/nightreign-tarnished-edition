@@ -1,0 +1,285 @@
+{
+  "schemaVersion": 1,
+  "files": [
+    {
+      "path": "natives/appearance-reference.bin",
+      "size": 360,
+      "sha256": "d077d4d730791992bccfe7919edf7999e2565065577e3ac2b1f8ea6d17a9d6ee"
+    },
+    {
+      "path": "natives/face-runtime-data.bin",
+      "size": 1945936,
+      "sha256": "ff20b014a2295dfa5df5620ebea2c42729ec7e7ffaf454187d2a54a7a7c7c60b"
+    },
+    {
+      "path": "natives/brow-runtime-data.bin",
+      "size": 992648,
+      "sha256": "f70443c8f373e8012d76e2a02609d0f0c02f8124a7d3f29cb1a71fec0047d86d"
+    },
+    {
+      "path": "natives/lash-runtime-data.bin",
+      "size": 2880612,
+      "sha256": "0fc9f0287ae70a736183b4e77638732ca945d744f4e710b7f39cdd511e186df4"
+    },
+    {
+      "path": "natives/faces/fg_a_0100.bin",
+      "size": 1909520,
+      "sha256": "7c2c0a27503a3129bc38f6abccc14187fd5a87bc42f2798eb308a4ab12523779"
+    },
+    {
+      "path": "natives/faces/fg_a_0101.bin",
+      "size": 1909536,
+      "sha256": "d7a32ebdd98f71dd21d02fa2a09d8ca9d2bf2537c702be852c710ba07d5a4cbf"
+    },
+    {
+      "path": "natives/faces/fg_a_0102.bin",
+      "size": 1909552,
+      "sha256": "ad0c742ac38b376681de2940b966c502dd58f9e77a36c70d7bf6e04bc338bc76"
+    },
+    {
+      "path": "natives/faces/fg_a_0110.bin",
+      "size": 1929568,
+      "sha256": "aca5bbca4fa2b561a78d073656d35d435ec2776b02a4d5efb8ec20d4de2b4238"
+    },
+    {
+      "path": "natives/faces/fg_a_0111.bin",
+      "size": 1929376,
+      "sha256": "3f09403fc27ae1a5f211ced01915b745f97dad320cd1ee52b541873a92064f2b"
+    },
+    {
+      "path": "natives/faces/fg_a_0112.bin",
+      "size": 1929376,
+      "sha256": "524a5a3ee3ad91c266015722e399d64613d250f154777d986c53caaf0bcca31d"
+    },
+    {
+      "path": "natives/faces/fg_a_0120.bin",
+      "size": 1939440,
+      "sha256": "d54b9e882a31038cd1eda99d5fa8d26709065665819ee28db2035f351e03b92c"
+    },
+    {
+      "path": "natives/faces/fg_a_0121.bin",
+      "size": 1939424,
+      "sha256": "3fccb7db1a99b389bad5c35bd64593ed953f135cf08489fa82fce64487820db8"
+    },
+    {
+      "path": "natives/faces/fg_a_0122.bin",
+      "size": 1939424,
+      "sha256": "2a9720d3e8f7394b25459d7c8806c81d1d0085a39ed71ac19c4cc08e499010cf"
+    },
+    {
+      "path": "natives/faces/fg_a_0130.bin",
+      "size": 1909552,
+      "sha256": "8335bfe340b43b7b9b5aad0b6a8185deeaa61b24a92d77044ab638f4096ce54f"
+    },
+    {
+      "path": "natives/faces/fg_a_0131.bin",
+      "size": 1939520,
+      "sha256": "31752a7c99d53d539f80aed4984ccd31d14994ec2ead23402c5fb01f6ea1fd35"
+    },
+    {
+      "path": "natives/faces/fg_a_0132.bin",
+      "size": 1909440,
+      "sha256": "357928fee6356552f3aad8a55bd2e2c1cd013110f35a773b5b76409b64c9dbd8"
+    },
+    {
+      "path": "natives/faces/fg_a_0140.bin",
+      "size": 1909440,
+      "sha256": "e146cb3c7028c452c54e125c1e8d9f9d2eb91cfc8c8866f65ae266755f1ba094"
+    },
+    {
+      "path": "natives/faces/fg_a_0141.bin",
+      "size": 1909440,
+      "sha256": "3624946e64f37502551c8fc3d6b074202e4cc50f2bde83a55e722bc31a7cee59"
+    },
+    {
+      "path": "natives/faces/fg_a_0142.bin",
+      "size": 1909456,
+      "sha256": "e4f22231f6c10356f21216967c55d6b30b04296e8ac877dc45a2700fe770b619"
+    },
+    {
+      "path": "natives/faces/fg_a_0150.bin",
+      "size": 1939504,
+      "sha256": "5eb8dd5cc3ea7a1777df9cf1216f9bc0b964392bcbeda2f9b5daa48b2c503055"
+    },
+    {
+      "path": "natives/faces/fg_a_0151.bin",
+      "size": 1939536,
+      "sha256": "c6d0c7e2961b0f42cb467bae04a1b03ce1c8640d58f2b4cd07688f853765eacf"
+    },
+    {
+      "path": "natives/faces/fg_a_0152.bin",
+      "size": 1939536,
+      "sha256": "0469dc2046e9117a3fe9bf3e24412bd26695e44e448d5ee387abc1f708e8e636"
+    },
+    {
+      "path": "natives/styles/fg_a_1500.bin",
+      "size": 1144536,
+      "sha256": "20ccde0fbf830b5dfcbb7dadb6c0cdfbdb84c10c0f36ce65794e8c021518db9b"
+    },
+    {
+      "path": "natives/styles/fg_a_2001.bin",
+      "size": 603064,
+      "sha256": "746b4af5e32e8c5bba350a3168c1967d2c9c37ffefb8930112835584e7719c16"
+    },
+    {
+      "path": "natives/styles/fg_a_2002.bin",
+      "size": 506488,
+      "sha256": "62ab8487a599e52fd29fc2a4a3f1624ca2c15c54ac294e2bf104ddc73beea31c"
+    },
+    {
+      "path": "natives/styles/fg_a_2003.bin",
+      "size": 992648,
+      "sha256": "f70443c8f373e8012d76e2a02609d0f0c02f8124a7d3f29cb1a71fec0047d86d"
+    },
+    {
+      "path": "natives/styles/fg_a_2004.bin",
+      "size": 924312,
+      "sha256": "7a56b2d88e93f299f02a26b95099a8362be7dbe5e392982580ab3fa85f0d0f18"
+    },
+    {
+      "path": "natives/styles/fg_a_2005.bin",
+      "size": 559960,
+      "sha256": "a6bee57943dd6b3d737f9d76dbe79ec7f8063980a6b800137a64134aa03fa14d"
+    },
+    {
+      "path": "natives/styles/fg_a_2006.bin",
+      "size": 1057224,
+      "sha256": "1f8180238bc310ffc12f93019eca2da446808e369f80d12f7829c1312681a23d"
+    },
+    {
+      "path": "natives/styles/fg_a_2007.bin",
+      "size": 1099704,
+      "sha256": "e08b14845ba87c0236697938a698e04829c5bb49ebc706f14bd8ea2b3b182e5c"
+    },
+    {
+      "path": "natives/styles/fg_a_2008.bin",
+      "size": 1078104,
+      "sha256": "14b930ee14ecef3e40c900fda66275a5a2afbac6fa6a32dfa19a413d2f572d74"
+    },
+    {
+      "path": "natives/styles/fg_a_2009.bin",
+      "size": 1007448,
+      "sha256": "0fcfe5ca1ce6183254f1695502e69bf3aeb96a8ea4b2ee0f72988cbd3b4aa520"
+    },
+    {
+      "path": "natives/styles/fg_a_2010.bin",
+      "size": 1513768,
+      "sha256": "1db540fed40528b9d8e09f5e3a994eafabada007a2743c0f8958b8340b575661"
+    },
+    {
+      "path": "natives/styles/fg_a_2011.bin",
+      "size": 597672,
+      "sha256": "90aa6b8a98910c0ccc9797daa74e959e5b8fd699caff96083cfb5acf0bb1ce55"
+    },
+    {
+      "path": "natives/styles/fg_a_2012.bin",
+      "size": 673144,
+      "sha256": "6cf7902a52dca42c31e46dee86c1dd88d179242c84cf0f4861e770e786299e77"
+    },
+    {
+      "path": "natives/styles/fg_a_2013.bin",
+      "size": 807256,
+      "sha256": "a1f0e4dfeff13efa340742c55ba962f14607b9dcf3bd9983e04c8ac0e49d4bc2"
+    },
+    {
+      "path": "natives/styles/fg_a_2014.bin",
+      "size": 1007448,
+      "sha256": "89dd05cdd26a273e892d4b990844b2c0de03a7bec92a41d6e51f1a5882cd78f8"
+    },
+    {
+      "path": "natives/styles/fg_a_2015.bin",
+      "size": 245752,
+      "sha256": "ac85c7e39704d8b9fa6dbcf4e4a60e380797617cf45cbcca130583fc5318eb1b"
+    },
+    {
+      "path": "natives/styles/fg_a_2016.bin",
+      "size": 406872,
+      "sha256": "e36c6d1e99a4b9c7af9f7bba92500e0da9d5f6d3ffe947fc85ebd63e73697727"
+    },
+    {
+      "path": "natives/styles/fg_a_3001.bin",
+      "size": 3865352,
+      "sha256": "d9c30897011c7aa2d20fa01fdd2305420f8a18c23a5fe22082389c12f695e762"
+    },
+    {
+      "path": "natives/styles/fg_a_3002.bin",
+      "size": 8303264,
+      "sha256": "9697326e54dc85143531944e6c9cce46a90369f40e8f0954397ad87f31b72a91"
+    },
+    {
+      "path": "natives/styles/fg_a_3003.bin",
+      "size": 8088632,
+      "sha256": "771c8029112872176639d340cfe09b3f9be832c404c75a4e86b9c92faba53217"
+    },
+    {
+      "path": "natives/styles/fg_a_3004.bin",
+      "size": 4976192,
+      "sha256": "0d2634ce685afd1145fdcbc791a02965ba1e433e28cf46f6f8b9187789109a25"
+    },
+    {
+      "path": "natives/styles/fg_a_3005.bin",
+      "size": 6310016,
+      "sha256": "53d29df2ac30b56e3cb721ef18cb2e71517bbcf1db905cb140c76d95579edf4f"
+    },
+    {
+      "path": "natives/styles/fg_a_3006.bin",
+      "size": 4930412,
+      "sha256": "4268314002ac2a64bef332ee57e02b449b89db992cbe0057563537b11fa82fc0"
+    },
+    {
+      "path": "natives/styles/fg_a_3007.bin",
+      "size": 3760012,
+      "sha256": "816cadfbd898f315f5d2551606ca3563c9dc03e08dd4b0d7b246c2256685f7a9"
+    },
+    {
+      "path": "natives/styles/fg_a_3008.bin",
+      "size": 1842312,
+      "sha256": "7ca38fbbea5641cbb890b6c3712b3fe4d7b5a26b0b67db94a5333680007fd609"
+    },
+    {
+      "path": "natives/styles/fg_a_3009.bin",
+      "size": 7678112,
+      "sha256": "f3fa5733f878ebb544f37127a696840abd7a3bc00181619e6a9757014401de2b"
+    },
+    {
+      "path": "natives/styles/fg_a_3010.bin",
+      "size": 2044200,
+      "sha256": "533a8f6d3df59cb0e1233ba9f3798da0d1bb7511c8d3c5f2b1acda090969ed56"
+    },
+    {
+      "path": "natives/styles/fg_a_3011.bin",
+      "size": 7494912,
+      "sha256": "6364eabfac3ddbc0b5da91fbbd46e7a25d0a5a222ce959f27c0af4c0bbe0df9c"
+    },
+    {
+      "path": "natives/styles/fg_a_5001.bin",
+      "size": 471524,
+      "sha256": "cc3d78a69c112349383d841d5e04381bacaf42775c16298c38f17f0cdff3bd15"
+    },
+    {
+      "path": "natives/styles/fg_a_5002.bin",
+      "size": 471524,
+      "sha256": "10c4f249edc4b7f81e47bbaefa143205f1bf7e9d160d0818559801ea7cd4d3e0"
+    },
+    {
+      "path": "natives/styles/fg_a_5010.bin",
+      "size": 883844,
+      "sha256": "f8031c82d643a90d835001f75b73fca4ae38b30b9c761b71de4893e838c60f1b"
+    },
+    {
+      "path": "natives/styles/fg_a_7001.bin",
+      "size": 2780628,
+      "sha256": "abe1afbaf66662a4a5d180a92835b75903600e26fba81ca571f3d431ae039fde"
+    },
+    {
+      "path": "natives/styles/fg_a_7002.bin",
+      "size": 2880612,
+      "sha256": "0fc9f0287ae70a736183b4e77638732ca945d744f4e710b7f39cdd511e186df4"
+    },
+    {
+      "path": "natives/styles/fg_a_7003.bin",
+      "size": 3149476,
+      "sha256": "b646680c54041101b731accdfeeb94cc4cf8194b464d761bbdcf0ac65b7ff19f"
+    }
+  ]
+}

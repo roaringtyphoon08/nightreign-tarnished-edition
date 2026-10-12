@@ -1,0 +1,132 @@
+{
+  "baselineBuild": 227,
+  "sources": {
+    "eldenRing": [
+      {
+        "size": 87042128,
+        "sha256": "1a3547101327f65d0c76da2f9190ac0aa66871ea42bae2aecc61e11a8b597891",
+        "path": "eldenring.exe"
+      },
+      {
+        "size": 2045728,
+        "sha256": "766521f9508de3a3532df61c45a1c2d93340f1ff7ed8306ab20df761712ca2ab",
+        "path": "regulation.bin"
+      },
+      {
+        "size": 1107200,
+        "sha256": "3d97ac70513ba9fdcf75f9db0fe1fe69b498b3388ccec821b8e539ab2e835998",
+        "path": "Data0.bhd"
+      },
+      {
+        "size": 6157568,
+        "sha256": "403849069a7faad30e2c9bda68ea085dbb8e7d8dae4f7e4a96584feb3b101db1",
+        "path": "Data1.bhd"
+      },
+      {
+        "size": 7225088,
+        "sha256": "91bf7294b31a9006ccc8f2b2ca0247d082dc990c05c5536f0f3f1bcbf35b1f67",
+        "path": "Data2.bhd"
+      },
+      {
+        "size": 378112,
+        "sha256": "4785ac0cfb6c73b3b940eaeb27c542c517e88ab36d93580287e6eacc483a8fa6",
+        "path": "Data3.bhd"
+      },
+      {
+        "size": 1394432,
+        "sha256": "bf77c34aff59ca95e83ec500ba223bddc4dd910604a93a3679d45d23ced88858",
+        "path": "DLC.bhd"
+      }
+    ],
+    "nightreign": [
+      {
+        "size": 118835320,
+        "sha256": "9545e8732919bb6a63904cb73223641b3c4f9a67869be5722612acca413e8b3a",
+        "path": "nightreign.exe"
+      },
+      {
+        "size": 1974720,
+        "sha256": "876a3ca279a4561d0c69f81fe5e510c75c59ab9a8a201694f8cf4a42c91e0268",
+        "path": "regulation.bin"
+      },
+      {
+        "size": 475648,
+        "sha256": "bb295cfc9f6c8adf8d7da261a5fc98095bdf03044ddac9e99d69621496bf2b2c",
+        "path": "data0.bhd"
+      },
+      {
+        "size": 2961152,
+        "sha256": "705c6e70ea356ebf9f70840d5c3d3106d6ac6ca0f77b9528b0117c883db24023",
+        "path": "data1.bhd"
+      },
+      {
+        "size": 1641984,
+        "sha256": "a87ad4ab9409e58d2c87b62ca857cc68925a26f6ab8126bc687376fdf35495a2",
+        "path": "data2.bhd"
+      },
+      {
+        "size": 353536,
+        "sha256": "7e4c1d7313be67912561c4e377c4ab490dca4fbe5d7e27d77862d5892cf909b8",
+        "path": "data3.bhd"
+      },
+      {
+        "size": 51968,
+        "sha256": "3b11d2feb8c8067228a9a76d56e2a29b43dec35bba8cd0de74b7447be09cf4be",
+        "path": "dlc01.bhd"
+      },
+      {
+        "path": "oo2core_9_win64.dll",
+        "size": 643584,
+        "sha256": "01301592c8e51660bfdd8785ed1ad762fd103033c85414c925fc3dd4b8b6e999"
+      }
+    ]
+  },
+  "compatibility": "tested-with-sote",
+  "schemaVersion": 1,
+  "archiveSizes": {
+    "eldenRing": [
+      {
+        "size": 11829420131,
+        "path": "Data0.bdt"
+      },
+      {
+        "size": 13922502080,
+        "path": "Data1.bdt"
+      },
+      {
+        "size": 20656373062,
+        "path": "Data2.bdt"
+      },
+      {
+        "size": 2857866608,
+        "path": "Data3.bdt"
+      },
+      {
+        "size": 15741964105,
+        "path": "DLC.bdt"
+      }
+    ],
+    "nightreign": [
+      {
+        "size": 5541093213,
+        "path": "data0.bdt"
+      },
+      {
+        "size": 5592094255,
+        "path": "data1.bdt"
+      },
+      {
+        "size": 6024581435,
+        "path": "data2.bdt"
+      },
+      {
+        "size": 2858786848,
+        "path": "data3.bdt"
+      },
+      {
+        "size": 882353621,
+        "path": "dlc01.bdt"
+      }
+    ]
+  }
+}

@@ -1,0 +1,5 @@
+stdlib
+.
+
+# Keep the bundled runtime isolated from user-installed packages.
+#import site

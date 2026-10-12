@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "er": {
+    "menu/hi/01_common.tpf.dcx": "055798ad5d526a3394a13d63c8f9e5f9ffde01716cd7b0eb25dfe67528aa4ede",
+    "menu/hi/01_common.sblytbnd.dcx": "322ffac0cde5e52bfc0230809d9e1315b9f7e3dd7b78d80f51365a2cca2d1c2e",
+    "menu/hi/03_chrmake.tpf.dcx": "1f5d397bdfc9c4e7a14adb2fdfacbae44c5db2a8530e0c2a7706ca1026ee2609",
+    "menu/hi/05_dummy.tpf.dcx": "20d17f060999852addb351b36fbc4b4cec176f94fc5adc2cfac6d7a08b0374fd",
+    "menu/low/01_common.tpf.dcx": "7275b50c8a684206fe77dabed209d191f2e082a509a21c933cc62378a58b6724",
+    "menu/low/01_common.sblytbnd.dcx": "ec93261ef4d7a85c35d1080df67d9636d4e3262704ad9970e27d41e64dc87856",
+    "menu/low/03_chrmake.tpf.dcx": "1f5d397bdfc9c4e7a14adb2fdfacbae44c5db2a8530e0c2a7706ca1026ee2609",
+    "menu/low/05_dummy.tpf.dcx": "25e98fdd52eb01e958e0196935969a2c4ab9f44599d029290e7378c49d0a05a8"
+  },
+  "nr": {
+    "menu/01_common_h.tpf.dcx": "d13b2e55f6811c0202dc2681a2a4bc50bae04cc607996b40f57820963c6f18d9",
+    "menu/01_common_h.sblytbnd.dcx": "4754a63d555bfe65760fbf02aa5ff35c4c03eab9d75c83ed5356aa079856bd80",
+    "menu/05_dummy_h.tpf.dcx": "74437ed9b800ffc590a4a65426bbd3dec44b6799571d81e9a018ebd6ef44814d",
+    "menu/01_common_l.tpf.dcx": "cf507b95394867ec72bf340513939e1747aedccc8033094c9d6b3a9c53ed340c",
+    "menu/01_common_l.sblytbnd.dcx": "11ee40232df450e56539f1206f0eebca78f4ede41ca3c26d121871234570ddf0",
+    "menu/05_dummy_l.tpf.dcx": "68e26bd11f1f7f9d9803a70b5219a0f13a734105ec9042eff488030fa3dd4934"
+  },
+  "outputs": {
+    "menu/01_common_h.tpf.dcx": "5fb8dd1dd59701d461dc73b9cbfe8686670d7515d5e6eba0a4e1c7b4c007d8b2",
+    "menu/01_common_h.sblytbnd.dcx": "ddfd8d3e07ab993b8fe09281fb8e9d8df0466f9468eaa42301eb2e05ab3b778f",
+    "menu/05_dummy_h.tpf.dcx": "02043929d1089286e9fe8d599199065d4fefeacc32bd79955130c4866af37bfc",
+    "menu/01_common_l.tpf.dcx": "c91cf0c52ebb560b41a242da48489011df1d26101c428fdf6e18e795d9f1bee1",
+    "menu/01_common_l.sblytbnd.dcx": "b9a9aaeb04772fd4d0d96044540b47742214e0f15980edaa7b53a2355814c188",
+    "menu/05_dummy_l.tpf.dcx": "ddc2b9425955bf4d628f739a499228166add0b032754e5710cd51d0f739e411d"
+  }
+}
