@@ -41,8 +41,11 @@ def pack(sections):
 
 def control_order(exe):
     raw = plain(exe).read_bytes()
-    if sha(raw) != EXE_SHA:
-        raise ValueError('Unsupported Elden Ring executable')
+    contract = json.loads((ROOT/'installer/supported-games.json').read_text())
+    for region in contract['eldenRingExecutableRegions']:
+        offset, size = region['offset'], region['size']
+        if len(raw) < offset + size or sha(raw[offset:offset+size]) != region['sha256']:
+            raise ValueError('Unsupported Elden Ring facial data/layout: ' + region['name'])
     pe = struct.unpack_from('<I', raw, 0x3c)[0]
     count = struct.unpack_from('<H', raw, pe + 6)[0]
     optional = struct.unpack_from('<H', raw, pe + 20)[0]

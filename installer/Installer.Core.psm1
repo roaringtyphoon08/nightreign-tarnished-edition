@@ -82,7 +82,28 @@ function Test-Inventory([string]$Root, $Entries) {
 }
 
 function Test-GameSources($Manifest, [string]$EldenRing, [string]$Nightreign) {
-    Test-Inventory $EldenRing $Manifest.sources.eldenRing
+    # ER supplies data only. Validate its consumed tables/layout, not unrelated code.
+    $exe = Resolve-ChildFile $EldenRing 'eldenring.exe'
+    $contract = Get-Content -LiteralPath (Join-Path $PSScriptRoot 'supported-games.json') -Raw | ConvertFrom-Json
+    $stream = [IO.File]::OpenRead($exe)
+    $hasher = [Security.Cryptography.SHA256]::Create()
+    try {
+        foreach ($region in $contract.eldenRingExecutableRegions) {
+            if ($region.offset -lt 0 -or $region.size -le 0 -or $region.size -gt 65536 -or
+                $stream.Length -lt ($region.offset + $region.size)) { throw 'Unsupported Elden Ring executable layout.' }
+            $null = $stream.Seek($region.offset, [IO.SeekOrigin]::Begin)
+            $buffer = New-Object byte[] $region.size
+            $read = 0
+            while ($read -lt $buffer.Length) {
+                $count = $stream.Read($buffer, $read, $buffer.Length - $read)
+                if ($count -eq 0) { throw 'Truncated Elden Ring facial data.' }
+                $read += $count
+            }
+            $digest = [BitConverter]::ToString($hasher.ComputeHash($buffer)).Replace('-', '').ToLowerInvariant()
+            if ($digest -cne $region.sha256) { throw "Unsupported Elden Ring facial data/layout: $($region.name)" }
+        }
+    } finally { $hasher.Dispose(); $stream.Dispose() }
+    Test-Inventory $EldenRing @($Manifest.sources.eldenRing | Where-Object { $_.path -cne 'eldenring.exe' })
     Test-Inventory $Nightreign $Manifest.sources.nightreign
 }
 
