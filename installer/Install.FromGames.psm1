@@ -1,6 +1,57 @@
 Set-StrictMode -Version Latest
 $ErrorActionPreference='Stop'
 Import-Module (Join-Path $PSScriptRoot 'Installer.Core.psm1') -Force
+function Invoke-ReconstructionProcess {
+    param([string]$Python, [string[]]$Arguments, [string]$LogBase)
+    # Native stderr must bypass PowerShell's error stream (especially PS 5.1 jobs).
+    $stdout = $LogBase + '.stdout.log'
+    $stderr = $LogBase + '.stderr.log'
+    foreach ($path in @($stdout,$stderr)) {
+        $null = Assert-PlainPath $path
+        if (Test-Path -LiteralPath $path) { throw 'Diagnostic log already exists.' }
+    }
+    $quoted = @($Arguments | ForEach-Object {
+        '"' + ([regex]::Replace([regex]::Replace($_, '(\\*)"', '$1$1\"'), '(\\+)$', '$1$1')) + '"'
+    })
+    Write-Output "Reconstruction logs: $stdout and $stderr"
+    try {
+        $info = New-Object Diagnostics.ProcessStartInfo
+        $info.FileName = $Python
+        $info.Arguments = $quoted -join ' '
+        $info.UseShellExecute = $false
+        $info.CreateNoWindow = $true
+        $info.RedirectStandardOutput = $true
+        $info.RedirectStandardError = $true
+        $info.RedirectStandardInput = $true
+        $process = New-Object Diagnostics.Process
+        $process.StartInfo = $info
+        $outFile = [IO.File]::Open($stdout, [IO.FileMode]::CreateNew)
+        try {
+            $errFile = [IO.File]::Open($stderr, [IO.FileMode]::CreateNew)
+            try {
+                $null = $process.Start()
+                $process.StandardInput.Close()
+                $outCopy = $process.StandardOutput.BaseStream.CopyToAsync($outFile)
+                $errCopy = $process.StandardError.BaseStream.CopyToAsync($errFile)
+                $process.WaitForExit()
+                $null = $outCopy.GetAwaiter().GetResult()
+                $null = $errCopy.GetAwaiter().GetResult()
+                $exitCode = $process.ExitCode
+            } finally { $errFile.Dispose() }
+        } finally { $outFile.Dispose(); $process.Dispose() }
+    } catch {
+        throw "Unable to run asset reconstruction: $($_.Exception.Message). Logs: $stdout ; $stderr"
+    }
+    foreach ($path in @($stdout,$stderr)) {
+        if (Test-Path -LiteralPath $path) {
+            # Keep GUI output bounded; the files preserve the complete streams.
+            Get-Content -LiteralPath $path -Tail 100 | ForEach-Object { Write-Output ([string]$_) }
+        }
+    }
+    if ($exitCode -ne 0) {
+        throw "Asset reconstruction failed (exit $exitCode). Full error: $stderr ; output: $stdout"
+    }
+}
 function Complete-GeneratedInstallation {
     param([string]$Stage,[string]$Destination,[string]$Release,[string]$Nightreign)
     $stage=Assert-PlainPath $Stage
@@ -58,8 +109,8 @@ function Install-FromGames {
     if(-not(Test-Path -LiteralPath $python -PathType Leaf)){throw 'Bundled installer runtime is missing.'}
     $stage=Join-Path $parent ('.tarnished-stage-'+[Guid]::NewGuid().ToString('N'))
     Write-Output 'Reconstructing assets from your original games. This can take several minutes.'
-    & $python -B (Join-Path $PSScriptRoot 'reconstruct.py') --elden-ring $EldenRing --nightreign $Nightreign --output $stage --toolchain (Join-Path $release 'toolchain.json')
-    if($LASTEXITCODE){throw "Asset generation stopped. Your games and existing saves are unchanged. Diagnostic staging remains at $stage"}
+    Write-Output "Diagnostic staging: $stage"
+    Invoke-ReconstructionProcess -Python $python -Arguments @('-u','-B',(Join-Path $PSScriptRoot 'reconstruct.py'),'--elden-ring',$EldenRing,'--nightreign',$Nightreign,'--output',$stage,'--toolchain',(Join-Path $release 'toolchain.json')) -LogBase $stage
     Complete-GeneratedInstallation -Stage $stage -Destination $target -Release $release -Nightreign $Nightreign
 }
 Export-ModuleMember -Function Install-FromGames
