@@ -25,28 +25,34 @@ function Invoke-ReconstructionProcess {
         $info.RedirectStandardInput = $true
         $process = New-Object Diagnostics.Process
         $process.StartInfo = $info
-        $outFile = [IO.File]::Open($stdout, [IO.FileMode]::CreateNew)
+        $outFile = [IO.StreamWriter]::new($stdout, $false, [Text.UTF8Encoding]::new($false))
         try {
-            $errFile = [IO.File]::Open($stderr, [IO.FileMode]::CreateNew)
+            $errFile = [IO.StreamWriter]::new($stderr, $false, [Text.UTF8Encoding]::new($false))
             try {
+                $outFile.AutoFlush = $true; $errFile.AutoFlush = $true
                 $null = $process.Start()
                 $process.StandardInput.Close()
-                $outCopy = $process.StandardOutput.BaseStream.CopyToAsync($outFile)
-                $errCopy = $process.StandardError.BaseStream.CopyToAsync($errFile)
+                $outTask = $process.StandardOutput.ReadLineAsync()
+                $errTask = $process.StandardError.ReadLineAsync()
+                while ($null -ne $outTask -or $null -ne $errTask -or -not $process.HasExited) {
+                    if ($null -ne $outTask -and $outTask.IsCompleted) {
+                        $line = $outTask.GetAwaiter().GetResult()
+                        if ($null -eq $line) { $outTask = $null }
+                        else { $outFile.WriteLine($line); Write-Output $line; $outTask = $process.StandardOutput.ReadLineAsync() }
+                    }
+                    if ($null -ne $errTask -and $errTask.IsCompleted) {
+                        $line = $errTask.GetAwaiter().GetResult()
+                        if ($null -eq $line) { $errTask = $null }
+                        else { $errFile.WriteLine($line); Write-Output $line; $errTask = $process.StandardError.ReadLineAsync() }
+                    }
+                    Start-Sleep -Milliseconds 10
+                }
                 $process.WaitForExit()
-                $null = $outCopy.GetAwaiter().GetResult()
-                $null = $errCopy.GetAwaiter().GetResult()
                 $exitCode = $process.ExitCode
             } finally { $errFile.Dispose() }
         } finally { $outFile.Dispose(); $process.Dispose() }
     } catch {
         throw "Unable to run asset reconstruction: $($_.Exception.Message). Logs: $stdout ; $stderr"
-    }
-    foreach ($path in @($stdout,$stderr)) {
-        if (Test-Path -LiteralPath $path) {
-            # Keep GUI output bounded; the files preserve the complete streams.
-            Get-Content -LiteralPath $path -Tail 100 | ForEach-Object { Write-Output ([string]$_) }
-        }
     }
     if ($exitCode -ne 0) {
         throw "Asset reconstruction failed (exit $exitCode). Full error: $stderr ; output: $stdout"
@@ -111,6 +117,7 @@ function Install-FromGames {
     Write-Output 'Reconstructing assets from your original games. This can take several minutes.'
     Write-Output "Diagnostic staging: $stage"
     Invoke-ReconstructionProcess -Python $python -Arguments @('-u','-B',(Join-Path $PSScriptRoot 'reconstruct.py'),'--elden-ring',$EldenRing,'--nightreign',$Nightreign,'--output',$stage,'--toolchain',(Join-Path $release 'toolchain.json')) -LogBase $stage
+    Write-Output 'Final verification and installation...'
     Complete-GeneratedInstallation -Stage $stage -Destination $target -Release $release -Nightreign $Nightreign
 }
 Export-ModuleMember -Function Install-FromGames

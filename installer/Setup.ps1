@@ -40,17 +40,23 @@ foreach($i in 0..2){
     })
     $form.Controls.AddRange(@($caption,$box,$browse));$boxes+=$box
 }
-$output=[Windows.Forms.TextBox]::new();$output.Multiline=$true;$output.ReadOnly=$true;$output.ScrollBars='Vertical';$output.SetBounds(20,300,700,210)
+$output=[Windows.Forms.TextBox]::new();$output.Multiline=$true;$output.ReadOnly=$true;$output.ScrollBars='Vertical';$output.SetBounds(20,300,700,185)
 $output.Text='Select your original game folders and a new mod folder. Setup needs approximately 9 GiB free while generating the installation.'
 $check=[Windows.Forms.Button]::new();$check.Text='Check folders';$check.SetBounds(460,525,125,32)
 $install=[Windows.Forms.Button]::new();$install.Text='Install';$install.SetBounds(595,525,125,32);$install.Enabled=Release-Ready
 $check.Add_Click({$output.Text=(Check-Prerequisites $boxes[0].Text $boxes[1].Text)-join [Environment]::NewLine})
+$status=[Windows.Forms.Label]::new();$status.SetBounds(20,490,700,25);$status.Text='Ready'
+$form.Controls.Add($status)
+$script:started=$null
 $script:job=$null
 $timer=[Windows.Forms.Timer]::new();$timer.Interval=300
 $timer.Add_Tick({
     if($null -eq $script:job){return}
+    $elapsed=[DateTime]::Now-$script:started
+    $status.Text=('Installing - elapsed {0:00}:{1:00}. Large asset batches may take several minutes.' -f [int][Math]::Floor($elapsed.TotalMinutes),$elapsed.Seconds)
     Receive-Job $script:job -ErrorAction Continue 2>&1|ForEach-Object{$output.AppendText([string]$_+[Environment]::NewLine)}
     if($script:job.State -in @('Completed','Failed','Stopped')){
+        $status.Text=if($script:job.State -eq 'Completed'){'Installation complete'}else{'Installation stopped - see output and logs'}
         $timer.Stop();$form.ControlBox=$true;$check.Enabled=$true;$install.Enabled=Release-Ready
         if($script:job.State -ne 'Completed'){$output.AppendText('Installation stopped. Existing installations and saves were preserved.'+[Environment]::NewLine)}
         Remove-Job $script:job;$script:job=$null
@@ -58,6 +64,7 @@ $timer.Add_Tick({
 })
 $install.Add_Click({
     try{
+        $script:started=[DateTime]::Now;$status.Text='Starting installation...'
         $output.Clear();$check.Enabled=$false;$install.Enabled=$false;$form.ControlBox=$false
         $script:job=Start-Job -ArgumentList $PSScriptRoot,$boxes[0].Text,$boxes[1].Text,$boxes[2].Text -ScriptBlock {
             param($scripts,$er,$nr,$destination)

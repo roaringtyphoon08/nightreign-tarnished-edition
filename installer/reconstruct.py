@@ -58,6 +58,11 @@ class Builder:
             for row in supported['archiveSizes'][key]:
                 if child(self.games[game],row['path']).stat().st_size!=row['size']:
                     raise ValueError('Missing or incomplete game archive: '+row['path'])
+        sys.path.insert(0,str(ROOT/'tools'))
+        from build_release_runtime_data import control_order, CONFIG_SHA
+        control_order()  # Refuse damaged installer configuration before any reconstruction.
+        print('Facial configuration SHA256: '+CONFIG_SHA, flush=True)
+        print('Facial processing: bundled face-control-config.json', flush=True)
         self.tools = json.loads(plain(toolchain).read_text(encoding='utf-8-sig'))
         if self.output.exists() or any(self.output.is_relative_to(p) or p.is_relative_to(self.output) for p in self.games.values()):
             raise ValueError('Choose a fresh staging folder separate from the games')
@@ -258,7 +263,7 @@ class Builder:
         self.clean(originals)
         sys.path.insert(0,str(ROOT/'tools'))
         from build_release_runtime_data import build
-        geometry=self.new('geometry');build(morphs,er/'eldenring.exe',geometry)
+        geometry=self.new('geometry');build(morphs,geometry)
         self.publish(geometry,'natives');self.clean(geometry);self.clean(morphs)
         originals=self.extract('NR',['chr/c0000.chrbnd.dcx'])
         self.convert('release-appearance-reference',nr,er/'regulation.bin',self.defs['ER'],originals/'chr/c0000.chrbnd.dcx',prefix='natives')

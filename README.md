@@ -7,7 +7,7 @@ This is an unofficial offline single-player mod. It is not affiliated with FromS
 ## Requirements
 
 - Windows 10/11, 64-bit, and Steam signed into the account you use to play.
-- Your own supported installations of **Elden Ring (executable 2.7.1.0)** and **Nightreign (1.3.3.0)**. Setup checks exact executable and data fingerprints; matching version labels alone are insufficient.
+- Your own compatible **Elden Ring asset files** and supported **Nightreign (1.3.3.0)** installation. Setup does not read or require eldenring.exe. Facial processing configuration is bundled. Required asset fingerprints remain checked; Nightreign executable and data checks are unchanged. Different Elden Ring editions are supported only when their required assets pass these checks.
 - Approximately **9 GiB free** during setup. The installed mod occupies about 7 GiB.
 - Start Nightreign normally once with your Steam account before using the mod.
 
@@ -65,8 +65,3 @@ Developed with assistance from OpenAI Codex. No generated art or audio is includ
 Original mod code is available under the included MIT license. That license does not grant rights to game assets, game libraries, trademarks or third-party components. Do not redistribute the generated installation as the mod download.
 
 For developers, `tools/build-release-native.ps1` builds the native modules with Visual Studio C++ x64 tools. `tools/build-release-managed.ps1` builds the three managed converters with the .NET 10 SDK. Runtime test data is generated locally from supported original games, never supplied as a player capture. `DEPENDENCIES.md` identifies the changes to the bundled format libraries.
-
-
-## Packaging revision 0.1.1
-
-The bundled Python standard library is stored as ordinary files in `support/python/stdlib`, rather than a nested ZIP. Keep that folder intact with the installer. Gameplay and supported game versions are unchanged. Existing 0.1.0 installations do not need reinstalling for this packaging-only revision.

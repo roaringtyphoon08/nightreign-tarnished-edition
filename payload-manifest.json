@@ -6,11 +6,6 @@
   "sources": {
     "eldenRing": [
       {
-        "size": 87042128,
-        "sha256": "1a3547101327f65d0c76da2f9190ac0aa66871ea42bae2aecc61e11a8b597891",
-        "path": "eldenring.exe"
-      },
-      {
         "size": 2045728,
         "sha256": "766521f9508de3a3532df61c45a1c2d93340f1ff7ed8306ab20df761712ca2ab",
         "path": "regulation.bin"

@@ -16,7 +16,7 @@ from chrtool.facegen_input import CoefficientLimits
 from chrtool.facegen_native import prepare_native_data
 from chrtool.release_geometry import selected_maps
 
-EXE_SHA = '1a3547101327f65d0c76da2f9190ac0aa66871ea42bae2aecc61e11a8b597891'
+CONFIG_SHA = 'e1907fedfe1bc7f88da5b9aedcbbf8f43ecfd202dd8a97a2b6dd30e4127a9229'
 sha = lambda b: hashlib.sha256(b).hexdigest()
 flatten = lambda rows: tuple(v for row in rows for v in row)
 
@@ -39,38 +39,25 @@ def pack(sections):
         raise ValueError('Dataset exceeds limit')
     return bytes(result)
 
-def control_order(exe):
-    raw = plain(exe).read_bytes()
-    contract = json.loads((ROOT/'installer/supported-games.json').read_text())
-    for region in contract['eldenRingExecutableRegions']:
-        offset, size = region['offset'], region['size']
-        if len(raw) < offset + size or sha(raw[offset:offset+size]) != region['sha256']:
-            raise ValueError('Unsupported Elden Ring facial data/layout: ' + region['name'])
-    pe = struct.unpack_from('<I', raw, 0x3c)[0]
-    count = struct.unpack_from('<H', raw, pe + 6)[0]
-    optional = struct.unpack_from('<H', raw, pe + 20)[0]
-    sections = pe + 24 + optional
-    def read(rva, fmt):
-        size = struct.calcsize(fmt)
-        for i in range(count):
-            _, start, length, disk = struct.unpack_from('<4I', raw, sections + 40*i + 8)
-            if start <= rva and rva + size <= start + length:
-                return struct.unpack_from(fmt, raw, disk + rva - start)
-        raise ValueError('Control table outside executable sections')
-    table = read(0x3b15ad0, '<87I')
-    indices = (*range(24), *range(31,35), *range(38,87))
-    limits = CoefficientLimits(tuple(read(r,'<f')[0] for r in (0x32a1984,0x32a1994)),
-        tuple(read(r,'<f')[0] for r in (0x32a19e8,0x32a1960)), read(0x32a18e4,'<f')[0],
-        tuple(read(r,'<f')[0] for r in (0x3b40344,0x3b40348)),
-        tuple(read(r,'<f')[0] for r in (0x3b4034c,0x3b40350)))
-    return tuple(table[i] for i in indices), limits, read(0x29d1438,'<f')[0], read(0x32a197c,'<f')[0]
+def control_order():
+    """Use versioned installer configuration without opening a game executable."""
+    raw = plain(ROOT/'data/face-control-config.json').read_bytes()
+    if sha(raw) != CONFIG_SHA:
+        raise ValueError('Installer facial configuration is missing or damaged')
+    config = json.loads(raw)
+    if config['schemaVersion'] != 1:
+        raise ValueError('Unsupported facial configuration schema')
+    values = config['limits']
+    limits = CoefficientLimits(tuple(values['age']), tuple(values['gender']),
+        values['caricature_minimum'], tuple(values['geometry']), tuple(values['texture']))
+    return tuple(config['controlOrder']), limits, *config['asymmetricRange']
 
-def build(inputs, exe, output):
+def build(inputs, output):
     inputs, output = plain(inputs), plain(output)
-    if output.exists() or output.is_relative_to(inputs) or output.is_relative_to(exe.parent):
+    if output.exists() or output.is_relative_to(inputs):
         raise ValueError('Choose fresh output outside sources')
     plan = json.loads((ROOT/'data/release-geometry-227.json').read_text())
-    dispatch, limits, amin, amax = control_order(exe)
+    dispatch, limits, amin, amax = control_order()
     ranges = {r['id']:r['fields'] for r in json.loads(plain(inputs/'ranges.json').read_text())}
     coefficient = prepare_native_data(parse_ctl(plain(inputs/'si.ctl').read_bytes()), ranges[1], ranges[2], amin, amax, limits)
     written = []
@@ -109,5 +96,5 @@ def build(inputs, exe, output):
 
 if __name__=='__main__':
     p=argparse.ArgumentParser(description=__doc__)
-    p.add_argument('--inputs',type=Path,required=True);p.add_argument('--er-exe',type=Path,required=True);p.add_argument('--output',type=Path,required=True)
-    a=p.parse_args();build(a.inputs,a.er_exe,a.output)
+    p.add_argument('--inputs',type=Path,required=True);p.add_argument('--output',type=Path,required=True)
+    a=p.parse_args();build(a.inputs,a.output)
