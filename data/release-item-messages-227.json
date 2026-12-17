@@ -22,7 +22,7 @@
       "game": "ER"
     }
   ],
-  "outputSha256": "dd3f009fb33617c30b558312c0c9d40eff9d02ed04241f1eec2b629c8adbc252",
+  "outputSha256": "9c28cd8aa416af494c29951053cd48f43a43458a37093efc87dd969a8f83a369",
   "changes": [
     {
       "file": 11,
@@ -1211,6 +1211,39 @@
           "source": 0,
           "file": 25,
           "entry": 43080000
+        }
+      ]
+    },
+    {
+      "file": 10,
+      "sha256": "740656a252fe162c897f5f6e870aabf0a8515941dfacfccec9d951d217999e83",
+      "remove": [],
+      "edits": [
+        {
+          "id": 9000100,
+          "text": "Tarnished's White Chalice"
+        }
+      ]
+    },
+    {
+      "file": 20,
+      "sha256": "1d21602495896470dd169fd2eb9534fd1ec27aad95cf88bc291f9c101bfb0e74",
+      "remove": [],
+      "edits": [
+        {
+          "id": 9000100,
+          "text": "A chalice with three white relic slots and three white deep relic slots."
+        }
+      ]
+    },
+    {
+      "file": 24,
+      "sha256": "0889c918ad78ed2fe7c8912f964d7f00e439c1b43531fbccdc5e4e2d7cb5794e",
+      "remove": [],
+      "edits": [
+        {
+          "id": 9000100,
+          "text": "A chalice with three white relic slots and three white deep relic slots."
         }
       ]
     }

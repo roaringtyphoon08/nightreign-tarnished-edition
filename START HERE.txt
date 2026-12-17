@@ -1,0 +1,10 @@
+Tarnished 037 | Source installer test | Offline only
+
+Extract the whole ZIP to a short local folder outside both games.
+Close Nightreign. Keep at least 12 GiB free on the installation drive.
+Run Setup.cmd. Check the two Steam Game folders and choose a fresh destination.
+Click Install. Asset conversion takes time. Keep the window open until Installation complete.
+With Steam running, use Launch.cmd in your installed mod folder to play offline.
+The offline profile uses CHR_TARNISHED.sl2. Existing saves on that profile may load.
+Troubleshooting: save the setup message and the .tarnished-stage logs beside your destination.
+The original games and Shadow of the Erdtree are required. No development workspace is needed.

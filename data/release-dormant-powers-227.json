@@ -1,134 +1,166 @@
 [
- {
-  "id": 7630000,
-  "name": "Daggers"
- },
- {
-  "id": 7630100,
-  "name": "Straight Swords"
- },
- {
-  "id": 7630200,
-  "name": "Greatswords"
- },
- {
-  "id": 7630300,
-  "name": "Colossal Swords"
- },
- {
-  "id": 7630400,
-  "name": "Curved Swords"
- },
- {
-  "id": 7630500,
-  "name": "Curved Greatswords"
- },
- {
-  "id": 7630600,
-  "name": "Katanas"
- },
- {
-  "id": 7630700,
-  "name": "Twinblades"
- },
- {
-  "id": 7630800,
-  "name": "Thrusting Swords"
- },
- {
-  "id": 7630900,
-  "name": "Heavy Thrusting Swords"
- },
- {
-  "id": 7631000,
-  "name": "Axes"
- },
- {
-  "id": 7631100,
-  "name": "Greataxes"
- },
- {
-  "id": 7631200,
-  "name": "Hammer"
- },
- {
-  "id": 7631300,
-  "name": "Great Hammers"
- },
- {
-  "id": 7631400,
-  "name": "Flails"
- },
- {
-  "id": 7631500,
-  "name": "Spears"
- },
- {
-  "id": 7631600,
-  "name": "Great Spears"
- },
- {
-  "id": 7631700,
-  "name": "Halberds"
- },
- {
-  "id": 7631800,
-  "name": "Reapers"
- },
- {
-  "id": 7631900,
-  "name": "Fists"
- },
- {
-  "id": 7632000,
-  "name": "Claws"
- },
- {
-  "id": 7632100,
-  "name": "Whips"
- },
- {
-  "id": 7632200,
-  "name": "Colossal Weapons"
- },
- {
-  "id": 7632300,
-  "name": "Bows"
- },
- {
-  "id": 7632400,
-  "name": "Greatbows"
- },
- {
-  "id": 7632500,
-  "name": "Crossbows"
- },
- {
-  "id": 7632600,
-  "name": "Ballistae"
- },
- {
-  "id": 7632700,
-  "name": "Small Shields"
- },
- {
-  "id": 7632800,
-  "name": "Medium Shields"
- },
- {
-  "id": 7632900,
-  "name": "Greatshields"
- },
- {
-  "id": 7633000,
-  "name": "Staves"
- },
- {
-  "id": 7633100,
-  "name": "Seals"
- },
- {
-  "id": 7633200,
-  "name": "Torches"
- }
+  {
+    "id": 7630000,
+    "name": "Daggers"
+  },
+  {
+    "id": 7630100,
+    "name": "Straight Swords"
+  },
+  {
+    "id": 7630200,
+    "name": "Greatswords"
+  },
+  {
+    "id": 7630300,
+    "name": "Colossal Swords"
+  },
+  {
+    "id": 7630400,
+    "name": "Curved Swords"
+  },
+  {
+    "id": 7630500,
+    "name": "Curved Greatswords"
+  },
+  {
+    "id": 7630600,
+    "name": "Katanas"
+  },
+  {
+    "id": 7630700,
+    "name": "Twinblades"
+  },
+  {
+    "id": 7630800,
+    "name": "Thrusting Swords"
+  },
+  {
+    "id": 7630900,
+    "name": "Heavy Thrusting Swords"
+  },
+  {
+    "id": 7631000,
+    "name": "Axes"
+  },
+  {
+    "id": 7631100,
+    "name": "Greataxes"
+  },
+  {
+    "id": 7631200,
+    "name": "Hammer"
+  },
+  {
+    "id": 7631300,
+    "name": "Great Hammers"
+  },
+  {
+    "id": 7631400,
+    "name": "Flails"
+  },
+  {
+    "id": 7631500,
+    "name": "Spears"
+  },
+  {
+    "id": 7631600,
+    "name": "Great Spears"
+  },
+  {
+    "id": 7631700,
+    "name": "Halberds"
+  },
+  {
+    "id": 7631800,
+    "name": "Reapers"
+  },
+  {
+    "id": 7631900,
+    "name": "Fists"
+  },
+  {
+    "id": 7632000,
+    "name": "Claws"
+  },
+  {
+    "id": 7632100,
+    "name": "Whips"
+  },
+  {
+    "id": 7632200,
+    "name": "Colossal Weapons"
+  },
+  {
+    "id": 7632300,
+    "name": "Bows"
+  },
+  {
+    "id": 7632400,
+    "name": "Greatbows"
+  },
+  {
+    "id": 7632500,
+    "name": "Crossbows"
+  },
+  {
+    "id": 7632600,
+    "name": "Ballistae"
+  },
+  {
+    "id": 7632700,
+    "name": "Small Shields"
+  },
+  {
+    "id": 7632800,
+    "name": "Medium Shields"
+  },
+  {
+    "id": 7632900,
+    "name": "Greatshields"
+  },
+  {
+    "id": 7633000,
+    "name": "Staves"
+  },
+  {
+    "id": 7633100,
+    "name": "Seals"
+  },
+  {
+    "id": 7633200,
+    "name": "Torches"
+  },
+  {
+    "id": 7633300,
+    "name": "Throwing Blades"
+  },
+  {
+    "id": 7633400,
+    "name": "Light Greatswords"
+  },
+  {
+    "id": 7633500,
+    "name": "Hand-to-Hand Arts"
+  },
+  {
+    "id": 7633600,
+    "name": "Perfume Bottles"
+  },
+  {
+    "id": 7633700,
+    "name": "Thrusting Shields"
+  },
+  {
+    "id": 7633800,
+    "name": "Backhand Blades"
+  },
+  {
+    "id": 7633900,
+    "name": "Great Katanas"
+  },
+  {
+    "id": 7634000,
+    "name": "Beast Claws"
+  }
 ]

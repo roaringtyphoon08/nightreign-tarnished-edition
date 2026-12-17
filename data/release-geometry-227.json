@@ -1120,5 +1120,6 @@
   ],
   "facegenSha256": "94b7af5d263d1ee893561b5206f846acee20e286528256df5ee17bfa0a840a17",
   "rangeDefinitionSha256": "66eb9f37ee6d6a26736d78a2afba731b6929cab436b2ed3eaf10efe48ca7942e",
-  "erRegulationSha256": "766521f9508de3a3532df61c45a1c2d93340f1ff7ed8306ab20df761712ca2ab"
+  "erRegulationSha256": "766521f9508de3a3532df61c45a1c2d93340f1ff7ed8306ab20df761712ca2ab",
+  "additionalErRegulationSha256": ["b8cdab84c0772f66811fdc5176a381877ca6657b37d420cc2c1562a90d63870e"]
 }

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "version": "0.1.1",
+  "version": "0.2.0-rc037",
   "catalog": "armor004-loadout015",
   "compatibility": "tested-with-sote",
   "sources": {
@@ -82,13 +82,93 @@
   "files": [
     {
       "path": "mod/action/script/c0000.hks",
-      "size": 1609291,
-      "sha256": "e0fa9bf44b9f60a5939f970a2d3a0973352de1a69a8d49ca170f64c7d107517c"
+      "size": 1724524,
+      "sha256": "94e6190d4d2490e0e3508c4c71941a06d050b9e9677e6dc35ee0a4aecc665592"
+    },
+    {
+      "path": "mod/chr/c0000.anibnd.dcx",
+      "size": 7625616,
+      "sha256": "6af254bda07649c065485b82cdf2bd0f44e02a4eeb6b034de690e3322793c800"
+    },
+    {
+      "path": "mod/chr/c0000.behbnd.dcx",
+      "size": 1429793,
+      "sha256": "1fe4e772103b57df3afc1dfb2b0e42099a0804407ea712e167032d4bab3a735f"
+    },
+    {
+      "path": "mod/chr/c0000.chrbnd.dcx",
+      "size": 54288,
+      "sha256": "d2b724c34fdb37302772d002f74a40c99dc73a8284aeaeae390c57eab5155148"
+    },
+    {
+      "path": "mod/chr/c0000_a00_hi.anibnd.dcx",
+      "size": 12677488,
+      "sha256": "a4c65d07c5561c4185156073b71175f12a3d1dcd179e73928e7d3034cd5820ee"
+    },
+    {
+      "path": "mod/chr/c0000_a00_lo.anibnd.dcx",
+      "size": 196896,
+      "sha256": "c9c33ea88858838cf1ed6a68ef34fa126ea927a07d5b74c590834d8f7e38c441"
+    },
+    {
+      "path": "mod/chr/c0000_a00_md.anibnd.dcx",
+      "size": 1038048,
+      "sha256": "0e5ba8b1fd7143c8408c03584df752a13fa18493e8d26e2040e7ce42320694b2"
+    },
+    {
+      "path": "mod/chr/c0000_a0x.anibnd.dcx",
+      "size": 1893984,
+      "sha256": "f56dcb92e0727d379bdd5a6dc8fadd78347a2899e82787746d723ffdcaacec89"
+    },
+    {
+      "path": "mod/chr/c0000_a1x.anibnd.dcx",
+      "size": 3387312,
+      "sha256": "f4cd6b049216ae6264c3160ccbcc359ce281531ee34f6289e818332fc7826984"
+    },
+    {
+      "path": "mod/chr/c0000_a2x.anibnd.dcx",
+      "size": 8675584,
+      "sha256": "ab6ac2fecf111fb690daf8d799fac97206ce54d36952455ab014dbc933b6d5d5"
+    },
+    {
+      "path": "mod/chr/c0000_a3x.anibnd.dcx",
+      "size": 10488432,
+      "sha256": "89def068e79dceb1cd2e43149ebcab62c85db161b97e1380beb2e22187f99a68"
+    },
+    {
+      "path": "mod/chr/c0000_a4x.anibnd.dcx",
+      "size": 5682752,
+      "sha256": "561c64c0891006d772bc599b5f48cbcc8668dcd91354077eeb42353a7575c4a4"
+    },
+    {
+      "path": "mod/chr/c0000_a5x.anibnd.dcx",
+      "size": 10687280,
+      "sha256": "bfe38ac4b8bf738580ec1d6068ac3a92dc6a22ca8a9c7cc94325226dc0e638e3"
+    },
+    {
+      "path": "mod/chr/c0000_a6x.anibnd.dcx",
+      "size": 2951584,
+      "sha256": "fcab71099892ff6b0a729ebe2f54e97b353bdd07ea940ecdce9b069bcb28b6ed"
+    },
+    {
+      "path": "mod/chr/c0000_a9x.anibnd.dcx",
+      "size": 36994128,
+      "sha256": "e501de3a456c46b2a11fad99e2582a5e1a81855e10d4c3f8902cd3427a0d89df"
+    },
+    {
+      "path": "mod/chr/c0000_dlc01.anibnd.dcx",
+      "size": 5415632,
+      "sha256": "298da6ec6982d61e5f690801b0b0108ed5af606c9a3ae6f3d7bece50bb5ae7fc"
     },
     {
       "path": "mod/material/allmaterial.matbinbnd.dcx",
-      "size": 3515040,
-      "sha256": "208abb4c47f95e7de0804f0a7d42b87fb0fb9384823e9f82481e862bc5dc06f0"
+      "size": 3536128,
+      "sha256": "e0b1a657dbfafb1e9a0c2d427f95944a5b47bf89d1edaa86a1c9768fbccac4d4"
+    },
+    {
+      "path": "mod/menu/01_121_itemsummary_weapon.gfx",
+      "size": 16880,
+      "sha256": "d702d95d6153df82536d15dd514ce4d67b8ce2861580c3954fdf578b25da99a1"
     },
     {
       "path": "mod/menu/01_common_h.sblytbnd.dcx",
@@ -187,13 +267,13 @@
     },
     {
       "path": "mod/msg/engus/item_dlc01.msgbnd.dcx",
-      "size": 206832,
-      "sha256": "dd3f009fb33617c30b558312c0c9d40eff9d02ed04241f1eec2b629c8adbc252"
+      "size": 236288,
+      "sha256": "d5b6b8dc79d5cc9d97243bc13f2d896e7cc20d2e522231c59d8a44c10a850bc6"
     },
     {
       "path": "mod/msg/engus/menu_dlc01.msgbnd.dcx",
-      "size": 174576,
-      "sha256": "f08addef73c7cc99215e322464214f5d219377d2c746ba6ad83fc016fd2d65a1"
+      "size": 175856,
+      "sha256": "5e288fb028ffa57133e22a3f7f0dbedee17cdb3e0fd2bbaf517882d78774896e"
     },
     {
       "path": "mod/parts/am_f_11540.partsbnd.dcx",
@@ -4696,6 +4776,156 @@
       "sha256": "a2a83a935c16483e321a948702094a1808ef083393e8ac7044483533905adb79"
     },
     {
+      "path": "mod/parts/bd_m_5030.partsbnd.dcx",
+      "size": 32367872,
+      "sha256": "2b1b995384b9d0918f914ff2fe42006e29947aaf229c704aa5ed6e9f12f6dafd"
+    },
+    {
+      "path": "mod/parts/bd_m_5030_l.partsbnd.dcx",
+      "size": 12694272,
+      "sha256": "26bc36249c6ac61226301c05ceaff62828d429b9abff4c95d7661c6c9235d1c7"
+    },
+    {
+      "path": "mod/parts/bd_m_5031.partsbnd.dcx",
+      "size": 22616448,
+      "sha256": "04583223c3c532eb85dc4a884911b1bbc55fcf5caf65ba2b8748728cc068e57d"
+    },
+    {
+      "path": "mod/parts/bd_m_5031_l.partsbnd.dcx",
+      "size": 9678640,
+      "sha256": "fa55a68f1fe22558446345d22e6297a56c52a34558358393c6a7602e9c39fd29"
+    },
+    {
+      "path": "mod/parts/bd_m_5050.partsbnd.dcx",
+      "size": 28147264,
+      "sha256": "9ce74d2f4b07d1f7aee0b1d397970d8c4e8a67510cb8cc4dc4685a0967679141"
+    },
+    {
+      "path": "mod/parts/bd_m_5050_l.partsbnd.dcx",
+      "size": 10065088,
+      "sha256": "d8781ed78e717334c7f3f1a4f88a1a820daf5ba8a909b48ac7451a94cd1b7a20"
+    },
+    {
+      "path": "mod/parts/bd_m_5130.partsbnd.dcx",
+      "size": 22714128,
+      "sha256": "606716e03f32d4d9544fe84b693bed1b6618d16f7ab08b7bdbc6458dc6e956f1"
+    },
+    {
+      "path": "mod/parts/bd_m_5130_l.partsbnd.dcx",
+      "size": 9683568,
+      "sha256": "00932d7f441078aafcf59c22285de5b67e2a4ecf50a53d098f28eb7481f5bf0d"
+    },
+    {
+      "path": "mod/parts/bd_m_5150.partsbnd.dcx",
+      "size": 28930352,
+      "sha256": "9a08313c1456e9f7a45e7ba6ac59688aadc1079f50f3fb8942c5710c942eb4fb"
+    },
+    {
+      "path": "mod/parts/bd_m_5150_l.partsbnd.dcx",
+      "size": 9932592,
+      "sha256": "c8991817336683aa4e5fef0b98c2575ce2de57cf625cadcec1c291e76c6e16a5"
+    },
+    {
+      "path": "mod/parts/bd_m_5230.partsbnd.dcx",
+      "size": 21852512,
+      "sha256": "b23b70feffdf3f2bdcb20a8ad39ec6611fa9a0e51920a5cce9f93aabf8aca6c6"
+    },
+    {
+      "path": "mod/parts/bd_m_5230_l.partsbnd.dcx",
+      "size": 8859664,
+      "sha256": "8906d2099ead6a01fa3a9cf74efe698637e8e3820725d216a0bdca0d63adef7c"
+    },
+    {
+      "path": "mod/parts/bd_m_5250.partsbnd.dcx",
+      "size": 32513200,
+      "sha256": "e63bfc41b68ba766f00fecb47e3d491e4ead600bec80ffc4644aecb84080ef40"
+    },
+    {
+      "path": "mod/parts/bd_m_5250_l.partsbnd.dcx",
+      "size": 10577968,
+      "sha256": "8312c844ce538ed4f11e728d4cdaa406aabf30308b11866c0a9f368563b35ce6"
+    },
+    {
+      "path": "mod/parts/bd_m_5330.partsbnd.dcx",
+      "size": 35042832,
+      "sha256": "b5b1b4e07b9bf003daa4bf4dd05d45b01bb901712dc9fe0481cc8bbc5e5a382b"
+    },
+    {
+      "path": "mod/parts/bd_m_5330_l.partsbnd.dcx",
+      "size": 12393920,
+      "sha256": "401f52530e1696143a9e0a9b4d1084d0e50b6bbe15d84eaac2ee4b0fa0ea0176"
+    },
+    {
+      "path": "mod/parts/bd_m_5350.partsbnd.dcx",
+      "size": 28754128,
+      "sha256": "24945b9d5b2d7128a460c33116ba059f8ec708a92d8f34f0c6fa1c638d8e14b5"
+    },
+    {
+      "path": "mod/parts/bd_m_5350_l.partsbnd.dcx",
+      "size": 10209216,
+      "sha256": "3361da22eed7f810bf91df8a19600643d2593f929d356441ee9c37fd41c9aa68"
+    },
+    {
+      "path": "mod/parts/bd_m_5530.partsbnd.dcx",
+      "size": 18355312,
+      "sha256": "2bb0d281d7e28b12a74f6d325369c9b0d6f7b4b780ef9cdd11c2cca0304256ac"
+    },
+    {
+      "path": "mod/parts/bd_m_5530_l.partsbnd.dcx",
+      "size": 7277392,
+      "sha256": "852dbdfb6b322f176e9f04adbc7ffac31319194a973919c30ccaecfa67eb4cff"
+    },
+    {
+      "path": "mod/parts/bd_m_5550.partsbnd.dcx",
+      "size": 30179248,
+      "sha256": "a740f4b1383e2ed0a5f5eadb695868d4900ec5f688462b286b840b15a1130c5a"
+    },
+    {
+      "path": "mod/parts/bd_m_5550_l.partsbnd.dcx",
+      "size": 9012928,
+      "sha256": "e70718a5ebfe68fbb0641be61bd57b6382e32f6318dceac7adb235984b020f0f"
+    },
+    {
+      "path": "mod/parts/bd_m_5650.partsbnd.dcx",
+      "size": 29722496,
+      "sha256": "5cba54f8973cc05efd62aad42cc99c224f2d510df3edd536eb181daba1588ed3"
+    },
+    {
+      "path": "mod/parts/bd_m_5650_l.partsbnd.dcx",
+      "size": 9104192,
+      "sha256": "26875efa591ca882262260a59873b600da5a0598c0e7e5cd04d3007c83c2fbd4"
+    },
+    {
+      "path": "mod/parts/bd_m_5670.partsbnd.dcx",
+      "size": 27019344,
+      "sha256": "1cb678011b553084ef70d42b4271c7cd1d82fb66fcb9dc4528df52ff250af9d3"
+    },
+    {
+      "path": "mod/parts/bd_m_5670_l.partsbnd.dcx",
+      "size": 8091712,
+      "sha256": "81938d21c00f54aa9941c10ad15e6704222a0d097bf1f14bf8f5eb7b098f9574"
+    },
+    {
+      "path": "mod/parts/bd_m_6050.partsbnd.dcx",
+      "size": 32037376,
+      "sha256": "b99f431574f3c16abf8222a9e32caf27f9e061960c330e45891758725bdbce62"
+    },
+    {
+      "path": "mod/parts/bd_m_6050_l.partsbnd.dcx",
+      "size": 10283872,
+      "sha256": "dffc2641d1eea18aab817396d1f3b012f3538d1d83e8db0bca286c245872653d"
+    },
+    {
+      "path": "mod/parts/bd_m_6051.partsbnd.dcx",
+      "size": 29617008,
+      "sha256": "5f249ea0e50a62677a9d43886f8d8683e0a2a71339253169d0e70e99606ef89a"
+    },
+    {
+      "path": "mod/parts/bd_m_6051_l.partsbnd.dcx",
+      "size": 10483936,
+      "sha256": "215597225ee74fe0399ea431a0ab5b57667b20a54be9d62f79eac60e8077d80f"
+    },
+    {
       "path": "mod/parts/bd_m_9100.partsbnd.dcx",
       "size": 5948624,
       "sha256": "01589a0b7afd17d18012167db069569df01cff16c40ce2c5db6fecdc1e63bb9a"
@@ -4767,123 +4997,133 @@
     },
     {
       "path": "mod/parts/fc_f_0000.partsbnd.dcx",
-      "size": 3583088,
-      "sha256": "a086c5703dc1ce3ac79bc27578d469e56d10bb8451f8492e9e21f2bf68322c24"
+      "size": 3583104,
+      "sha256": "3a982ddd4f565151ddc0927e737fd36e3808f3c4969e2ffc54e2c0b21b8a3f52"
     },
     {
       "path": "mod/parts/fc_f_0000_l.partsbnd.dcx",
-      "size": 2488800,
-      "sha256": "032941d5dfeadb83bd3e1fec3fc4bf2d6a978a62c1d7fec01236757a70d66ae7"
+      "size": 2488816,
+      "sha256": "6c905901f8e87e377b4517aeec9548de6559300c5cf37ea4a3c55ea9e943a43b"
     },
     {
       "path": "mod/parts/fc_f_0001.partsbnd.dcx",
-      "size": 3640528,
-      "sha256": "38ce10a67c8e87d3e93149e147803e6584c31b443e2d5d4c8822fde0c8f56700"
+      "size": 3640544,
+      "sha256": "c785d489bd4d3048acde135f1bfc0100a24e3fb8737aadbc2f3be0f95fc8fc9a"
     },
     {
       "path": "mod/parts/fc_f_0001_l.partsbnd.dcx",
       "size": 2495712,
-      "sha256": "77423e3ba40ae2886d5b30ba53589bd5a10f14b927389073782d6cce4471dfd8"
+      "sha256": "632c649a5bcb4b580e0de892851d639a222d82517147238dbb7cd315ba1a9db0"
     },
     {
       "path": "mod/parts/fc_f_0002.partsbnd.dcx",
-      "size": 3741984,
-      "sha256": "e6df686129a4a4da2d5acea9159321b0d5af5ce47dcd61d7a022f428434babb3"
+      "size": 3741968,
+      "sha256": "30963e60476642f12a6f4e68605db64de87c3d30b90cad1e5d4ac3df46e859b8"
     },
     {
       "path": "mod/parts/fc_f_0002_l.partsbnd.dcx",
-      "size": 2525136,
-      "sha256": "34a0dbc6fcd92e74daaed06502e6cc824edcec236c41de7c1eba1b5dda771933"
+      "size": 2525200,
+      "sha256": "dedec320d444240f9cd592943047a9b53783b77dd1fe97f28880a10092343e4b"
+    },
+    {
+      "path": "mod/parts/fc_f_0003.partsbnd.dcx",
+      "size": 3674224,
+      "sha256": "fca3ee2b798a0e87a2177c847ad516668d7e521562d8c16bae621e3ad93cd788"
+    },
+    {
+      "path": "mod/parts/fc_f_0003_l.partsbnd.dcx",
+      "size": 3674176,
+      "sha256": "66ce2f68199f4f56eec9cd8947d811397f4b00bcc73d6e3f102cee50376811e3"
     },
     {
       "path": "mod/parts/fc_f_0100.partsbnd.dcx",
       "size": 4094544,
-      "sha256": "92597ab0d55d598724e729c1880d090deb2eae5d7bf9dc4fb432500255898895"
+      "sha256": "6e6381e60ba3a84010291d141f65e77977771dab5133922a27303f3994b90b9e"
     },
     {
       "path": "mod/parts/fc_f_0100_l.partsbnd.dcx",
       "size": 2645248,
-      "sha256": "4342ea6b2cdd3732fa15fae8e588c1f72b8e60a0554b587cc84bac9767dad33f"
+      "sha256": "2b9c5dfd5bec86a35750c837f4c926e64cecccbca0e7a95b651cd015ef3ad6c7"
     },
     {
       "path": "mod/parts/fc_f_0101.partsbnd.dcx",
       "size": 3840624,
-      "sha256": "cf44db9a13b712225b06b946699ee99f759bb8e5fb2e2c8be7652c3903d36907"
+      "sha256": "48b159886e6979cc6f7492cc1ec1759328f26c62b1a0516451a62a3c0c8e766e"
     },
     {
       "path": "mod/parts/fc_f_0101_l.partsbnd.dcx",
       "size": 2656848,
-      "sha256": "a73f5b5821c931ad76310ccc3b5a18472ec8c43562056afb25066da21cf01258"
+      "sha256": "20faf90bdfced6e1d9c49ad54d685cdf2d61766398e2cc6d89d3de869151b441"
     },
     {
       "path": "mod/parts/fc_f_0102.partsbnd.dcx",
-      "size": 3960048,
-      "sha256": "1bd98117d197bdbd726202a32cbdb8ce11053d05419be3c61bb22762463a16c0"
+      "size": 3960000,
+      "sha256": "192660a6341f56115ed978899ed7f119cd8743cbdf2558cbca3b5d5a8618eddc"
     },
     {
       "path": "mod/parts/fc_f_0102_l.partsbnd.dcx",
       "size": 2679104,
-      "sha256": "149889cf947b6ade1ddd8f996867e75d25ad04cedd8c4a9a531876c2968a32e8"
+      "sha256": "bd261094836f19316beb152197b850b2aeb463bf92004f725de232de06ea54d6"
     },
     {
       "path": "mod/parts/fc_m_0000.partsbnd.dcx",
       "size": 3449712,
-      "sha256": "47951c0421a1c22352874a18f9188e0962e58d03be354ca3d72c0906b7559f2c"
+      "sha256": "10f2452dd3dd9e55851e84f6dab4d19a3224656f75f464d2fbf3819a2101df44"
     },
     {
       "path": "mod/parts/fc_m_0000_l.partsbnd.dcx",
       "size": 2455520,
-      "sha256": "2f8471279719d36d46620b27dac6290e56775883f7edac1280be63ea3d64e4d1"
+      "sha256": "d09f702075f5c0ddba5c831495f58f0b4b5fef0fe4e20c4a031654145032337a"
     },
     {
       "path": "mod/parts/fc_m_0001.partsbnd.dcx",
       "size": 3668208,
-      "sha256": "b5c0ef010774779d370deda15965fe22b50c8cd1ccebf8dd79d2a7dd862196bb"
+      "sha256": "000bf8cad79f007bfef6a4ac69d634ed6192300cd081c84b5f1247dd73e3df45"
     },
     {
       "path": "mod/parts/fc_m_0001_l.partsbnd.dcx",
       "size": 2497216,
-      "sha256": "13c7a14c47832e77ce0a53f98ee8a99d45649ab592031b70b256bf45d9c0fa15"
+      "sha256": "fb86749a2c68e08f5b61ee9aa91e0143d54b5d1d06f613d5181bc98a38e6cce9"
     },
     {
       "path": "mod/parts/fc_m_0002.partsbnd.dcx",
-      "size": 3792960,
-      "sha256": "a6c6f142ccbb9cdc869c1aeb1d94fe8af1cfb8f774eb322311006106b38ac66f"
+      "size": 3792928,
+      "sha256": "70a2622cfc0e29e5a8d676d274dc8c343142fcbc5352cbdf04baa1ce63134eed"
     },
     {
       "path": "mod/parts/fc_m_0002_l.partsbnd.dcx",
-      "size": 2549680,
-      "sha256": "e4950f25735d9db277b2ee6fd8263b448f5e42191c9114cdd0571835346eafbf"
+      "size": 2549696,
+      "sha256": "a2ecfa4f0b04178c98f10ccf2511703abe3dae1489fc97daa9b4fa829da78d6c"
     },
     {
       "path": "mod/parts/fc_m_0100.partsbnd.dcx",
       "size": 3495536,
-      "sha256": "516ced23616f1f1e3f57dc980e8325503d5a2d211ac968ac1c1cb571489ac39c"
+      "sha256": "ca33413cef228fd881b566cd08bb8618bb7ff5141d86e4a72967afce33c9f4a5"
     },
     {
       "path": "mod/parts/fc_m_0100_l.partsbnd.dcx",
-      "size": 2481744,
-      "sha256": "f6f76d104391eca78a229b9f940996739824410c0714e98f7e49ba4ce0433fb5"
+      "size": 2481616,
+      "sha256": "7ccab089d992dc852d47839e69628c1ee1cf39d916e40048ecb9583495c42bed"
     },
     {
       "path": "mod/parts/fc_m_0101.partsbnd.dcx",
-      "size": 3705152,
-      "sha256": "042c0e1401857ffb1891ad12db64a5f3c0aee0c8606e9d6364f5f4b8e314e579"
+      "size": 3705200,
+      "sha256": "1d042c0d7108eb61e3353904b041a76f7bb3767eda94a8e5b8214b9ccf58e7d7"
     },
     {
       "path": "mod/parts/fc_m_0101_l.partsbnd.dcx",
-      "size": 2491232,
-      "sha256": "37d44b04b960aced2ec949698956dfd4a37d442d8101b5cd426835c9f4cd4995"
+      "size": 2491184,
+      "sha256": "a184a5b5ce35e428ebe4798acb4dd1fb4dbd43900f937a030d3a82ebc4f97301"
     },
     {
       "path": "mod/parts/fc_m_0102.partsbnd.dcx",
       "size": 3749616,
-      "sha256": "f0c6d098c70deb4352b4c21a9cb1f69ae8c931f38847977f45d3ed8993b0e031"
+      "sha256": "d1d850b02684153fd81a36fcd7aa82163f8975820f1272f245802794fec6e433"
     },
     {
       "path": "mod/parts/fc_m_0102_l.partsbnd.dcx",
       "size": 2520384,
-      "sha256": "33f8395da186d33661e0683613c79b2b967e76efec670ae645b3877c04037aca"
+      "sha256": "16cdd057f27594340287094ba893d56bda003e0ac88379c18d8fd91246abb756"
     },
     {
       "path": "mod/parts/fg_a_0100.partsbnd.dcx",
@@ -9581,14 +9821,1014 @@
       "sha256": "bb87539b4c92281df844b27eab9bd67a0e77ded286834f8629c9861296af9699"
     },
     {
+      "path": "mod/parts/wp_a_0125.partsbnd.dcx",
+      "size": 1973984,
+      "sha256": "adc5fcd6790c5777ed30c2dfed40d3645a2b56f21887e6f8a51a57a5464add6d"
+    },
+    {
+      "path": "mod/parts/wp_a_0125_l.partsbnd.dcx",
+      "size": 576960,
+      "sha256": "5d6dc8fac525589068114d00b67daea6d950fbfc27038901b1cc7b00cff6aec3"
+    },
+    {
+      "path": "mod/parts/wp_a_0127.partsbnd.dcx",
+      "size": 2123296,
+      "sha256": "21629c8134d836a19197d78e1e88e8100fcf863ee6e3a1207b4d9aaa44e5c5aa"
+    },
+    {
+      "path": "mod/parts/wp_a_0127_l.partsbnd.dcx",
+      "size": 648832,
+      "sha256": "7c19111c5553bb8f51317c33f8f7ff4e1ddf862fa9f635823c3589baf770d4c5"
+    },
+    {
+      "path": "mod/parts/wp_a_0255.partsbnd.dcx",
+      "size": 1094480,
+      "sha256": "494411b9493d41784a79f6c358d28272094c2216dd05761e5310c31c5b9df80e"
+    },
+    {
+      "path": "mod/parts/wp_a_0255_l.partsbnd.dcx",
+      "size": 345904,
+      "sha256": "e8b0e35bdcc85f1f0169e04d171e90b5b76c0c4561c2645994f61d55c17be013"
+    },
+    {
+      "path": "mod/parts/wp_a_0270.partsbnd.dcx",
+      "size": 1767152,
+      "sha256": "1ce7ee9b8a610fc5c6dddb50ca4bc18eb4f4963c015e44f2f1ef40996a3fcf2e"
+    },
+    {
+      "path": "mod/parts/wp_a_0270_l.partsbnd.dcx",
+      "size": 545984,
+      "sha256": "edc7bb461368c8a67cf3cd1656979091a13735a16a1a92eac94fc2186dfc4640"
+    },
+    {
+      "path": "mod/parts/wp_a_0271.partsbnd.dcx",
+      "size": 1809504,
+      "sha256": "6289e885b8f356e0fa12814c0e01b523f84d2a3354d4faf2a33e65a31da9473a"
+    },
+    {
+      "path": "mod/parts/wp_a_0271_l.partsbnd.dcx",
+      "size": 541744,
+      "sha256": "d9903f61cf310b2fa42d0920907ac1188793108c202444eeacd82db4b1467a64"
+    },
+    {
+      "path": "mod/parts/wp_a_0272.partsbnd.dcx",
+      "size": 1877760,
+      "sha256": "31d3a561c65656d342bc83629deff88d2f003d75dccbf5437f5f5ff87354f8bf"
+    },
+    {
+      "path": "mod/parts/wp_a_0272_l.partsbnd.dcx",
+      "size": 520704,
+      "sha256": "2d540b72413e5139ff3b29b14f0b8d4e5827c5d56a9b0c078a7002b6ac6de7f6"
+    },
+    {
+      "path": "mod/parts/wp_a_0273.partsbnd.dcx",
+      "size": 1374992,
+      "sha256": "bdbb0d3700133ff0d449046297d9e0faa95e0f47b1b2c9f4a3d15e19f4e79945"
+    },
+    {
+      "path": "mod/parts/wp_a_0273_l.partsbnd.dcx",
+      "size": 390832,
+      "sha256": "9e9cba7f02d821b158ac0b8920a1b9e209d3b72f67be37786fe6b3e4a711716c"
+    },
+    {
+      "path": "mod/parts/wp_a_0274.partsbnd.dcx",
+      "size": 1742384,
+      "sha256": "5447d4bd7015d8bde3ce8f5c26ec3d05579cdd7dc459ad2ab52a8370d90c1ba8"
+    },
+    {
+      "path": "mod/parts/wp_a_0274_l.partsbnd.dcx",
+      "size": 497072,
+      "sha256": "4ff7458add505762bcfb1bc15d6da5c86422eaa92f3e56561f6bebeaa8efaca4"
+    },
+    {
+      "path": "mod/parts/wp_a_0275.partsbnd.dcx",
+      "size": 2234896,
+      "sha256": "6f172ce33ece41c3d3cae41e19ac7c7ec84d15420f5632ea89d311730037002a"
+    },
+    {
+      "path": "mod/parts/wp_a_0275_l.partsbnd.dcx",
+      "size": 892816,
+      "sha256": "5bb41fda4542d0ad817e5887a0e8ae30c32e21e6248d625e57615bb27403bf2e"
+    },
+    {
+      "path": "mod/parts/wp_a_0306.partsbnd.dcx",
+      "size": 2309232,
+      "sha256": "3f5ea67a8f33955522ded8d0c7d823132a54335bc818134886c2b03577f222cd"
+    },
+    {
+      "path": "mod/parts/wp_a_0306_l.partsbnd.dcx",
+      "size": 914592,
+      "sha256": "7a438845d9d640dc7cca12b3b9dda7cf8277cc312a7b43ec435750ad6b2f24be"
+    },
+    {
+      "path": "mod/parts/wp_a_0426.partsbnd.dcx",
+      "size": 2091984,
+      "sha256": "c100119dc786548c092944933d7882756b91b4aa86a12893d85f24da5c9e7828"
+    },
+    {
+      "path": "mod/parts/wp_a_0426_l.partsbnd.dcx",
+      "size": 658560,
+      "sha256": "60debfa1f299a6e4fd40abd5ab435be948ab2672b918bc41200b3a449ce84db0"
+    },
+    {
+      "path": "mod/parts/wp_a_0427.partsbnd.dcx",
+      "size": 2009728,
+      "sha256": "fe648cc93f133aad9aaa5cd22ed882d5d90e771a4f9977b0b64bdfd2e9cf0e3b"
+    },
+    {
+      "path": "mod/parts/wp_a_0427_l.partsbnd.dcx",
+      "size": 779856,
+      "sha256": "6aaff8977ad0b72a737c67464349eca0a8649b65b3d036903b7e7cba17edac29"
+    },
+    {
+      "path": "mod/parts/wp_a_0428.partsbnd.dcx",
+      "size": 1647056,
+      "sha256": "ac74955e82065596a001e263c0579854186546910c21bbec536944e2861c56a2"
+    },
+    {
+      "path": "mod/parts/wp_a_0428_l.partsbnd.dcx",
+      "size": 449600,
+      "sha256": "e2fd6f40562e0aee559367677d6104bf50ad3d920674f1099ca20d20a837af14"
+    },
+    {
+      "path": "mod/parts/wp_a_0429.partsbnd.dcx",
+      "size": 2011824,
+      "sha256": "2febc01a71be66fc235464fd4d6eb3ce2b6ed54b2d8bac3532eca8558c0a0495"
+    },
+    {
+      "path": "mod/parts/wp_a_0429_l.partsbnd.dcx",
+      "size": 664096,
+      "sha256": "ecc89ada3974260a6ae68a5d4a6f48fd877baa6b83109a907b7c45cb36b1978a"
+    },
+    {
+      "path": "mod/parts/wp_a_0461.partsbnd.dcx",
+      "size": 1860400,
+      "sha256": "6f75e89d7ddcc5b419dfe07b1364aef722496c71d208816ddcc9e7b0fcf849f4"
+    },
+    {
+      "path": "mod/parts/wp_a_0461_l.partsbnd.dcx",
+      "size": 606224,
+      "sha256": "bcebd77fad61c4fff54e56c593e2701715b2a45f8a8036eabee448a830ae3e48"
+    },
+    {
+      "path": "mod/parts/wp_a_0462.partsbnd.dcx",
+      "size": 2212512,
+      "sha256": "513a65ec3b7a038715398138289cac0a0caf01bed0154c0639c65fce77c64345"
+    },
+    {
+      "path": "mod/parts/wp_a_0462_l.partsbnd.dcx",
+      "size": 729888,
+      "sha256": "d90c20fdd64bbf9b3fe35447c6243ddd37ef8bf4f7daf26a7813a7be8ccaa51b"
+    },
+    {
+      "path": "mod/parts/wp_a_0463.partsbnd.dcx",
+      "size": 1912096,
+      "sha256": "ae2a7605bd51432e8bcc974040784836c9c32dc8494db59b7c056a5df62e324a"
+    },
+    {
+      "path": "mod/parts/wp_a_0463_l.partsbnd.dcx",
+      "size": 596320,
+      "sha256": "09b2cbfcc1ce1ce58a27340a411a310238849b7bd707d53557f80f71fe2c9f9e"
+    },
+    {
+      "path": "mod/parts/wp_a_0464.partsbnd.dcx",
+      "size": 1846672,
+      "sha256": "aa7f0c7447771e678eb08803af24207ff8ca9274271e14c192144d9266da5a37"
+    },
+    {
+      "path": "mod/parts/wp_a_0464_l.partsbnd.dcx",
+      "size": 608448,
+      "sha256": "1179dc5c175997a4ed0566f83c05452d849bb8395d0a6186c27f418220be1d31"
+    },
+    {
+      "path": "mod/parts/wp_a_0559.partsbnd.dcx",
+      "size": 1580272,
+      "sha256": "d2b13a44f8fb30cb8b14d0472fb07cade68e50120ca33642aa5747d9e3a514b5"
+    },
+    {
+      "path": "mod/parts/wp_a_0559_l.partsbnd.dcx",
+      "size": 458560,
+      "sha256": "6a76b5a72b4d6712bdb049645b93ccdbe085770b24260da12fec0c7194600798"
+    },
+    {
+      "path": "mod/parts/wp_a_0634.partsbnd.dcx",
+      "size": 1868560,
+      "sha256": "76c4c0c77b60793001e7c40a1aaad2a9af501ba4998d792fac8c66170bf586da"
+    },
+    {
+      "path": "mod/parts/wp_a_0634_l.partsbnd.dcx",
+      "size": 543168,
+      "sha256": "ac5379a2248c4b976667d5671e6c393cd958af268a53a695b3042518b48c1560"
+    },
+    {
+      "path": "mod/parts/wp_a_0635.partsbnd.dcx",
+      "size": 1755664,
+      "sha256": "e13fcb555f718311839fd45e983d46413e51de61ba348f2160d0f6c1a36ad152"
+    },
+    {
+      "path": "mod/parts/wp_a_0635_l.partsbnd.dcx",
+      "size": 530704,
+      "sha256": "9a7bf7fa1f5e780120ae0c51b2bfa7bfb710ddf8bb527951e4e0b9ba1133423a"
+    },
+    {
+      "path": "mod/parts/wp_a_0636.partsbnd.dcx",
+      "size": 1945664,
+      "sha256": "a85b8f1318fd14ea6c9fa72bfb0da422acde3748c49a2c516ce3b2b3bed012c1"
+    },
+    {
+      "path": "mod/parts/wp_a_0636_l.partsbnd.dcx",
+      "size": 606624,
+      "sha256": "c56a5efd3236c463b2d32088ae92377f598ff2e5e3683cf5d172cc4367e02e49"
+    },
+    {
+      "path": "mod/parts/wp_a_0637.partsbnd.dcx",
+      "size": 2296304,
+      "sha256": "e861d1d8efa39303286406756a9f9c8ea92530c4261ca1c303fe8c2fa8952ca1"
+    },
+    {
+      "path": "mod/parts/wp_a_0637_l.partsbnd.dcx",
+      "size": 765328,
+      "sha256": "c141876ea02e4d2e56bf08721761ea0a70789ecebfdf4f7bcd8a79f98cb0acc0"
+    },
+    {
+      "path": "mod/parts/wp_a_0638.partsbnd.dcx",
+      "size": 1920128,
+      "sha256": "80bb65cb9f91c96c3f80d19d5ef80f5837eac5bec17de18e6f65e092225bf54c"
+    },
+    {
+      "path": "mod/parts/wp_a_0638_l.partsbnd.dcx",
+      "size": 666880,
+      "sha256": "78e018f1e73bc8940ea5d9f4763a4b042f60d0fa6c4ee92172a013204ad2b870"
+    },
+    {
+      "path": "mod/parts/wp_a_0639.partsbnd.dcx",
+      "size": 1799616,
+      "sha256": "4ea179a1a41439be573b09133f77c27530bcca9f517d794217b6c866d32f86ee"
+    },
+    {
+      "path": "mod/parts/wp_a_0639_l.partsbnd.dcx",
+      "size": 533936,
+      "sha256": "1685174cc4966fff97de3e3450ee49a0e37d829e2255a8a15528bc623cc9f2a6"
+    },
+    {
+      "path": "mod/parts/wp_a_0640.partsbnd.dcx",
+      "size": 1964128,
+      "sha256": "dfad208d2dc2cf6f8104e89c7bae533a687b4d6bbff6f95cd64646fbc73d811f"
+    },
+    {
+      "path": "mod/parts/wp_a_0640_l.partsbnd.dcx",
+      "size": 602624,
+      "sha256": "006e67012ec7980946030bbb34b8f1d6c01b0cae4a2d96b593fc1b10a1c1357f"
+    },
+    {
+      "path": "mod/parts/wp_a_0722.partsbnd.dcx",
+      "size": 2038752,
+      "sha256": "93ff8f99f1ee370dc05023a7c3ea5198e5591e2f8bc9b7b548f8630f2c7e39d7"
+    },
+    {
+      "path": "mod/parts/wp_a_0722_l.partsbnd.dcx",
+      "size": 626224,
+      "sha256": "df783c1057f79d83280381623e331c51897bef88b4a64bbfd1ab2b2c2b52786b"
+    },
+    {
+      "path": "mod/parts/wp_a_0723.partsbnd.dcx",
+      "size": 2217344,
+      "sha256": "0f30425040cbda936f7b807777e2b9a98b71b2b3e6c8b68da2617c6eb41c181e"
+    },
+    {
+      "path": "mod/parts/wp_a_0723_l.partsbnd.dcx",
+      "size": 707744,
+      "sha256": "fe29330742c5d2426937b05da423257af285de83d74467aae46168099aa0fca8"
+    },
+    {
+      "path": "mod/parts/wp_a_0724.partsbnd.dcx",
+      "size": 1771424,
+      "sha256": "46a164e7dd76646dd0085036ffd21ca42502d1e5ffefb080807abe4e15deedfc"
+    },
+    {
+      "path": "mod/parts/wp_a_0724_l.partsbnd.dcx",
+      "size": 527232,
+      "sha256": "e1709692a76c9ef6a2d0a5f8d514af64cddc7a1088de09cbbca77cd545f6e8fd"
+    },
+    {
+      "path": "mod/parts/wp_a_0877.partsbnd.dcx",
+      "size": 2199984,
+      "sha256": "9f93b4f9d419c83d0d1d5f9e123236150aebf6ddb9b03e8a5ad8c3ec3e0322b7"
+    },
+    {
+      "path": "mod/parts/wp_a_0877_l.partsbnd.dcx",
+      "size": 635904,
+      "sha256": "9032fc61e139d5ed5ef5eca0f39c280f704f9d8d6927ec5b235a1d0560a59d3e"
+    },
+    {
+      "path": "mod/parts/wp_a_0878.partsbnd.dcx",
+      "size": 2142976,
+      "sha256": "60d48257b772fa6b92da50b23bbf96c258f5b99f24e36edd69d9394c219b8ace"
+    },
+    {
+      "path": "mod/parts/wp_a_0878_l.partsbnd.dcx",
+      "size": 681200,
+      "sha256": "9bb2cebfa85f5eb9de3f94697a426b245f2acee342bebceacf36cc6819348db8"
+    },
+    {
+      "path": "mod/parts/wp_a_0879.partsbnd.dcx",
+      "size": 1982496,
+      "sha256": "b72b20d62b35205ecfa7d0d7c3bc71a929f707478974a51b81f99ce7205affa3"
+    },
+    {
+      "path": "mod/parts/wp_a_0879_l.partsbnd.dcx",
+      "size": 597088,
+      "sha256": "4e1e1af3f402279ce5a6b2c5a941e4371c27493ce299681244704145eb75df9c"
+    },
+    {
+      "path": "mod/parts/wp_a_0880.partsbnd.dcx",
+      "size": 1903808,
+      "sha256": "5ffec74e416821d21f405a0e6722ae8e9c93ea0ae62b961ee6eeda415ed2fe17"
+    },
+    {
+      "path": "mod/parts/wp_a_0880_l.partsbnd.dcx",
+      "size": 518256,
+      "sha256": "dfacda218377720cf6ebc5eb38ab89d9ddbedafa7ee661e2d54bf888d691082f"
+    },
+    {
+      "path": "mod/parts/wp_a_0881.partsbnd.dcx",
+      "size": 1702208,
+      "sha256": "0f600c3e3a65ee6f2f8c9ad4dbc517dec60dcf35e400df795e1d1159fa0eeaad"
+    },
+    {
+      "path": "mod/parts/wp_a_0881_l.partsbnd.dcx",
+      "size": 538592,
+      "sha256": "e4dca056cd2aba4fbc8eb20cd74cdaf76c5887db171f1db177c3bfa08c9e2298"
+    },
+    {
+      "path": "mod/parts/wp_a_0882.partsbnd.dcx",
+      "size": 2709120,
+      "sha256": "3c2c465022872769dc699c715bd96569176e9f44c111ea036db24026ded8bd83"
+    },
+    {
+      "path": "mod/parts/wp_a_0882_l.partsbnd.dcx",
+      "size": 1291296,
+      "sha256": "8aeb28f0eba68e1a7c5b7ce744a571a2123c06b32c344ca3b292852bd7e9d1c7"
+    },
+    {
+      "path": "mod/parts/wp_a_0883.partsbnd.dcx",
+      "size": 2135104,
+      "sha256": "771e65a09b9ecadb4ea83324d1b83482a661992c8f59554c289ce474ffb481fd"
+    },
+    {
+      "path": "mod/parts/wp_a_0883_l.partsbnd.dcx",
+      "size": 620832,
+      "sha256": "46a3310f73da645a9f3dd1ce775ea502abcb8a197630fd8a4e6c79a4b8274cbe"
+    },
+    {
+      "path": "mod/parts/wp_a_0884.partsbnd.dcx",
+      "size": 2053376,
+      "sha256": "925f2a8ea2a5f5d3dcce0456451faa5844e84e39367738081c9a31b6cd207dd6"
+    },
+    {
+      "path": "mod/parts/wp_a_0884_l.partsbnd.dcx",
+      "size": 621120,
+      "sha256": "d2f0ec943043a331fc8b328002bf583d3abb9ce34b5cf197c8a5039e8ce5ebaa"
+    },
+    {
+      "path": "mod/parts/wp_a_0940.partsbnd.dcx",
+      "size": 2044320,
+      "sha256": "7d426851d31411304dd4e229b0a8df985fa90e3541dcb1d51f5a7f8700c0420a"
+    },
+    {
+      "path": "mod/parts/wp_a_0940_l.partsbnd.dcx",
+      "size": 712352,
+      "sha256": "df417d942085eaf6cddcc9f603f26eb434b25ebb82de11af25337244c58bdf9a"
+    },
+    {
+      "path": "mod/parts/wp_a_0941.partsbnd.dcx",
+      "size": 1765568,
+      "sha256": "c1e100322a867484d92e957511a72cb8142ff1dd516cc04cb710efb3a109c145"
+    },
+    {
+      "path": "mod/parts/wp_a_0941_l.partsbnd.dcx",
+      "size": 683648,
+      "sha256": "a1f83dbea0b19ad67fdff9df645fc5737a2ebf6da1c00fedc9c4904191625369"
+    },
+    {
+      "path": "mod/parts/wp_a_0942.partsbnd.dcx",
+      "size": 2005840,
+      "sha256": "461c153cafdbe080ca4541fdfb24888bc1fc74d041839613d7a7f7ef906fd5d8"
+    },
+    {
+      "path": "mod/parts/wp_a_0942_l.partsbnd.dcx",
+      "size": 634496,
+      "sha256": "00a0651713ab05644a90d71b67b65559e07b29ee4a12244b786f52a76bb0e42f"
+    },
+    {
+      "path": "mod/parts/wp_a_0943.partsbnd.dcx",
+      "size": 2173104,
+      "sha256": "cd76ba3270e17d70b2f6139111f33cff0ec3fe0e281363a9c32950fb0cc47eb2"
+    },
+    {
+      "path": "mod/parts/wp_a_0943_l.partsbnd.dcx",
+      "size": 982912,
+      "sha256": "22da6d26fa8be18725c1deb4cc0426d6059c1195729d2257570255157ab04ba3"
+    },
+    {
+      "path": "mod/parts/wp_a_0944.partsbnd.dcx",
+      "size": 1970016,
+      "sha256": "7a4174e2e66a1aae166fb94dc7c98a1da1cf60ef42acdde84fbfe4c774d4dd13"
+    },
+    {
+      "path": "mod/parts/wp_a_0944_l.partsbnd.dcx",
+      "size": 617824,
+      "sha256": "d4436a46f22fbabdec50ff3441e4f504783e11b759b7b5726a8340c7a448b187"
+    },
+    {
+      "path": "mod/parts/wp_a_0945.partsbnd.dcx",
+      "size": 1991808,
+      "sha256": "69bf5a18e7a96e871d0955942cc1e72f43c06aa26e282239052209d12d6d81a9"
+    },
+    {
+      "path": "mod/parts/wp_a_0945_l.partsbnd.dcx",
+      "size": 615552,
+      "sha256": "9869a35da7343a85e8a99fd86032ea8c2ddd5bb2859733f0fc3ff94f80fe6606"
+    },
+    {
+      "path": "mod/parts/wp_a_1023.partsbnd.dcx",
+      "size": 2169168,
+      "sha256": "979a388e3279875b77b4592e1d36d39f86346b7c59a168a2e7ace37cee76bcef"
+    },
+    {
+      "path": "mod/parts/wp_a_1023_l.partsbnd.dcx",
+      "size": 696784,
+      "sha256": "87379f215fc1e7763b84a72e6b14fc6260747c921e8ee55b90dedf0dd82b0071"
+    },
+    {
+      "path": "mod/parts/wp_a_1024.partsbnd.dcx",
+      "size": 2176880,
+      "sha256": "0bef9ecaabe50bc718e86ec6370afca2e1af5b0ab6bbfe083ca70f25871d41cb"
+    },
+    {
+      "path": "mod/parts/wp_a_1024_l.partsbnd.dcx",
+      "size": 648768,
+      "sha256": "628611fd95b7e6043b7617cc09c5c1b4930d1609d56d941a195ee86b4b19f4e0"
+    },
+    {
+      "path": "mod/parts/wp_a_1025.partsbnd.dcx",
+      "size": 1998096,
+      "sha256": "2e7337ca06836805173375bbfaf2bbe5fcf5cc0508af84f31c8a3343d369f92b"
+    },
+    {
+      "path": "mod/parts/wp_a_1025_l.partsbnd.dcx",
+      "size": 645952,
+      "sha256": "561a53d6b46a39fd877126e0cb5f34ae843213b2d6b14c059438e4f35fb9e95d"
+    },
+    {
+      "path": "mod/parts/wp_a_1059.partsbnd.dcx",
+      "size": 1798096,
+      "sha256": "abf0079d60d964e20490663c76b54f4d8e4307c59a308871d2e3e93fbf599676"
+    },
+    {
+      "path": "mod/parts/wp_a_1059_l.partsbnd.dcx",
+      "size": 533504,
+      "sha256": "011cad74ff44ab414bfcae917bc676cfeedf3fb70d84f8131bd04e8c92ff9aac"
+    },
+    {
+      "path": "mod/parts/wp_a_1111.partsbnd.dcx",
+      "size": 2190656,
+      "sha256": "5675ce86076bf79a03f546f3f783ff882946bfb8dee9bbb512b1303110951eaf"
+    },
+    {
+      "path": "mod/parts/wp_a_1111_l.partsbnd.dcx",
+      "size": 686432,
+      "sha256": "5db62a2197884b8b43d0c2b7d5ea81efbc64fa2378e672eb6876007d62e52435"
+    },
+    {
+      "path": "mod/parts/wp_a_1112.partsbnd.dcx",
+      "size": 1717552,
+      "sha256": "0d75132f863874e63d85319bcfc074daf36a201425a1a39979c24ed82f6fdec5"
+    },
+    {
+      "path": "mod/parts/wp_a_1112_l.partsbnd.dcx",
+      "size": 498304,
+      "sha256": "ccd4190c40186d99a1a3c8b1c908cf2090cf15e801dc25c4633a2656cbdeb19e"
+    },
+    {
+      "path": "mod/parts/wp_a_1167.partsbnd.dcx",
+      "size": 2155280,
+      "sha256": "350204ec3937880371dd8746ab1df54e56d41adf5036540fffffe3358af7e6dd"
+    },
+    {
+      "path": "mod/parts/wp_a_1167_l.partsbnd.dcx",
+      "size": 688848,
+      "sha256": "d89173c6bd7a2add2ba6b18550cb824aaebc8dced776d40df98be01aa70104bd"
+    },
+    {
+      "path": "mod/parts/wp_a_1168.partsbnd.dcx",
+      "size": 1714448,
+      "sha256": "d70f180245776bd4a3ad585ec884692c303ec88bea0269f09f7f480b7ce179d0"
+    },
+    {
+      "path": "mod/parts/wp_a_1168_l.partsbnd.dcx",
+      "size": 579072,
+      "sha256": "172c77b2c1b170a8b9f9f861a8772210dff2f7f5301153d381abc3cc32b6a1c4"
+    },
+    {
+      "path": "mod/parts/wp_a_1169.partsbnd.dcx",
+      "size": 2133920,
+      "sha256": "3ba7c10841ca172fede4456ef610124d907204edefa0afb9139d77a80732143d"
+    },
+    {
+      "path": "mod/parts/wp_a_1169_l.partsbnd.dcx",
+      "size": 821344,
+      "sha256": "2ebd8477312a88568010af87b8cc0afd5ce5a57be231f16dcc5fa4aa5232190f"
+    },
+    {
+      "path": "mod/parts/wp_a_1170.partsbnd.dcx",
+      "size": 1321072,
+      "sha256": "b45a5b61654a9ec51771f7c4233bae4985042453743964abb3ff2a9ef662fc81"
+    },
+    {
+      "path": "mod/parts/wp_a_1170_l.partsbnd.dcx",
+      "size": 476688,
+      "sha256": "b93ef0fe573436ff72583b14f90164b69242f83a2c279b38e3dccc5847707686"
+    },
+    {
+      "path": "mod/parts/wp_a_1171.partsbnd.dcx",
+      "size": 1841248,
+      "sha256": "2fe9f68c16217c4cf24bc8da01ff0d1393ef55fe887a26055e5fe1f46bd90842"
+    },
+    {
+      "path": "mod/parts/wp_a_1171_l.partsbnd.dcx",
+      "size": 567696,
+      "sha256": "6c74a37f263fea5a33cedbe4be56dd79f21244e078c5e0f2e61d43029ab0a395"
+    },
+    {
+      "path": "mod/parts/wp_a_1172.partsbnd.dcx",
+      "size": 1997152,
+      "sha256": "76c9757dda830bd70f071c146ea7f09486421885ff81fa06aa033d8cd154d6c6"
+    },
+    {
+      "path": "mod/parts/wp_a_1172_l.partsbnd.dcx",
+      "size": 584016,
+      "sha256": "3de1c29f637ebd14b533fb8a91e4415e6394d162a9f8c4159091d04a59117ecb"
+    },
+    {
+      "path": "mod/parts/wp_a_1209.partsbnd.dcx",
+      "size": 2898080,
+      "sha256": "5a9121e1d87dc196e5cdc8f76715edce3812d1b42e9c6bff0696e485ac280570"
+    },
+    {
+      "path": "mod/parts/wp_a_1209_l.partsbnd.dcx",
+      "size": 1570512,
+      "sha256": "2f48fb3beb41cb437c270bfdc9b94d42fe4ec7656413b76bb0003aa0f72dbfee"
+    },
+    {
+      "path": "mod/parts/wp_a_1257.partsbnd.dcx",
+      "size": 2593584,
+      "sha256": "9fa5b89394ba45c3086c24ec2087a47d3e732d3f97b170186ab0bd266a27463f"
+    },
+    {
+      "path": "mod/parts/wp_a_1257_l.partsbnd.dcx",
+      "size": 1080816,
+      "sha256": "8805ca0428e636c9b131c9cd5f5ec6df9c9404d03eb50e631b3efea68bcdf553"
+    },
+    {
+      "path": "mod/parts/wp_a_1337.partsbnd.dcx",
+      "size": 1710960,
+      "sha256": "1f1ec47ef7fc890fa5d0dd2a7c751867aefc314f46dc038e5d9e8e1a46c7e355"
+    },
+    {
+      "path": "mod/parts/wp_a_1337_l.partsbnd.dcx",
+      "size": 499488,
+      "sha256": "1d2a34229446e8b95b58863843ac966857d9a6bba655f94d03f197e531cddc05"
+    },
+    {
+      "path": "mod/parts/wp_a_1338.partsbnd.dcx",
+      "size": 2020720,
+      "sha256": "5c57d6802d6ce366ef31b172be1304cb60990c1a2233ee18fab7fb5319ca1827"
+    },
+    {
+      "path": "mod/parts/wp_a_1338_l.partsbnd.dcx",
+      "size": 626368,
+      "sha256": "d8737f1dad86d37fe2b0496721568514e06e2ca9ca8f0f190be0994a732632e3"
+    },
+    {
+      "path": "mod/parts/wp_a_1343.partsbnd.dcx",
+      "size": 1788160,
+      "sha256": "d29e158109ef9e6593bcc784d3ed8daf3ecf5b90fcfa1e6b6641914c3f230c79"
+    },
+    {
+      "path": "mod/parts/wp_a_1343_l.partsbnd.dcx",
+      "size": 503984,
+      "sha256": "010f4c23729a2491616853712e5d7a4ffa1a95551c4610dbd364bb8ffcc91a62"
+    },
+    {
+      "path": "mod/parts/wp_a_1344.partsbnd.dcx",
+      "size": 2404672,
+      "sha256": "f383bed050c2545cb3f2f31dfab62689a512df4d6dc842e52c6f820b1eb25505"
+    },
+    {
+      "path": "mod/parts/wp_a_1344_l.partsbnd.dcx",
+      "size": 905312,
+      "sha256": "79e5f0e0fc1c671882903f700e480bf7bdbaef082540cb44d85b1cf9a505246d"
+    },
+    {
+      "path": "mod/parts/wp_a_1345.partsbnd.dcx",
+      "size": 1499120,
+      "sha256": "6254fbf5e07e2fa1cc5440f659a08db5697e369480f9009065fb0b4ed11cf86f"
+    },
+    {
+      "path": "mod/parts/wp_a_1345_l.partsbnd.dcx",
+      "size": 412304,
+      "sha256": "c5be220899e3223095ee4d07c40bb94e4d0753cf4f7ba15e5fe28dde102f3094"
+    },
+    {
+      "path": "mod/parts/wp_a_1370.partsbnd.dcx",
+      "size": 1668624,
+      "sha256": "26e8388d859d2936a90f6d2ec2f1f2b160ca383d9b8529e31b99c1330dc688b1"
+    },
+    {
+      "path": "mod/parts/wp_a_1370_l.partsbnd.dcx",
+      "size": 522544,
+      "sha256": "4a6e7c9b6a9d2270a43c9815aa52c85891dbf0b49d977bf79ac533503b106cbe"
+    },
+    {
+      "path": "mod/parts/wp_a_1421.partsbnd.dcx",
+      "size": 1876592,
+      "sha256": "0deb14eae42ae8a5c3901ba137c78e257c320e66072278c43636f1ed39bd411f"
+    },
+    {
+      "path": "mod/parts/wp_a_1421_l.partsbnd.dcx",
+      "size": 588640,
+      "sha256": "3e1e482206e8e36d37677d02476b3195514fb7cb21829a441c9c3a16a02232b5"
+    },
+    {
+      "path": "mod/parts/wp_a_1422.partsbnd.dcx",
+      "size": 2275200,
+      "sha256": "9320b6f92f0c3ae2c910cee85934efaa88083c3b735f6fdef6124f0fb4512772"
+    },
+    {
+      "path": "mod/parts/wp_a_1422_l.partsbnd.dcx",
+      "size": 1007568,
+      "sha256": "a26827cf050d69e1ae697471f955679d06533b3a5600dd95bb093a131ecd9922"
+    },
+    {
+      "path": "mod/parts/wp_a_1423.partsbnd.dcx",
+      "size": 1975104,
+      "sha256": "89931e336721fc936d1f2b023ccd8086df598ccf125006bf887e46265886128e"
+    },
+    {
+      "path": "mod/parts/wp_a_1423_l.partsbnd.dcx",
+      "size": 654400,
+      "sha256": "7d1c3717dd49c40cd6d38b9a0f3aa5ddbfeaf386db0f7b132e19b4c27aa88bb3"
+    },
+    {
+      "path": "mod/parts/wp_a_1515.partsbnd.dcx",
+      "size": 2275328,
+      "sha256": "dbc2b86ace71217b6de33453c282849e20ba0af44280b42fc0de0fc3b5603f3b"
+    },
+    {
+      "path": "mod/parts/wp_a_1515_l.partsbnd.dcx",
+      "size": 832608,
+      "sha256": "c891d92884e2e1668774d247a8926e0d878ca5f65c1ad550c087668192fedfc6"
+    },
+    {
+      "path": "mod/parts/wp_a_1516.partsbnd.dcx",
+      "size": 2015712,
+      "sha256": "028dc9fecd51baa0cc1a8a8fd7d027a6c5f8b15050c00a8c255551a05a4042bd"
+    },
+    {
+      "path": "mod/parts/wp_a_1516_l.partsbnd.dcx",
+      "size": 661664,
+      "sha256": "c0fcec40a275e3b15414729c18f03dc3eef62a429f0aabd6bc091684af6258b8"
+    },
+    {
+      "path": "mod/parts/wp_a_1517.partsbnd.dcx",
+      "size": 2053408,
+      "sha256": "41b7778d4e5f148e726e9cfb238807ae2fdb7f4d4d38b0e09afd12c600427ab4"
+    },
+    {
+      "path": "mod/parts/wp_a_1517_l.partsbnd.dcx",
+      "size": 610064,
+      "sha256": "95122fe0f4cd4e29fd904f3b4ad6e7ae900045ddcbd50d8b5e8c774250dc3c20"
+    },
+    {
+      "path": "mod/parts/wp_a_1530.partsbnd.dcx",
+      "size": 1681584,
+      "sha256": "413f1ed3dbed736e87dadb5a00c7371d6286dd12a0790202b06ca768bd3d5ed8"
+    },
+    {
+      "path": "mod/parts/wp_a_1530_l.partsbnd.dcx",
+      "size": 472624,
+      "sha256": "858d2966d16b69745f770abcc211991f457d478255dbf8d3854793dcd98c87ac"
+    },
+    {
+      "path": "mod/parts/wp_a_1531.partsbnd.dcx",
+      "size": 1847456,
+      "sha256": "d4e99244cf5d2a86ae90d81b0c2ad687000c5102a6bf094f6abe1434ee3953b9"
+    },
+    {
+      "path": "mod/parts/wp_a_1531_l.partsbnd.dcx",
+      "size": 519472,
+      "sha256": "7447e33c834376b747ad8caf12812c9f711edfb025b4dfcc43236f952b36441d"
+    },
+    {
+      "path": "mod/parts/wp_a_1532.partsbnd.dcx",
+      "size": 1722368,
+      "sha256": "23c96981f216896b061ae0f1cb314381099bbd9dc146238b684d292d6f1792a8"
+    },
+    {
+      "path": "mod/parts/wp_a_1532_l.partsbnd.dcx",
+      "size": 485616,
+      "sha256": "2d99bebe69c959fbfb13cb63000120f288ca4b35bfffc53881abe4dc936a3c26"
+    },
+    {
+      "path": "mod/parts/wp_a_1533.partsbnd.dcx",
+      "size": 1685024,
+      "sha256": "c5d40a378e8cf94a7841042da3e1919b946b5bf7fdcd6c57c1e9eceab7863eeb"
+    },
+    {
+      "path": "mod/parts/wp_a_1533_l.partsbnd.dcx",
+      "size": 475280,
+      "sha256": "5a6f804dd1491d135285d160091b5cbaa99a3f28acf5f9285e05a94b9564b949"
+    },
+    {
+      "path": "mod/parts/wp_a_1534.partsbnd.dcx",
+      "size": 1718256,
+      "sha256": "a2bf9afa17cae84459b99036941b5bf84b5d3850a6ff9cd6eb9dc97a31d7591b"
+    },
+    {
+      "path": "mod/parts/wp_a_1534_l.partsbnd.dcx",
+      "size": 488784,
+      "sha256": "bf6bdcd8e85abc75de6bcb838f7b6ebc16bd64d48568ea25955a722a08c87884"
+    },
+    {
+      "path": "mod/parts/wp_a_1550.partsbnd.dcx",
+      "size": 1808560,
+      "sha256": "16025f3b27daff41ae32e387e05e6da6c52e2d5f22230e8de1e1c79d1c066fcd"
+    },
+    {
+      "path": "mod/parts/wp_a_1550_l.partsbnd.dcx",
+      "size": 493328,
+      "sha256": "049119f11c40946dc66cb0848f1b8b21950d522628cd9a5972aca88ca4b93bcc"
+    },
+    {
+      "path": "mod/parts/wp_a_1551.partsbnd.dcx",
+      "size": 1906832,
+      "sha256": "3b49ac830387236e15eaff7da1a7b3ffa17819a6564d6a7ad51ff56184f671db"
+    },
+    {
+      "path": "mod/parts/wp_a_1551_l.partsbnd.dcx",
+      "size": 525184,
+      "sha256": "6abdbd9f12bc81f8554df0140ea5aff324af35632c927a5c8928c34aa00eeccf"
+    },
+    {
+      "path": "mod/parts/wp_a_1552.partsbnd.dcx",
+      "size": 2048112,
+      "sha256": "66ef8e7294bd4e7d609e8e4330e0e77a733c31fcab07d7cf610febb5efcb0f03"
+    },
+    {
+      "path": "mod/parts/wp_a_1552_l.partsbnd.dcx",
+      "size": 564032,
+      "sha256": "2d6eaa0b8fa846acf71b05d26a0c51d95d052b6ec6841430587c58572808f013"
+    },
+    {
+      "path": "mod/parts/wp_a_1570.partsbnd.dcx",
+      "size": 1666288,
+      "sha256": "fbe5dbd6a25d62f78b101b7f3f58423ee899eddd3a31504423364be6fc6d9669"
+    },
+    {
+      "path": "mod/parts/wp_a_1570_l.partsbnd.dcx",
+      "size": 466400,
+      "sha256": "c1c0755a849246c3bd4bc0b5c62207e8ac61a1cd09035282770a0ec14f00047c"
+    },
+    {
+      "path": "mod/parts/wp_a_1571.partsbnd.dcx",
+      "size": 1775664,
+      "sha256": "5caa1d6251f03f9d6b606572f2a294465e240031cacf015bbc098e2165b34b7f"
+    },
+    {
+      "path": "mod/parts/wp_a_1571_l.partsbnd.dcx",
+      "size": 520032,
+      "sha256": "d3996ad54e5a61b3973c6a87a11623bb9f51784db9ebf5c98b370a7bcde1ac15"
+    },
+    {
+      "path": "mod/parts/wp_a_1572.partsbnd.dcx",
+      "size": 1920896,
+      "sha256": "53a2af19e6887ac24119d5fc869850bc21b42b98b02b4fd099ea0283d99ede74"
+    },
+    {
+      "path": "mod/parts/wp_a_1572_l.partsbnd.dcx",
+      "size": 687056,
+      "sha256": "26756afbde47f807516a4a038ac4c2e29aa5f06bfbbd661fbdde58e376b75942"
+    },
+    {
+      "path": "mod/parts/wp_a_1600.partsbnd.dcx",
+      "size": 2334368,
+      "sha256": "42eaac2a8d7b6e27799ff4242aff8e4a29f568f24f867cbd1372246b1b963101"
+    },
+    {
+      "path": "mod/parts/wp_a_1600_l.partsbnd.dcx",
+      "size": 762672,
+      "sha256": "f81539feb129717dcf8bc979e92e1f4dfaa369ba872af88d38010e8dc94c6c16"
+    },
+    {
+      "path": "mod/parts/wp_a_1601.partsbnd.dcx",
+      "size": 1961376,
+      "sha256": "60dfeabc073ece07d475e175686a06f960db6d6e8b4b90bd09b30c01fcfaed33"
+    },
+    {
+      "path": "mod/parts/wp_a_1601_l.partsbnd.dcx",
+      "size": 609920,
+      "sha256": "c7f0902242c1ee3a05ac39e5c0e1474f37ff357c0da1196de603100feacc4dcb"
+    },
+    {
+      "path": "mod/parts/wp_a_1630.partsbnd.dcx",
+      "size": 1932192,
+      "sha256": "16b75f37addb83070d7886fd62cddaf6fe568686f2df289e188cb139101168c0"
+    },
+    {
+      "path": "mod/parts/wp_a_1630_l.partsbnd.dcx",
+      "size": 785344,
+      "sha256": "ec5ff4d1db96b713811c44fa15029eba864619f7b44aec9c7899f1f725e28195"
+    },
+    {
+      "path": "mod/parts/wp_a_1631.partsbnd.dcx",
+      "size": 2162720,
+      "sha256": "a5a33899b3f796a44f2ef57898a626ee640be83e90c152b556b3b33fc1b62df8"
+    },
+    {
+      "path": "mod/parts/wp_a_1631_l.partsbnd.dcx",
+      "size": 847040,
+      "sha256": "07bb4de422f68bfc8bc82aba31e81708aa4dd60d50693431470916c67e95761b"
+    },
+    {
+      "path": "mod/parts/wp_a_1650.partsbnd.dcx",
+      "size": 1945264,
+      "sha256": "cc0d8dca6149c7c54ef3b09f5e967ee783832086d610c3d0c4125126bc9bb1a9"
+    },
+    {
+      "path": "mod/parts/wp_a_1650_l.partsbnd.dcx",
+      "size": 640976,
+      "sha256": "fa54f3758898a430b0e1a4a9c8e145e562cf3beb9cf5d5a74a33a1c75d4bffdb"
+    },
+    {
+      "path": "mod/parts/wp_a_1670.partsbnd.dcx",
+      "size": 1987488,
+      "sha256": "d70253d4735e548fc36ad68e4ac24a5fa5be838a53fe6ffc5cd0259ef6ba4217"
+    },
+    {
+      "path": "mod/parts/wp_a_1670_l.partsbnd.dcx",
+      "size": 719424,
+      "sha256": "fe0272a8cd1e8afe6777d2237f685942f807ec93c651935f476954a8f417eb7f"
+    },
+    {
+      "path": "mod/parts/wp_a_1671.partsbnd.dcx",
+      "size": 1942240,
+      "sha256": "8250ec908f0fc9df993f9eca4252721df357387259425bfee7f4b50dbea6ae8b"
+    },
+    {
+      "path": "mod/parts/wp_a_1671_l.partsbnd.dcx",
+      "size": 680368,
+      "sha256": "099968de04fafd219d05bf5bdeddfd046411605f2bf8f162c546675906f3d601"
+    },
+    {
+      "path": "mod/parts/wp_a_1672.partsbnd.dcx",
+      "size": 2008144,
+      "sha256": "4c5fdf78c88815a5c0c44d61bbde1722159d813fe0e58aa1c93337c1feb7b3e5"
+    },
+    {
+      "path": "mod/parts/wp_a_1672_l.partsbnd.dcx",
+      "size": 652096,
+      "sha256": "fa766eaf889972defacb970693bae67549e9e9c300da004330defa12ab2f2e79"
+    },
+    {
+      "path": "mod/parts/wp_a_1680.partsbnd.dcx",
+      "size": 1731136,
+      "sha256": "695b24a50efccd8c461c969b4b9faf87a43efd3bf0efe4de9fcbbf0a1666c89f"
+    },
+    {
+      "path": "mod/parts/wp_a_1680_l.partsbnd.dcx",
+      "size": 498736,
+      "sha256": "cb6a9cfbd4c0c763558c6c3bd7657bd7c7b8fbd7308907e90aac9b490c16090f"
+    },
+    {
+      "path": "mod/parts/wp_a_1681.partsbnd.dcx",
+      "size": 1267504,
+      "sha256": "ef1967e70dd6069501df34aaade3bb3bb3250ec304ed6ef8d8526c091ef96ad5"
+    },
+    {
+      "path": "mod/parts/wp_a_1681_l.partsbnd.dcx",
+      "size": 381600,
+      "sha256": "45cbba119351591fa3f9bfa2f6a25fe58499cc908e7769dfbbd23a6aae509afd"
+    },
+    {
+      "path": "mod/parts/wp_a_2046.partsbnd.dcx",
+      "size": 1928064,
+      "sha256": "a4b7dafb9b1da81733d5cf844e209894dd0717abf0be32a6a5a62824451f5fd0"
+    },
+    {
+      "path": "mod/parts/wp_a_2046_l.partsbnd.dcx",
+      "size": 549760,
+      "sha256": "0665836c68772c7b7b5d5c36b49f1057dfbfbd3db4eb231c84d2fdb5ee284798"
+    },
+    {
+      "path": "mod/parts/wp_a_2047.partsbnd.dcx",
+      "size": 1930016,
+      "sha256": "82a8374ace323159c13e21bb9105856e91cf20bed81c20ac6c39cf5ec304a63e"
+    },
+    {
+      "path": "mod/parts/wp_a_2047_l.partsbnd.dcx",
+      "size": 557712,
+      "sha256": "1e9fe8f9856302f035c1938a93a4a0cbc47b6d78606b8bdd401f164dd9959f3e"
+    },
+    {
+      "path": "mod/parts/wp_a_2048.partsbnd.dcx",
+      "size": 2057968,
+      "sha256": "1af2abb260146dd5ca4ece25973647298c878827b1700fd54ff3b1a11f9da971"
+    },
+    {
+      "path": "mod/parts/wp_a_2048_l.partsbnd.dcx",
+      "size": 608000,
+      "sha256": "3a919b094829610bf646600bdd634799536d30339fcac5649df3aa8c5afd4efa"
+    },
+    {
+      "path": "mod/parts/wp_a_2049.partsbnd.dcx",
+      "size": 2178192,
+      "sha256": "55455ebe9b1a349cc6e38f75c96e60be85f74b236368ac2e1b4db25747f4656a"
+    },
+    {
+      "path": "mod/parts/wp_a_2049_l.partsbnd.dcx",
+      "size": 685504,
+      "sha256": "b9d6067212a7b74af0b6337fb20e4dbee4845977ccd5d3b1473ba8a4b4c8ac36"
+    },
+    {
+      "path": "mod/parts/wp_a_2120.partsbnd.dcx",
+      "size": 1932256,
+      "sha256": "7777f0220af42284669e78eb533bd4a15476bf7bdfe974569c8322b6a8c67709"
+    },
+    {
+      "path": "mod/parts/wp_a_2120_l.partsbnd.dcx",
+      "size": 507184,
+      "sha256": "52eeba2ce037b5988ef31eb3e43691551ae5887d536dd15306dc4e3aaf702a7d"
+    },
+    {
+      "path": "mod/parts/wp_a_2229.partsbnd.dcx",
+      "size": 1954928,
+      "sha256": "0ecb6e0c789ac5b5c22eaa76360977ff1838ab3ee7fc2544066bb3c6961505bf"
+    },
+    {
+      "path": "mod/parts/wp_a_2229_l.partsbnd.dcx",
+      "size": 569344,
+      "sha256": "29f78473ad3aa466f57f2488b2da78c8d45ca7a8eaf909fc848d6fe35f99e8e3"
+    },
+    {
+      "path": "mod/parts/wp_a_2230.partsbnd.dcx",
+      "size": 1937280,
+      "sha256": "f37ea366e797f7249746c36cee4fb4054bed4cf4dad130064ea9e07222ab069c"
+    },
+    {
+      "path": "mod/parts/wp_a_2230_l.partsbnd.dcx",
+      "size": 533984,
+      "sha256": "5b2da0514869282bc63c2b212576bee80ed531186b6123fe5b9c3e02afb1ee06"
+    },
+    {
+      "path": "mod/parts/wp_a_3009.partsbnd.dcx",
+      "size": 1939808,
+      "sha256": "38bb7176e8b9a93ffbc3a4b64a3010737929f3ff2d47575e521dd0fad2e96567"
+    },
+    {
+      "path": "mod/parts/wp_a_3009_l.partsbnd.dcx",
+      "size": 592464,
+      "sha256": "7e271f9bb8ce08ac2be0aa4edc853020bffca99ba8c64084eedbb5a5f42213e9"
+    },
+    {
+      "path": "mod/parts/wp_a_3011.partsbnd.dcx",
+      "size": 1903472,
+      "sha256": "abda0794cdc845e1d6026b4c6f82b6b3203ae06092d20097a4079cc80efdc04a"
+    },
+    {
+      "path": "mod/parts/wp_a_3011_l.partsbnd.dcx",
+      "size": 616304,
+      "sha256": "55119d460beb073c98cb4111a1e12d60f07b094eb328365c1dac79c287bb9f91"
+    },
+    {
       "path": "mod/regulation.bin",
-      "size": 1994864,
-      "sha256": "e1ae475393bf306808e6a45fa49d4cb352b9db1b1bf9796b2dc8a95205a48495"
+      "size": 2186576,
+      "sha256": "4ed26dab2ee89035505e6e636949540353b6b5b45d6ef85ea23f40ac6bd6029e"
     },
     {
       "path": "mod/script/talk/m10_00_00_00.talkesdbnd.dcx",
-      "size": 371392,
-      "sha256": "5f0bf915a706561617de51f5562290a59f313efd1b0d14c0ab7a92b0c81e9078"
+      "size": 374976,
+      "sha256": "1ac7ed9896ca9f0cba85e2fa4e089c9d9bf942900ee4fa7fa0424bc082b69d20"
+    },
+    {
+      "path": "mod/sfx/sfxbnd_commoneffects.ffxbnd.dcx",
+      "size": 87549664,
+      "sha256": "59757b0787c8a6e38f0c36d002e6df523ac340680bc1aa2d54f130010db287c8"
+    },
+    {
+      "path": "mod/shader/shaderbdle.shaderbdlebnd.dcx",
+      "size": 323844064,
+      "sha256": "20feafcc71948f02d56ac183725dea23b54524c57b09a4f387efdc5a5b7ea7ed"
     },
     {
       "path": "natives/appearance-reference.bin",
@@ -9596,19 +10836,44 @@
       "sha256": "d077d4d730791992bccfe7919edf7999e2565065577e3ac2b1f8ea6d17a9d6ee"
     },
     {
-      "path": "natives/face-runtime-data.bin",
-      "size": 1945936,
-      "sha256": "ff20b014a2295dfa5df5620ebea2c42729ec7e7ffaf454187d2a54a7a7c7c60b"
-    },
-    {
       "path": "natives/brow-runtime-data.bin",
       "size": 992648,
       "sha256": "f70443c8f373e8012d76e2a02609d0f0c02f8124a7d3f29cb1a71fec0047d86d"
     },
     {
-      "path": "natives/lash-runtime-data.bin",
-      "size": 2880612,
-      "sha256": "0fc9f0287ae70a736183b4e77638732ca945d744f4e710b7f39cdd511e186df4"
+      "path": "natives/chr_creator_load.dll",
+      "size": 168960,
+      "sha256": "bfe747a5e2d8756c09b70a849eb1fd8e71fd0c9a98ec4115a9cf5b919141cca6"
+    },
+    {
+      "path": "natives/chr_face_render.dll",
+      "size": 1068032,
+      "sha256": "57078079c888a510c9eb63c148e6747b3fc01ef963d8dc02cda921b5659b21fb"
+    },
+    {
+      "path": "natives/chr_hero11.dll",
+      "size": 306176,
+      "sha256": "214023ba67fe92979797f6483600929ebebb0f525c10e2493c41b389600be54a"
+    },
+    {
+      "path": "natives/chr_preview.dll",
+      "size": 148992,
+      "sha256": "cd0fe2eda2f98e98693d7de34436db87ea6f63438b185e2e0ff5afe0be6c004d"
+    },
+    {
+      "path": "natives/chr_render_budget.dll",
+      "size": 156672,
+      "sha256": "92df4f7bc849679b1afaab3e4410620feb10b5b441aa5b3205b9a0173dc90fdb"
+    },
+    {
+      "path": "natives/chr_throw_trace.dll",
+      "size": 140800,
+      "sha256": "139e9141e2b1ff29d9d2be80642a0f035b058ea0ad06e2e7adc0549b99d63a36"
+    },
+    {
+      "path": "natives/face-runtime-data.bin",
+      "size": 1945936,
+      "sha256": "ff20b014a2295dfa5df5620ebea2c42729ec7e7ffaf454187d2a54a7a7c7c60b"
     },
     {
       "path": "natives/faces/fg_a_0100.bin",
@@ -9699,6 +10964,11 @@
       "path": "natives/faces/fg_a_0152.bin",
       "size": 1939536,
       "sha256": "0469dc2046e9117a3fe9bf3e24412bd26695e44e448d5ee387abc1f708e8e636"
+    },
+    {
+      "path": "natives/lash-runtime-data.bin",
+      "size": 2880612,
+      "sha256": "0fc9f0287ae70a736183b4e77638732ca945d744f4e710b7f39cdd511e186df4"
     },
     {
       "path": "natives/styles/fg_a_1500.bin",
@@ -9916,39 +11186,114 @@
       "sha256": "e08af3dd9d7be2655e2f245fa2bfc316aa8c6af74a3f2dc7cb0598f96c769317"
     },
     {
-      "path": "natives/chr_creator_load.dll",
-      "size": 168960,
-      "sha256": "f0810b777ef0aea831ff8857ce1f68e186d5cfd2ce42050ed561acba9708dd82"
-    },
-    {
-      "path": "natives/chr_face_render.dll",
-      "size": 1049088,
-      "sha256": "56b17000424d8f768874acdf789efec7f24392230fe4e6d5e17278718037d2e9"
-    },
-    {
-      "path": "natives/chr_hero11.dll",
-      "size": 275968,
-      "sha256": "889d79a96cbbee52995a38ac50ee65a05bef48287d0711689ea0b5a7a8f0ba02"
-    },
-    {
-      "path": "natives/chr_preview.dll",
-      "size": 148992,
-      "sha256": "392ca37617422e6ee8c031e1ff3a1d06622b35e8642942c9c99a8a71f98e8181"
-    },
-    {
-      "path": "natives/chr_render_budget.dll",
-      "size": 156672,
-      "sha256": "646a54d8f94dc09cc8ca1901b094c4c5042ac84a671c729893586237551cda1c"
-    },
-    {
-      "path": "natives/chr_throw_trace.dll",
-      "size": 148480,
-      "sha256": "ec8ce5b683e56263ef5f782b47d7bc0df77f3d949bb3adaebb0c892fc2232c58"
-    },
-    {
       "path": "README.txt",
-      "size": 6669,
-      "sha256": "0337a33e92df14e8633085f02754408b7c79dae1aafa21f168b33f36a8baec3b"
+      "size": 5660,
+      "sha256": "616296377b85c4a1b011fbe0fad2a81163d0b9cae9489919a301d79c5711fec2"
     }
-  ]
+  ],
+  "additionalEldenRingBuilds": [
+    {
+      "sources": [
+        {
+          "size": 2045728,
+          "sha256": "b8cdab84c0772f66811fdc5176a381877ca6657b37d420cc2c1562a90d63870e",
+          "path": "regulation.bin"
+        },
+        {
+          "size": 1107200,
+          "sha256": "0686d2b966774a63772347d49ee84ce63c98a528865f6fca783023bb1d6059d7",
+          "path": "Data0.bhd"
+        },
+        {
+          "size": 6157568,
+          "sha256": "403849069a7faad30e2c9bda68ea085dbb8e7d8dae4f7e4a96584feb3b101db1",
+          "path": "Data1.bhd"
+        },
+        {
+          "size": 7225088,
+          "sha256": "91bf7294b31a9006ccc8f2b2ca0247d082dc990c05c5536f0f3f1bcbf35b1f67",
+          "path": "Data2.bhd"
+        },
+        {
+          "size": 378112,
+          "sha256": "752c756af40b27ba3eef376cb723bc8d317e3f93a4dd9fa2fdd88895c67979c4",
+          "path": "Data3.bhd"
+        },
+        {
+          "size": 1394432,
+          "sha256": "bf77c34aff59ca95e83ec500ba223bddc4dd910604a93a3679d45d23ced88858",
+          "path": "DLC.bhd"
+        }
+      ],
+      "archiveSizes": [
+        {
+          "size": 11829420163,
+          "path": "Data0.bdt"
+        },
+        {
+          "size": 13922502080,
+          "path": "Data1.bdt"
+        },
+        {
+          "size": 20656373062,
+          "path": "Data2.bdt"
+        },
+        {
+          "size": 2857866608,
+          "path": "Data3.bdt"
+        },
+        {
+          "size": 15741964105,
+          "path": "DLC.bdt"
+        }
+      ]
+    }
+  ],
+  "archiveSizes": {
+    "eldenRing": [
+      {
+        "size": 11829420131,
+        "path": "Data0.bdt"
+      },
+      {
+        "size": 13922502080,
+        "path": "Data1.bdt"
+      },
+      {
+        "size": 20656373062,
+        "path": "Data2.bdt"
+      },
+      {
+        "size": 2857866608,
+        "path": "Data3.bdt"
+      },
+      {
+        "size": 15741964105,
+        "path": "DLC.bdt"
+      }
+    ],
+    "nightreign": [
+      {
+        "size": 5541093213,
+        "path": "data0.bdt"
+      },
+      {
+        "size": 5592094255,
+        "path": "data1.bdt"
+      },
+      {
+        "size": 6024581435,
+        "path": "data2.bdt"
+      },
+      {
+        "size": 2858786848,
+        "path": "data3.bdt"
+      },
+      {
+        "size": 882353621,
+        "path": "dlc01.bdt"
+      }
+    ]
+  },
+  "recipeSha256": "c9785c7b09bcd04385a50f49f0ef707bdf56b02bbbd1e9fa896b8092c010835b"
 }

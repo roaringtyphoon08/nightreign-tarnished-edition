@@ -1,4 +1,4 @@
-Set-StrictMode -Version Latest
+﻿Set-StrictMode -Version Latest
 $ErrorActionPreference = 'Stop'
 
 function Assert-PlainPath([string]$Path) {
@@ -18,7 +18,7 @@ function Assert-PlainPath([string]$Path) {
     return $full
 }
 
-function Resolve-ChildFile([string]$Root, [string]$Relative) {
+function Assert-RelativePath([string]$Relative) {
     if ([string]::IsNullOrWhiteSpace($Relative) -or $Relative.Contains('\') -or
         $Relative -match '[<>:"|?*\x00-\x1f]' -or $Relative.StartsWith('/')) {
         throw 'Invalid relative payload path.'
@@ -29,12 +29,27 @@ function Resolve-ChildFile([string]$Root, [string]$Relative) {
             throw 'Invalid Windows payload filename.'
         }
     }
+}
+
+function Resolve-ChildFile([string]$Root, [string]$Relative) {
+    Assert-RelativePath $Relative
     $base = (Assert-PlainPath $Root).TrimEnd('\', '/') + [IO.Path]::DirectorySeparatorChar
     $full = Assert-PlainPath (Join-Path $base $Relative)
     if (-not $full.StartsWith($base, [StringComparison]::OrdinalIgnoreCase)) {
         throw 'Payload path leaves its directory.'
     }
     return $full
+}
+
+function Test-SourcePackage([string]$Release) {
+    $marker = Resolve-ChildFile $Release 'source-test.json'
+    $manifest = Resolve-ChildFile $Release 'payload-manifest.json'
+    if (-not (Test-Path -LiteralPath $marker -PathType Leaf) -or
+        -not (Test-Path -LiteralPath $manifest -PathType Leaf)) { return $false }
+    $ready = Get-Content -LiteralPath $marker -Raw | ConvertFrom-Json
+    if ($ready.status -cne 'source-test' -or $ready.manifestSha256 -cne 'f27ca8c43ed75ce24df6d6cf22cc8ca3202045d75e539135a3072bd49cc11203' -or
+        $ready.manifestSha256 -cne (Get-FileHash -LiteralPath $manifest).Hash.ToLowerInvariant()) { return $false }
+    return $ready.version -ceq (Get-Content -LiteralPath $manifest -Raw | ConvertFrom-Json).version
 }
 
 function Read-InstallManifest([string]$Path) {
@@ -49,7 +64,7 @@ function Read-InstallManifest([string]$Path) {
     $seen = [Collections.Generic.HashSet[string]]::new([StringComparer]::OrdinalIgnoreCase)
     if (@($m.files).Count -eq 0) { throw 'Installer payload is empty.' }
     foreach ($entry in $m.files) {
-        $null = Resolve-ChildFile $file.DirectoryName $entry.path
+        Assert-RelativePath $entry.path
         if (-not $seen.Add($entry.path) -or $entry.sha256 -notmatch '^[a-f0-9]{64}$' -or
             $entry.size -lt 0 -or $entry.size -gt 2GB) { throw 'Invalid payload inventory.' }
         if ($entry.path -notmatch '^(mod/|natives/|loader/|chr-preview\.me3$|README\.txt$|Launch\.(ps1|cmd)$|licenses/)' -or
@@ -60,9 +75,23 @@ function Read-InstallManifest([string]$Path) {
     foreach ($game in @('eldenRing', 'nightreign')) {
         if (@($m.sources.$game).Count -eq 0) { throw 'Supported source fingerprint is missing.' }
         foreach ($entry in $m.sources.$game) {
-            $null = Resolve-ChildFile $file.DirectoryName $entry.path
+            Assert-RelativePath $entry.path
             if ($entry.sha256 -notmatch '^[a-f0-9]{64}$' -or $entry.size -le 0) {
                 throw 'Invalid source fingerprint.'
+            }
+        }
+    }
+    if ($m.PSObject.Properties['additionalEldenRingBuilds']) {
+        foreach ($build in $m.additionalEldenRingBuilds) {
+            if (@($build.sources).Count -ne @($m.sources.eldenRing).Count -or
+                (Compare-Object @($build.sources.path) @($m.sources.eldenRing.path))) {
+                throw 'Incomplete alternate game inventory.'
+            }
+            foreach ($entry in $build.sources) {
+                Assert-RelativePath $entry.path
+                if ($entry.sha256 -notmatch '^[a-f0-9]{64}$' -or $entry.size -le 0) {
+                    throw 'Invalid alternate source fingerprint.'
+                }
             }
         }
     }
@@ -82,9 +111,42 @@ function Test-Inventory([string]$Root, $Entries) {
 }
 
 function Test-GameSources($Manifest, [string]$EldenRing, [string]$Nightreign) {
-    # Elden Ring supplies assets only; facial processing configuration is bundled.
-    Test-Inventory $EldenRing $Manifest.sources.eldenRing
     Test-Inventory $Nightreign $Manifest.sources.nightreign
+    $checkSizes = $null -ne $Manifest.PSObject.Properties['archiveSizes']
+    $primary = @{sources=$Manifest.sources.eldenRing}
+    if ($checkSizes) { $primary.archiveSizes = $Manifest.archiveSizes.eldenRing }
+    $builds = @($primary)
+    if ($null -ne $Manifest.PSObject.Properties['additionalEldenRingBuilds']) {
+        $builds += @($Manifest.additionalEldenRingBuilds)
+    }
+    $failures = @()
+    foreach ($build in $builds) {
+        try {
+            if (@($build.sources).Count -eq 0 -or
+                (Compare-Object @($primary.sources.path) @($build.sources.path))) {
+                throw 'Incomplete Elden Ring source list.'
+            }
+            Test-Inventory $EldenRing $build.sources
+            if ($checkSizes) {
+                if (Compare-Object @($primary.archiveSizes.path) @($build.archiveSizes.path)) {
+                    throw 'Incomplete Elden Ring archive list.'
+                }
+                Test-ArchiveSizes $EldenRing $build.archiveSizes
+            }
+            return
+        } catch { $failures += $_.Exception.Message }
+    }
+    throw ('Elden Ring does not match a supported build. ' + (($failures | Select-Object -Unique) -join ' '))
+}
+
+function Test-ArchiveSizes([string]$Root, $Entries) {
+    foreach ($archive in $Entries) {
+        $file = Resolve-ChildFile $Root $archive.path
+        if (-not (Test-Path -LiteralPath $file -PathType Leaf) -or
+            (Get-Item -LiteralPath $file).Length -ne $archive.size) {
+            throw "Game archive missing or incomplete: $($archive.path)"
+        }
+    }
 }
 
 function Test-SupportedGames([string]$EldenRing, [string]$Nightreign, [string]$SupportPath) {
@@ -95,16 +157,7 @@ function Test-SupportedGames([string]$EldenRing, [string]$Nightreign, [string]$S
         throw 'Unsupported game compatibility manifest.'
     }
     Test-GameSources $support $EldenRing $Nightreign
-    foreach ($game in @('eldenRing','nightreign')) {
-        $root = if ($game -eq 'eldenRing') { $EldenRing } else { $Nightreign }
-        foreach ($archive in $support.archiveSizes.$game) {
-            $file = Resolve-ChildFile $root $archive.path
-            if (-not (Test-Path -LiteralPath $file -PathType Leaf) -or
-                (Get-Item -LiteralPath $file).Length -ne $archive.size) {
-                throw "Game archive missing or incomplete: $($archive.path)"
-            }
-        }
-    }
+    Test-ArchiveSizes $Nightreign $support.archiveSizes.nightreign
     # Archive sizes plus header fingerprints are preflight, not validation of all
     # payload bytes or proof of DLC ownership. The generator must verify inputs.
     return $support
@@ -118,13 +171,15 @@ function Install-PreparedPayload {
           [Parameter(Mandatory)][string]$ManifestPath,
           [Parameter(Mandatory)][string]$Destination,
           [Parameter(Mandatory)][string]$EldenRing,
-          [Parameter(Mandatory)][string]$Nightreign)
+          [Parameter(Mandatory)][string]$Nightreign,
+          [string]$LauncherPayload, [string]$PreparedOverrides)
     if (Get-Process -Name nightreign -ErrorAction SilentlyContinue) { throw 'Save and quit Nightreign before installing.' }
     $m = Read-InstallManifest $ManifestPath
     $payloadRoot = Assert-PlainPath $Payload
+    $runtimeRoot = if ($LauncherPayload) { Assert-PlainPath $LauncherPayload } else { $payloadRoot }
     $target = Assert-PlainPath $Destination
     if (Test-Path -LiteralPath $target) { throw 'Choose a new installation folder; existing installations are preserved.' }
-    foreach ($protected in @($payloadRoot, $EldenRing, $Nightreign,
+    foreach ($protected in @($payloadRoot, $runtimeRoot, $EldenRing, $Nightreign,
             [Environment]::GetFolderPath('ApplicationData'))) {
         $root = (Assert-PlainPath $protected).TrimEnd('\', '/')
         if ($target.Equals($root, [StringComparison]::OrdinalIgnoreCase) -or
@@ -133,7 +188,19 @@ function Install-PreparedPayload {
         }
     }
     Test-GameSources $m $EldenRing $Nightreign
-    Test-Inventory $payloadRoot $m.files
+    if ($m.PSObject.Properties['archiveSizes']) { Test-ArchiveSizes $Nightreign $m.archiveSizes.nightreign }
+    $assets = @($m.files | Where-Object { $_.path -match '^(mod|natives)/' })
+    $runtime = @($m.files | Where-Object { $_.path -notmatch '^(mod|natives)/' })
+    $replacements = @()
+    if ($PreparedOverrides) {
+        $PreparedOverrides = Assert-PlainPath $PreparedOverrides
+        $replacements = @($m.preparedOverrides)
+        $selected = @($assets | Where-Object { $_.path -cin $replacements })
+        if ($selected.Count -ne $replacements.Count) { throw 'Invalid prepared inventory.' }
+        Test-Inventory $PreparedOverrides $selected
+    }
+    Test-Inventory $payloadRoot @($assets | Where-Object { $_.path -cnotin $replacements })
+    Test-Inventory $runtimeRoot $runtime
     $total = ($m.files | Measure-Object -Property size -Sum).Sum
     $drive = [IO.DriveInfo]::new([IO.Path]::GetPathRoot($target))
     if ($drive.AvailableFreeSpace -lt ($total + 256MB)) { throw 'Not enough free space for a verified installation.' }
@@ -144,16 +211,19 @@ function Install-PreparedPayload {
     $null = New-Item -ItemType Directory -Path $stage
     try {
         foreach ($entry in $m.files) {
-            $source = Resolve-ChildFile $payloadRoot $entry.path
+            $sourceRoot = if ($entry.path -cin $replacements) { $PreparedOverrides } elseif ($entry.path -match '^(mod|natives)/') { $payloadRoot } else { $runtimeRoot }
+            $source = Resolve-ChildFile $sourceRoot $entry.path
             $dest = Resolve-ChildFile $stage $entry.path
             $null = [IO.Directory]::CreateDirectory([IO.Path]::GetDirectoryName($dest))
             [IO.File]::Copy($source, $dest, $false)
         }
         Test-Inventory $stage $m.files
-        # A local receipt contains only the installed relative inventory. Do not
-        # copy source paths, account selectors, logs or the development manifest.
-        $receipt = @{ schemaVersion = 1; version = $m.version; catalog = $m.catalog; files = $m.files }
+        # Local receipts need the checked Nightreign folder and its exact hashes.
+        # The launcher never receives the source payload or player information.
+        $receipt = @{ schemaVersion = 1; version = $m.version; catalog = $m.catalog; files = $m.files
+            nightreign = @{ path = (Assert-PlainPath $Nightreign); files = $m.sources.nightreign } }
         $receipt | ConvertTo-Json -Depth 8 | Set-Content -LiteralPath (Join-Path $stage 'install-receipt.json') -Encoding UTF8
+        if (Get-Process nightreign -ErrorAction SilentlyContinue) { throw 'Nightreign opened during installation.' }
         $null = Assert-PlainPath $stage
         $null = Assert-PlainPath $target
         [IO.Directory]::Move($stage, $target)
@@ -204,4 +274,4 @@ function Uninstall-PreparedPayload {
     return [pscustomobject]@{ removedFiles = $remove.Count; modifiedFilesPreserved = $kept }
 }
 
-Export-ModuleMember -Function Assert-PlainPath, Resolve-ChildFile, Read-InstallManifest, Test-Inventory, Test-GameSources, Test-SupportedGames, Install-PreparedPayload, Uninstall-PreparedPayload
+Export-ModuleMember -Function Test-SourcePackage, Assert-PlainPath, Resolve-ChildFile, Read-InstallManifest, Test-Inventory, Test-GameSources, Test-SupportedGames, Install-PreparedPayload, Uninstall-PreparedPayload

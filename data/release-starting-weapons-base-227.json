@@ -1,0 +1,492 @@
+[
+ {
+  "id": 1000000,
+  "name": "Dagger",
+  "class": 1
+ },
+ {
+  "id": 1020000,
+  "name": "Parrying Dagger",
+  "class": 1
+ },
+ {
+  "id": 1090000,
+  "name": "Great Knife",
+  "class": 1
+ },
+ {
+  "id": 2000000,
+  "name": "Longsword",
+  "class": 3
+ },
+ {
+  "id": 2010000,
+  "name": "Short Sword",
+  "class": 3
+ },
+ {
+  "id": 2020000,
+  "name": "Broadsword",
+  "class": 3
+ },
+ {
+  "id": 2050000,
+  "name": "Weathered Straight Sword",
+  "class": 3
+ },
+ {
+  "id": 2230000,
+  "name": "Noble's Slender Sword",
+  "class": 3
+ },
+ {
+  "id": 3000000,
+  "name": "Bastard Sword",
+  "class": 5
+ },
+ {
+  "id": 3020000,
+  "name": "Iron Greatsword",
+  "class": 5
+ },
+ {
+  "id": 3030000,
+  "name": "Lordsworn's Greatsword",
+  "class": 5
+ },
+ {
+  "id": 4000000,
+  "name": "Greatsword",
+  "class": 7
+ },
+ {
+  "id": 4040000,
+  "name": "Zweihander",
+  "class": 7
+ },
+ {
+  "id": 7000000,
+  "name": "Falchion",
+  "class": 9
+ },
+ {
+  "id": 7020000,
+  "name": "Shotel",
+  "class": 9
+ },
+ {
+  "id": 7040000,
+  "name": "Bandit's Curved Sword",
+  "class": 9
+ },
+ {
+  "id": 7140000,
+  "name": "Scimitar",
+  "class": 9
+ },
+ {
+  "id": 8020000,
+  "name": "Dismounter",
+  "class": 11
+ },
+ {
+  "id": 9000000,
+  "name": "Uchigatana",
+  "class": 13
+ },
+ {
+  "id": 10000000,
+  "name": "Twinblade",
+  "class": 14
+ },
+ {
+  "id": 5000000,
+  "name": "Estoc",
+  "class": 15
+ },
+ {
+  "id": 5020000,
+  "name": "Rapier",
+  "class": 15
+ },
+ {
+  "id": 5060000,
+  "name": "Noble's Estoc",
+  "class": 15
+ },
+ {
+  "id": 6020000,
+  "name": "Great \u00c9p\u00e9e",
+  "class": 16
+ },
+ {
+  "id": 14000000,
+  "name": "Battle Axe",
+  "class": 17
+ },
+ {
+  "id": 14010000,
+  "name": "Forked Hatchet",
+  "class": 17
+ },
+ {
+  "id": 14020000,
+  "name": "Hand Axe",
+  "class": 17
+ },
+ {
+  "id": 14030000,
+  "name": "Jawbone Axe",
+  "class": 17
+ },
+ {
+  "id": 15000000,
+  "name": "Greataxe",
+  "class": 19
+ },
+ {
+  "id": 15030000,
+  "name": "Crescent Moon Axe",
+  "class": 19
+ },
+ {
+  "id": 15050000,
+  "name": "Longhaft Axe",
+  "class": 19
+ },
+ {
+  "id": 11000000,
+  "name": "Mace",
+  "class": 21
+ },
+ {
+  "id": 11010000,
+  "name": "Club",
+  "class": 21
+ },
+ {
+  "id": 11030000,
+  "name": "Curved Club",
+  "class": 21
+ },
+ {
+  "id": 11140000,
+  "name": "Stone Club",
+  "class": 21
+ },
+ {
+  "id": 12000000,
+  "name": "Large Club",
+  "class": 23
+ },
+ {
+  "id": 12060000,
+  "name": "Great Mace",
+  "class": 23
+ },
+ {
+  "id": 12080000,
+  "name": "Curved Great Club",
+  "class": 23
+ },
+ {
+  "id": 12140000,
+  "name": "Pickaxe",
+  "class": 23
+ },
+ {
+  "id": 13010000,
+  "name": "Flail",
+  "class": 24
+ },
+ {
+  "id": 16000000,
+  "name": "Short Spear",
+  "class": 25
+ },
+ {
+  "id": 16010000,
+  "name": "Spear",
+  "class": 25
+ },
+ {
+  "id": 16150000,
+  "name": "Iron Spear",
+  "class": 25
+ },
+ {
+  "id": 17060000,
+  "name": "Lance",
+  "class": 28
+ },
+ {
+  "id": 18000000,
+  "name": "Halberd",
+  "class": 29
+ },
+ {
+  "id": 18020000,
+  "name": "Lucerne",
+  "class": 29
+ },
+ {
+  "id": 18030000,
+  "name": "Banished Knight's Halberd",
+  "class": 29
+ },
+ {
+  "id": 18070000,
+  "name": "Vulgar Militia Saw",
+  "class": 29
+ },
+ {
+  "id": 18090000,
+  "name": "Glaive",
+  "class": 29
+ },
+ {
+  "id": 18130000,
+  "name": "Vulgar Militia Shotel",
+  "class": 29
+ },
+ {
+  "id": 19000000,
+  "name": "Scythe",
+  "class": 31
+ },
+ {
+  "id": 21000000,
+  "name": "Caestus",
+  "class": 35
+ },
+ {
+  "id": 21100000,
+  "name": "Katar",
+  "class": 35
+ },
+ {
+  "id": 22000000,
+  "name": "Hookclaws",
+  "class": 37
+ },
+ {
+  "id": 20000000,
+  "name": "Whip",
+  "class": 39
+ },
+ {
+  "id": 23040000,
+  "name": "Duelist Greataxe",
+  "class": 41
+ },
+ {
+  "id": 40000000,
+  "name": "Shortbow",
+  "class": 51
+ },
+ {
+  "id": 40010000,
+  "name": "Misbegotten Shortbow",
+  "class": 51
+ },
+ {
+  "id": 41000000,
+  "name": "Longbow",
+  "class": 51
+ },
+ {
+  "id": 42040000,
+  "name": "Greatbow",
+  "class": 53
+ },
+ {
+  "id": 43000000,
+  "name": "Soldier's Crossbow",
+  "class": 55
+ },
+ {
+  "id": 43020000,
+  "name": "Light Crossbow",
+  "class": 55
+ },
+ {
+  "id": 43030000,
+  "name": "Heavy Crossbow",
+  "class": 55
+ },
+ {
+  "id": 43080000,
+  "name": "Arbalest",
+  "class": 55
+ },
+ {
+  "id": 33000000,
+  "name": "Glintstone Staff",
+  "class": 57
+ },
+ {
+  "id": 33060000,
+  "name": "Demi-Human Queen's Staff",
+  "class": 57
+ },
+ {
+  "id": 33120000,
+  "name": "Digger's Staff",
+  "class": 57
+ },
+ {
+  "id": 33130000,
+  "name": "Astrologer's Staff",
+  "class": 57
+ },
+ {
+  "id": 33200000,
+  "name": "Academy Glintstone Staff",
+  "class": 57
+ },
+ {
+  "id": 34000000,
+  "name": "Finger Seal",
+  "class": 61
+ },
+ {
+  "id": 30000000,
+  "name": "Buckler",
+  "class": 65
+ },
+ {
+  "id": 30030000,
+  "name": "Rickety Shield",
+  "class": 65
+ },
+ {
+  "id": 30040000,
+  "name": "Pillory Shield",
+  "class": 65
+ },
+ {
+  "id": 30070000,
+  "name": "Red Thorn Roundshield",
+  "class": 65
+ },
+ {
+  "id": 30080000,
+  "name": "Scripture Wooden Shield",
+  "class": 65
+ },
+ {
+  "id": 30090000,
+  "name": "Riveted Wooden Shield",
+  "class": 65
+ },
+ {
+  "id": 30100000,
+  "name": "Blue-White Wooden Shield",
+  "class": 65
+ },
+ {
+  "id": 31010000,
+  "name": "Marred Leather Shield",
+  "class": 67
+ },
+ {
+  "id": 31020000,
+  "name": "Marred Wooden Shield",
+  "class": 67
+ },
+ {
+  "id": 31070000,
+  "name": "Round Shield",
+  "class": 67
+ },
+ {
+  "id": 31240000,
+  "name": "Horse Crest Wooden Shield",
+  "class": 67
+ },
+ {
+  "id": 31250000,
+  "name": "Candletree Wooden Shield",
+  "class": 67
+ },
+ {
+  "id": 31260000,
+  "name": "Flame Crest Wooden Shield",
+  "class": 67
+ },
+ {
+  "id": 31270000,
+  "name": "Hawk Crest Wooden Shield",
+  "class": 67
+ },
+ {
+  "id": 31280000,
+  "name": "Beast Crest Heater Shield",
+  "class": 67
+ },
+ {
+  "id": 31290000,
+  "name": "Red Crest Heater Shield",
+  "class": 67
+ },
+ {
+  "id": 31300000,
+  "name": "Blue Crest Heater Shield",
+  "class": 67
+ },
+ {
+  "id": 31310000,
+  "name": "Eclipse Crest Heater Shield",
+  "class": 67
+ },
+ {
+  "id": 31320000,
+  "name": "Inverted Hawk Heater Shield",
+  "class": 67
+ },
+ {
+  "id": 31330000,
+  "name": "Heater Shield",
+  "class": 67
+ },
+ {
+  "id": 32000000,
+  "name": "Dragon Towershield",
+  "class": 69
+ },
+ {
+  "id": 32190000,
+  "name": "Manor Towershield",
+  "class": 69
+ },
+ {
+  "id": 32200000,
+  "name": "Crossed-Tree Towershield",
+  "class": 69
+ },
+ {
+  "id": 32210000,
+  "name": "Inverted Hawk Towershield",
+  "class": 69
+ },
+ {
+  "id": 32290000,
+  "name": "Wooden Greatshield",
+  "class": 69
+ },
+ {
+  "id": 32300000,
+  "name": "Lordsworn's Shield",
+  "class": 69
+ },
+ {
+  "id": 24000000,
+  "name": "Torch",
+  "class": 87
+ },
+ {
+  "id": 24060000,
+  "name": "Beast-Repellent Torch",
+  "class": 87
+ }
+]

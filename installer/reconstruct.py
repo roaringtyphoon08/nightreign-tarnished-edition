@@ -1,4 +1,4 @@
-"""Reconstruct the fixed release from owned game archives, in bounded batches.
+﻿"""Reconstruct the fixed release from owned game archives, in bounded batches.
 
 Only a fresh staging directory is accepted. It is not playable until the caller
 verifies the final inventory and publishes it. No saves or profiles are read.
@@ -45,19 +45,41 @@ def plan(name):
     return json.loads((ROOT/'data'/('release-'+name+'-227.json')).read_text(encoding='utf-8-sig'))
 
 
+def check_game(root, name, builds):
+    # An entire version must match. Never combine headers from two builds.
+    failures = []
+    for build in builds:
+        if not build['sources'] or not build['archiveSizes']:
+            raise ValueError('Missing source fingerprints')
+        for row in build['sources'] + build['archiveSizes']:
+            path = child(root, row['path'])
+            if (not path.is_file() or path.stat().st_size != row['size'] or
+                ('sha256' in row and sha(path) != row['sha256'])):
+                failures.append(row['path'])
+                break
+        else:
+            return
+    raise ValueError(f"{name} files do not match a supported build. Check {', '.join(dict.fromkeys(failures))}.")
+
+
 class Builder:
     def __init__(self, er, nr, output, toolchain):
+        manifest=json.loads((ROOT/'payload-manifest.json').read_text(encoding='utf-8'))
+        if sha(ROOT/'data/content-update.json')!=manifest['recipeSha256']:
+            raise ValueError('Content recipe mismatch. Extract a fresh copy of the ZIP.')
+        for name,digest in json.loads((ROOT/'data/content-update.json').read_text(encoding='utf-8'))['patches'].items():
+            if sha(child(ROOT/'data/patches',name))!=digest:
+                raise ValueError('Invalid update recipe '+name)
         self.games = {'ER': plain(er), 'NR': plain(nr)}
         self.output = plain(output)
         supported=json.loads((ROOT/'installer/supported-games.json').read_text(encoding='utf-8-sig'))
-        for game,key in [('ER','eldenRing'),('NR','nightreign')]:
-            for row in supported['sources'][key]:
-                path=child(self.games[game],row['path'])
-                if path.stat().st_size!=row['size'] or sha(path)!=row['sha256']:
-                    raise ValueError('Unsupported original game file: '+row['path'])
-            for row in supported['archiveSizes'][key]:
-                if child(self.games[game],row['path']).stat().st_size!=row['size']:
-                    raise ValueError('Missing or incomplete game archive: '+row['path'])
+        er_builds = [dict(sources=supported['sources']['eldenRing'],
+                          archiveSizes=supported['archiveSizes']['eldenRing'])]
+        er_builds.extend(supported.get('additionalEldenRingBuilds', []))
+        check_game(self.games['ER'], 'Elden Ring', er_builds)
+        check_game(self.games['NR'], 'Nightreign', [dict(
+            sources=supported['sources']['nightreign'],
+            archiveSizes=supported['archiveSizes']['nightreign'])])
         sys.path.insert(0,str(ROOT/'tools'))
         from build_release_runtime_data import control_order, CONFIG_SHA
         control_order()  # Refuse damaged installer configuration before any reconstruction.
@@ -76,9 +98,9 @@ class Builder:
         self.sources = {(r['game'], r['path']): r for r in plan('sources')['files']}
         self.expected = {r['path']: r for r in plan('mod-outputs')['files']}
         self.expected.update({r['path']: r for r in plan('runtime-inputs')['files']})
-        if len(self.expected) != 1958 or len(self.sources) != 1066:
+        if len(self.expected) != 1974 or len(self.sources) != 1082:
             raise ValueError('Incomplete release recipe')
-        required=sum(r['size'] for r in self.expected.values())+2*1024**3
+        required=2*1024**3+sum(r['size'] for r in self.expected.values())+2*1024**3
         existing=self.output.parent
         while not existing.exists():existing=existing.parent
         if shutil.disk_usage(existing).free<required:
@@ -240,6 +262,10 @@ class Builder:
             self.clean(current);current=dest
         self.publish(current);self.clean(current);self.clean(originals)
 
+        self.build_menus_and_runtime()
+
+    def build_menus_and_runtime(self):
+        nr, er = self.games['NR'], self.games['ER']
         original_nr=self.extract('NR',['script/talk/m10_00_00_00.talkesdbnd.dcx','msg/engus/menu_dlc01.msgbnd.dcx'])
         original_er=self.extract('ER',['script/talk/m11_10_00_00.talkesdbnd.dcx'])
         current=self.new('talk')
@@ -247,7 +273,9 @@ class Builder:
         for command, extra in [
             ('armor-menu-tree',[10008000,ROOT/'data/release-armor-menu-227.json']),
             ('debug-menu',[]),('stats-menu',[10008000]),
-            ('weapon-menu',[10008000,ROOT/'data/release-starting-weapons-227.json',ROOT/'data/release-dormant-powers-227.json']),
+            # Generate the checked 227 baseline first. The expanded lists belong
+            # to the matching content update, which also changes the item labels.
+            ('weapon-menu',[10008000,ROOT/'data/release-starting-weapons-base-227.json',ROOT/'data/release-dormant-powers-base-227.json']),
             ('everdark-menu',[10008440]),('preset-menu',[])]:
             dest=self.new('talk');self.run(command,nr,current,*extra,dest)
             self.clean(current);current=dest
@@ -255,6 +283,9 @@ class Builder:
         self.publish_file(current/relative,relative)
         for folder in (current,original_nr,original_er):self.clean(folder)
         self.convert('release-regulation',nr,nr/'regulation.bin',self.defs['NR'],er/'regulation.bin',self.defs['ER'])
+        originals=self.extract('NR',[r['source'] for r in plan('duchess')['files']])
+        self.convert('release-duchess-assets',nr,originals)
+        self.clean(originals)
         print('Menus, materials, parameters and combat scripts verified',flush=True)
 
         originals=self.extract('ER',[r['source'] for r in plan('geometry')['records']]+['facegen/facegen.fgbnd.dcx'])
@@ -272,8 +303,39 @@ class Builder:
         for name,row in self.expected.items():
             p=child(self.output,name)
             if p.stat().st_size!=row['size'] or sha(p)!=row['sha256']:raise ValueError('Final verification failed: '+name)
-        print('PASS: all 1,902 mod files and 56 renderer inputs reconstructed and verified',flush=True)
+        print('PASS: all 1,918 mod files and 56 renderer inputs reconstructed and verified',flush=True)
 
+
+def update(builder):
+    from pathlib import Path
+    print('Checking original assets for content update', flush=True)
+    plan=json.loads((ROOT/'data/content-update.json').read_text(encoding='utf-8'))
+    dest=builder.output/'mod'
+    orig=builder.new('originals')
+    orig.mkdir()
+    for game in ['NR','ER']:
+        request=builder.new('update-request').with_suffix('.json')
+        request.write_text(json.dumps(plan['sources'][game]))
+        builder.run('release-extract',game,builder.games[game],request,orig/game)
+        print('Verified original '+game+' inputs',flush=True)
+    recipe=ROOT/'data/patches'
+    for name,digest in plan['patches'].items():
+        if sha(child(recipe,name))!=digest:
+            raise ValueError('Invalid recipe '+name)
+    stage=builder.new('reconstructed')
+    command=[builder.tools['data'][0],str(ROOT/'support/tools/Update.dll'),str(recipe),str(orig),str(dest),str(stage),str(builder.games['NR'])]
+    subprocess.run(command,cwd=ROOT,check=True,creationflags=getattr(subprocess,'CREATE_NO_WINDOW',0))
+    for key,row in plan['outputs'].items():
+        p=child(stage,key)
+        if p.stat().st_size!=row['size'] or sha(p)!=row['sha256']:
+            raise ValueError('Update output mismatch '+key)
+    for key in plan['outputs']:
+        target=child(dest,key)
+        target.parent.mkdir(parents=True,exist_ok=True)
+        child(stage,key).replace(target)
+    builder.clean(orig)
+    builder.clean(stage)
+    print('Verified update from original game archives',flush=True)
 
 if __name__=='__main__':
     parser=argparse.ArgumentParser(description=__doc__)
@@ -282,4 +344,6 @@ if __name__=='__main__':
     parser.add_argument('--output',required=True,type=Path)
     parser.add_argument('--toolchain',required=True,type=Path)
     a=parser.parse_args()
-    Builder(a.elden_ring,a.nightreign,a.output,a.toolchain).build()
+    builder=Builder(a.elden_ring,a.nightreign,a.output,a.toolchain)
+    builder.build()
+    update(builder)

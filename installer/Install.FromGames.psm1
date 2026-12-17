@@ -1,4 +1,4 @@
-Set-StrictMode -Version Latest
+﻿Set-StrictMode -Version Latest
 $ErrorActionPreference='Stop'
 Import-Module (Join-Path $PSScriptRoot 'Installer.Core.psm1') -Force
 function Invoke-ReconstructionProcess {
@@ -16,6 +16,7 @@ function Invoke-ReconstructionProcess {
     Write-Output "Reconstruction logs: $stdout and $stderr"
     try {
         $info = New-Object Diagnostics.ProcessStartInfo
+        $info.WorkingDirectory = (Split-Path $PSScriptRoot -Parent)
         $info.FileName = $Python
         $info.Arguments = $quoted -join ' '
         $info.UseShellExecute = $false
@@ -91,6 +92,7 @@ function Complete-GeneratedInstallation {
     $receipt=@{schemaVersion=1;version=$manifest.version;catalog=$manifest.catalog;files=$manifest.files;nightreign=@{path=$game;files=$manifest.sources.nightreign}}
     $receipt|ConvertTo-Json -Depth 8|Set-Content -LiteralPath (Join-Path $stage 'install-receipt.json') -Encoding UTF8
     $null=Assert-PlainPath $stage;$null=Assert-PlainPath $target
+    if(Get-Process nightreign -ErrorAction SilentlyContinue){throw 'Close Nightreign before installation.'}
     [IO.Directory]::Move($stage,$target)
     Write-Output "Installed and verified: $target"
 }
@@ -99,6 +101,7 @@ function Install-FromGames {
     param([Parameter(Mandatory)][string]$EldenRing,[Parameter(Mandatory)][string]$Nightreign,[Parameter(Mandatory)][string]$Destination)
     if(Get-Process nightreign -ErrorAction SilentlyContinue){throw 'Save and quit Nightreign before installing.'}
     $release=Split-Path $PSScriptRoot -Parent
+    if(-not (Test-SourcePackage $release)){throw 'Release validation is incomplete.'}
     $target=Assert-PlainPath $Destination
     if(Test-Path -LiteralPath $target){throw 'Choose a new installation folder. Existing installations are preserved.'}
     foreach($protected in @($release,$EldenRing,$Nightreign,[Environment]::GetFolderPath('ApplicationData'))){

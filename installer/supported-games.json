@@ -123,5 +123,63 @@
         "path": "dlc01.bdt"
       }
     ]
-  }
+  },
+  "additionalEldenRingBuilds": [
+    {
+      "sources": [
+        {
+          "size": 2045728,
+          "sha256": "b8cdab84c0772f66811fdc5176a381877ca6657b37d420cc2c1562a90d63870e",
+          "path": "regulation.bin"
+        },
+        {
+          "size": 1107200,
+          "sha256": "0686d2b966774a63772347d49ee84ce63c98a528865f6fca783023bb1d6059d7",
+          "path": "Data0.bhd"
+        },
+        {
+          "size": 6157568,
+          "sha256": "403849069a7faad30e2c9bda68ea085dbb8e7d8dae4f7e4a96584feb3b101db1",
+          "path": "Data1.bhd"
+        },
+        {
+          "size": 7225088,
+          "sha256": "91bf7294b31a9006ccc8f2b2ca0247d082dc990c05c5536f0f3f1bcbf35b1f67",
+          "path": "Data2.bhd"
+        },
+        {
+          "size": 378112,
+          "sha256": "752c756af40b27ba3eef376cb723bc8d317e3f93a4dd9fa2fdd88895c67979c4",
+          "path": "Data3.bhd"
+        },
+        {
+          "size": 1394432,
+          "sha256": "bf77c34aff59ca95e83ec500ba223bddc4dd910604a93a3679d45d23ced88858",
+          "path": "DLC.bhd"
+        }
+      ],
+      "archiveSizes": [
+        {
+          "size": 11829420163,
+          "path": "Data0.bdt"
+        },
+        {
+          "size": 13922502080,
+          "path": "Data1.bdt"
+        },
+        {
+          "size": 20656373062,
+          "path": "Data2.bdt"
+        },
+        {
+          "size": 2857866608,
+          "path": "Data3.bdt"
+        },
+        {
+          "size": 15741964105,
+          "path": "DLC.bdt"
+        }
+      ]
+    }
+  ]
 }

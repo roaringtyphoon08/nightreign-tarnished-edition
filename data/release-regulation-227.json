@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "nrSha256": "876a3ca279a4561d0c69f81fe5e510c75c59ab9a8a201694f8cf4a42c91e0268",
   "erSha256": "766521f9508de3a3532df61c45a1c2d93340f1ff7ed8306ab20df761712ca2ab",
-  "outputSha256": "e1ae475393bf306808e6a45fa49d4cb352b9db1b1bf9796b2dc8a95205a48495",
+  "outputSha256": "25cdcac31c78c8c4864d86540bde2db93ced8a8a2e6ac9e978c562fb0974129a",
   "iv": "3396179B10F40ABBE737C5E60B2363E5",
   "tables": [
     {
@@ -4956,7 +4956,7 @@
       "name": "EquipParamProtector",
       "typed": true,
       "definitionSha256": "ffe809663b0f199801d106b1c29452f83526c3484c5b81f4a05189f580f736f8",
-      "sha256": "77859d349974f50b1a5e50a7eeee301949ed14766c442dae399bde07d70095ef",
+      "sha256": "cf0efcaf4b0572a19df85103cee586b52e9b84312f11f0d5b8ef86ad72b3d977",
       "rows": [
         {
           "id": 5000000,
@@ -6944,6 +6944,42 @@
             {
               "field": "invisibleFlag_SexVer80",
               "value": 1
+            },
+            {
+              "field": "invisibleFlag_SexVer05",
+              "value": 1
+            },
+            {
+              "field": "invisibleFlag_SexVer06",
+              "value": 1
+            },
+            {
+              "field": "invisibleFlag_SexVer07",
+              "value": 1
+            },
+            {
+              "field": "invisibleFlag_SexVer08",
+              "value": 1
+            },
+            {
+              "field": "invisibleFlag_SexVer09",
+              "value": 1
+            },
+            {
+              "field": "invisibleFlag_SexVer10",
+              "value": 1
+            },
+            {
+              "field": "invisibleFlag_SexVer11",
+              "value": 1
+            },
+            {
+              "field": "invisibleFlag_SexVer12",
+              "value": 1
+            },
+            {
+              "field": "invisibleFlag_SexVer13",
+              "value": 1
             }
           ]
         },
@@ -7042,6 +7078,42 @@
             },
             {
               "field": "invisibleFlag_SexVer80",
+              "value": 1
+            },
+            {
+              "field": "invisibleFlag_SexVer05",
+              "value": 1
+            },
+            {
+              "field": "invisibleFlag_SexVer06",
+              "value": 1
+            },
+            {
+              "field": "invisibleFlag_SexVer07",
+              "value": 1
+            },
+            {
+              "field": "invisibleFlag_SexVer08",
+              "value": 1
+            },
+            {
+              "field": "invisibleFlag_SexVer09",
+              "value": 1
+            },
+            {
+              "field": "invisibleFlag_SexVer10",
+              "value": 1
+            },
+            {
+              "field": "invisibleFlag_SexVer11",
+              "value": 1
+            },
+            {
+              "field": "invisibleFlag_SexVer12",
+              "value": 1
+            },
+            {
+              "field": "invisibleFlag_SexVer13",
               "value": 1
             }
           ]
@@ -7142,6 +7214,42 @@
             {
               "field": "invisibleFlag_SexVer80",
               "value": 1
+            },
+            {
+              "field": "invisibleFlag_SexVer05",
+              "value": 1
+            },
+            {
+              "field": "invisibleFlag_SexVer06",
+              "value": 1
+            },
+            {
+              "field": "invisibleFlag_SexVer07",
+              "value": 1
+            },
+            {
+              "field": "invisibleFlag_SexVer08",
+              "value": 1
+            },
+            {
+              "field": "invisibleFlag_SexVer09",
+              "value": 1
+            },
+            {
+              "field": "invisibleFlag_SexVer10",
+              "value": 1
+            },
+            {
+              "field": "invisibleFlag_SexVer11",
+              "value": 1
+            },
+            {
+              "field": "invisibleFlag_SexVer12",
+              "value": 1
+            },
+            {
+              "field": "invisibleFlag_SexVer13",
+              "value": 1
             }
           ]
         },
@@ -7240,6 +7348,42 @@
             },
             {
               "field": "invisibleFlag_SexVer80",
+              "value": 1
+            },
+            {
+              "field": "invisibleFlag_SexVer05",
+              "value": 1
+            },
+            {
+              "field": "invisibleFlag_SexVer06",
+              "value": 1
+            },
+            {
+              "field": "invisibleFlag_SexVer07",
+              "value": 1
+            },
+            {
+              "field": "invisibleFlag_SexVer08",
+              "value": 1
+            },
+            {
+              "field": "invisibleFlag_SexVer09",
+              "value": 1
+            },
+            {
+              "field": "invisibleFlag_SexVer10",
+              "value": 1
+            },
+            {
+              "field": "invisibleFlag_SexVer11",
+              "value": 1
+            },
+            {
+              "field": "invisibleFlag_SexVer12",
+              "value": 1
+            },
+            {
+              "field": "invisibleFlag_SexVer13",
               "value": 1
             }
           ]
@@ -7340,6 +7484,42 @@
             {
               "field": "invisibleFlag_SexVer80",
               "value": 1
+            },
+            {
+              "field": "invisibleFlag_SexVer05",
+              "value": 1
+            },
+            {
+              "field": "invisibleFlag_SexVer06",
+              "value": 1
+            },
+            {
+              "field": "invisibleFlag_SexVer07",
+              "value": 1
+            },
+            {
+              "field": "invisibleFlag_SexVer08",
+              "value": 1
+            },
+            {
+              "field": "invisibleFlag_SexVer09",
+              "value": 1
+            },
+            {
+              "field": "invisibleFlag_SexVer10",
+              "value": 1
+            },
+            {
+              "field": "invisibleFlag_SexVer11",
+              "value": 1
+            },
+            {
+              "field": "invisibleFlag_SexVer12",
+              "value": 1
+            },
+            {
+              "field": "invisibleFlag_SexVer13",
+              "value": 1
             }
           ]
         },
@@ -7438,6 +7618,42 @@
             },
             {
               "field": "invisibleFlag_SexVer80",
+              "value": 1
+            },
+            {
+              "field": "invisibleFlag_SexVer05",
+              "value": 1
+            },
+            {
+              "field": "invisibleFlag_SexVer06",
+              "value": 1
+            },
+            {
+              "field": "invisibleFlag_SexVer07",
+              "value": 1
+            },
+            {
+              "field": "invisibleFlag_SexVer08",
+              "value": 1
+            },
+            {
+              "field": "invisibleFlag_SexVer09",
+              "value": 1
+            },
+            {
+              "field": "invisibleFlag_SexVer10",
+              "value": 1
+            },
+            {
+              "field": "invisibleFlag_SexVer11",
+              "value": 1
+            },
+            {
+              "field": "invisibleFlag_SexVer12",
+              "value": 1
+            },
+            {
+              "field": "invisibleFlag_SexVer13",
               "value": 1
             }
           ]
@@ -12428,6 +12644,18 @@
             {
               "field": "invisibleFlag_SexVer80",
               "value": 1
+            },
+            {
+              "field": "invisibleFlag_SexVer07",
+              "value": 1
+            },
+            {
+              "field": "invisibleFlag_SexVer08",
+              "value": 1
+            },
+            {
+              "field": "invisibleFlag_SexVer13",
+              "value": 1
             }
           ]
         },
@@ -12550,6 +12778,18 @@
             },
             {
               "field": "invisibleFlag_SexVer80",
+              "value": 1
+            },
+            {
+              "field": "invisibleFlag_SexVer07",
+              "value": 1
+            },
+            {
+              "field": "invisibleFlag_SexVer08",
+              "value": 1
+            },
+            {
+              "field": "invisibleFlag_SexVer13",
               "value": 1
             }
           ]
@@ -12674,6 +12914,18 @@
             {
               "field": "invisibleFlag_SexVer80",
               "value": 1
+            },
+            {
+              "field": "invisibleFlag_SexVer07",
+              "value": 1
+            },
+            {
+              "field": "invisibleFlag_SexVer08",
+              "value": 1
+            },
+            {
+              "field": "invisibleFlag_SexVer13",
+              "value": 1
             }
           ]
         },
@@ -12796,6 +13048,18 @@
             },
             {
               "field": "invisibleFlag_SexVer80",
+              "value": 1
+            },
+            {
+              "field": "invisibleFlag_SexVer07",
+              "value": 1
+            },
+            {
+              "field": "invisibleFlag_SexVer08",
+              "value": 1
+            },
+            {
+              "field": "invisibleFlag_SexVer13",
               "value": 1
             }
           ]
@@ -17772,6 +18036,26 @@
             {
               "field": "invisibleFlag_SexVer80",
               "value": 1
+            },
+            {
+              "field": "invisibleFlag_SexVer05",
+              "value": 1
+            },
+            {
+              "field": "invisibleFlag_SexVer06",
+              "value": 1
+            },
+            {
+              "field": "invisibleFlag_SexVer07",
+              "value": 1
+            },
+            {
+              "field": "invisibleFlag_SexVer08",
+              "value": 1
+            },
+            {
+              "field": "invisibleFlag_SexVer13",
+              "value": 1
             }
           ]
         },
@@ -17886,6 +18170,26 @@
             },
             {
               "field": "invisibleFlag_SexVer80",
+              "value": 1
+            },
+            {
+              "field": "invisibleFlag_SexVer05",
+              "value": 1
+            },
+            {
+              "field": "invisibleFlag_SexVer06",
+              "value": 1
+            },
+            {
+              "field": "invisibleFlag_SexVer07",
+              "value": 1
+            },
+            {
+              "field": "invisibleFlag_SexVer08",
+              "value": 1
+            },
+            {
+              "field": "invisibleFlag_SexVer13",
               "value": 1
             }
           ]
@@ -18002,6 +18306,26 @@
             {
               "field": "invisibleFlag_SexVer80",
               "value": 1
+            },
+            {
+              "field": "invisibleFlag_SexVer05",
+              "value": 1
+            },
+            {
+              "field": "invisibleFlag_SexVer06",
+              "value": 1
+            },
+            {
+              "field": "invisibleFlag_SexVer07",
+              "value": 1
+            },
+            {
+              "field": "invisibleFlag_SexVer08",
+              "value": 1
+            },
+            {
+              "field": "invisibleFlag_SexVer13",
+              "value": 1
             }
           ]
         },
@@ -18116,6 +18440,26 @@
             },
             {
               "field": "invisibleFlag_SexVer80",
+              "value": 1
+            },
+            {
+              "field": "invisibleFlag_SexVer05",
+              "value": 1
+            },
+            {
+              "field": "invisibleFlag_SexVer06",
+              "value": 1
+            },
+            {
+              "field": "invisibleFlag_SexVer07",
+              "value": 1
+            },
+            {
+              "field": "invisibleFlag_SexVer08",
+              "value": 1
+            },
+            {
+              "field": "invisibleFlag_SexVer13",
               "value": 1
             }
           ]
@@ -23084,6 +23428,34 @@
             {
               "field": "invisibleFlag_SexVer80",
               "value": 1
+            },
+            {
+              "field": "invisibleFlag_SexVer05",
+              "value": 1
+            },
+            {
+              "field": "invisibleFlag_SexVer06",
+              "value": 1
+            },
+            {
+              "field": "invisibleFlag_SexVer07",
+              "value": 1
+            },
+            {
+              "field": "invisibleFlag_SexVer08",
+              "value": 1
+            },
+            {
+              "field": "invisibleFlag_SexVer09",
+              "value": 1
+            },
+            {
+              "field": "invisibleFlag_SexVer10",
+              "value": 1
+            },
+            {
+              "field": "invisibleFlag_SexVer13",
+              "value": 1
             }
           ]
         },
@@ -23190,6 +23562,34 @@
             },
             {
               "field": "invisibleFlag_SexVer80",
+              "value": 1
+            },
+            {
+              "field": "invisibleFlag_SexVer05",
+              "value": 1
+            },
+            {
+              "field": "invisibleFlag_SexVer06",
+              "value": 1
+            },
+            {
+              "field": "invisibleFlag_SexVer07",
+              "value": 1
+            },
+            {
+              "field": "invisibleFlag_SexVer08",
+              "value": 1
+            },
+            {
+              "field": "invisibleFlag_SexVer09",
+              "value": 1
+            },
+            {
+              "field": "invisibleFlag_SexVer10",
+              "value": 1
+            },
+            {
+              "field": "invisibleFlag_SexVer13",
               "value": 1
             }
           ]
@@ -23298,6 +23698,34 @@
             {
               "field": "invisibleFlag_SexVer80",
               "value": 1
+            },
+            {
+              "field": "invisibleFlag_SexVer05",
+              "value": 1
+            },
+            {
+              "field": "invisibleFlag_SexVer06",
+              "value": 1
+            },
+            {
+              "field": "invisibleFlag_SexVer07",
+              "value": 1
+            },
+            {
+              "field": "invisibleFlag_SexVer08",
+              "value": 1
+            },
+            {
+              "field": "invisibleFlag_SexVer09",
+              "value": 1
+            },
+            {
+              "field": "invisibleFlag_SexVer10",
+              "value": 1
+            },
+            {
+              "field": "invisibleFlag_SexVer13",
+              "value": 1
             }
           ]
         },
@@ -23404,6 +23832,34 @@
             },
             {
               "field": "invisibleFlag_SexVer80",
+              "value": 1
+            },
+            {
+              "field": "invisibleFlag_SexVer05",
+              "value": 1
+            },
+            {
+              "field": "invisibleFlag_SexVer06",
+              "value": 1
+            },
+            {
+              "field": "invisibleFlag_SexVer07",
+              "value": 1
+            },
+            {
+              "field": "invisibleFlag_SexVer08",
+              "value": 1
+            },
+            {
+              "field": "invisibleFlag_SexVer09",
+              "value": 1
+            },
+            {
+              "field": "invisibleFlag_SexVer10",
+              "value": 1
+            },
+            {
+              "field": "invisibleFlag_SexVer13",
               "value": 1
             }
           ]
@@ -28523,6 +28979,18 @@
             {
               "field": "invisibleFlag_SexVer80",
               "value": 1
+            },
+            {
+              "field": "invisibleFlag_SexVer07",
+              "value": 1
+            },
+            {
+              "field": "invisibleFlag_SexVer08",
+              "value": 1
+            },
+            {
+              "field": "invisibleFlag_SexVer13",
+              "value": 1
             }
           ]
         },
@@ -28645,6 +29113,18 @@
             },
             {
               "field": "invisibleFlag_SexVer80",
+              "value": 1
+            },
+            {
+              "field": "invisibleFlag_SexVer07",
+              "value": 1
+            },
+            {
+              "field": "invisibleFlag_SexVer08",
+              "value": 1
+            },
+            {
+              "field": "invisibleFlag_SexVer13",
               "value": 1
             }
           ]
@@ -28769,6 +29249,18 @@
             {
               "field": "invisibleFlag_SexVer80",
               "value": 1
+            },
+            {
+              "field": "invisibleFlag_SexVer07",
+              "value": 1
+            },
+            {
+              "field": "invisibleFlag_SexVer08",
+              "value": 1
+            },
+            {
+              "field": "invisibleFlag_SexVer13",
+              "value": 1
             }
           ]
         },
@@ -28891,6 +29383,18 @@
             },
             {
               "field": "invisibleFlag_SexVer80",
+              "value": 1
+            },
+            {
+              "field": "invisibleFlag_SexVer07",
+              "value": 1
+            },
+            {
+              "field": "invisibleFlag_SexVer08",
+              "value": 1
+            },
+            {
+              "field": "invisibleFlag_SexVer13",
               "value": 1
             }
           ]
@@ -32795,6 +33299,18 @@
             {
               "field": "invisibleFlag_SexVer80",
               "value": 1
+            },
+            {
+              "field": "invisibleFlag_SexVer07",
+              "value": 1
+            },
+            {
+              "field": "invisibleFlag_SexVer08",
+              "value": 1
+            },
+            {
+              "field": "invisibleFlag_SexVer13",
+              "value": 1
             }
           ]
         },
@@ -32917,6 +33433,18 @@
             },
             {
               "field": "invisibleFlag_SexVer80",
+              "value": 1
+            },
+            {
+              "field": "invisibleFlag_SexVer07",
+              "value": 1
+            },
+            {
+              "field": "invisibleFlag_SexVer08",
+              "value": 1
+            },
+            {
+              "field": "invisibleFlag_SexVer13",
               "value": 1
             }
           ]
@@ -33041,6 +33569,18 @@
             {
               "field": "invisibleFlag_SexVer80",
               "value": 1
+            },
+            {
+              "field": "invisibleFlag_SexVer07",
+              "value": 1
+            },
+            {
+              "field": "invisibleFlag_SexVer08",
+              "value": 1
+            },
+            {
+              "field": "invisibleFlag_SexVer13",
+              "value": 1
             }
           ]
         },
@@ -33163,6 +33703,18 @@
             },
             {
               "field": "invisibleFlag_SexVer80",
+              "value": 1
+            },
+            {
+              "field": "invisibleFlag_SexVer07",
+              "value": 1
+            },
+            {
+              "field": "invisibleFlag_SexVer08",
+              "value": 1
+            },
+            {
+              "field": "invisibleFlag_SexVer13",
               "value": 1
             }
           ]
@@ -41691,7 +42243,7 @@
         {
           "id": 8140000,
           "donor": 5000000,
-          "name": "[Custom] Traveler\u0027s Hat",
+          "name": "[Custom] Traveler's Hat",
           "changes": [
             {
               "field": "equipModelId",
@@ -41790,7 +42342,7 @@
         {
           "id": 8140100,
           "donor": 5000100,
-          "name": "[Custom] Perfumer\u0027s Traveling Garb",
+          "name": "[Custom] Perfumer's Traveling Garb",
           "changes": [
             {
               "field": "equipModelId",
@@ -41961,7 +42513,7 @@
         {
           "id": 8140200,
           "donor": 5000200,
-          "name": "[Custom] Traveler\u0027s Gloves",
+          "name": "[Custom] Traveler's Gloves",
           "changes": [
             {
               "field": "residentSpEffectId3",
@@ -42012,7 +42564,7 @@
         {
           "id": 8140300,
           "donor": 5000300,
-          "name": "[Custom] Traveler\u0027s Slops",
+          "name": "[Custom] Traveler's Slops",
           "changes": [
             {
               "field": "residentSpEffectId3",
@@ -42059,7 +42611,7 @@
         {
           "id": 8141100,
           "donor": 5000100,
-          "name": "[Custom] Perfumer\u0027s Traveling Garb (Altered)",
+          "name": "[Custom] Perfumer's Traveling Garb (Altered)",
           "changes": [
             {
               "field": "equipModelId",
@@ -42174,7 +42726,7 @@
         {
           "id": 8160000,
           "donor": 5000000,
-          "name": "[Custom] Alberich\u0027s Pointed Hat",
+          "name": "[Custom] Alberich's Pointed Hat",
           "changes": [
             {
               "field": "equipModelId",
@@ -42233,7 +42785,7 @@
         {
           "id": 8160100,
           "donor": 5000100,
-          "name": "[Custom] Alberich\u0027s Robe",
+          "name": "[Custom] Alberich's Robe",
           "changes": [
             {
               "field": "equipModelId",
@@ -42424,7 +42976,7 @@
         {
           "id": 8160200,
           "donor": 5000200,
-          "name": "[Custom] Alberich\u0027s Bracers",
+          "name": "[Custom] Alberich's Bracers",
           "changes": [
             {
               "field": "residentSpEffectId3",
@@ -42471,7 +43023,7 @@
         {
           "id": 8160300,
           "donor": 5000300,
-          "name": "[Custom] Alberich\u0027s Trousers",
+          "name": "[Custom] Alberich's Trousers",
           "changes": [
             {
               "field": "residentSpEffectId3",
@@ -42518,7 +43070,7 @@
         {
           "id": 8161000,
           "donor": 5000000,
-          "name": "[Custom] Alberich\u0027s Pointed Hat (Altered)",
+          "name": "[Custom] Alberich's Pointed Hat (Altered)",
           "changes": [
             {
               "field": "equipModelId",
@@ -42577,7 +43129,7 @@
         {
           "id": 8161100,
           "donor": 5000100,
-          "name": "[Custom] Alberich\u0027s Robe (Altered)",
+          "name": "[Custom] Alberich's Robe (Altered)",
           "changes": [
             {
               "field": "equipModelId",
@@ -42704,7 +43256,7 @@
         {
           "id": 8170000,
           "donor": 5000000,
-          "name": "[Custom] Spellblade\u0027s Pointed Hat",
+          "name": "[Custom] Spellblade's Pointed Hat",
           "changes": [
             {
               "field": "equipModelId",
@@ -42795,7 +43347,7 @@
         {
           "id": 8170100,
           "donor": 5000100,
-          "name": "[Custom] Spellblade\u0027s Traveling Attire",
+          "name": "[Custom] Spellblade's Traveling Attire",
           "changes": [
             {
               "field": "equipModelId",
@@ -42974,7 +43526,7 @@
         {
           "id": 8170200,
           "donor": 5000200,
-          "name": "[Custom] Spellblade\u0027s Gloves",
+          "name": "[Custom] Spellblade's Gloves",
           "changes": [
             {
               "field": "residentSpEffectId3",
@@ -43021,7 +43573,7 @@
         {
           "id": 8170300,
           "donor": 5000300,
-          "name": "[Custom] Spellblade\u0027s Trousers",
+          "name": "[Custom] Spellblade's Trousers",
           "changes": [
             {
               "field": "residentSpEffectId3",
@@ -43068,7 +43620,7 @@
         {
           "id": 8171100,
           "donor": 5000100,
-          "name": "[Custom] Spellblade\u0027s Traveling Attire (Altered)",
+          "name": "[Custom] Spellblade's Traveling Attire (Altered)",
           "changes": [
             {
               "field": "equipModelId",
@@ -43546,7 +44098,7 @@
         {
           "id": 8190100,
           "donor": 5000100,
-          "name": "[Custom] Ronin\u0027s Armor",
+          "name": "[Custom] Ronin's Armor",
           "changes": [
             {
               "field": "equipModelId",
@@ -43721,7 +44273,7 @@
         {
           "id": 8190200,
           "donor": 5000200,
-          "name": "[Custom] Ronin\u0027s Gauntlets",
+          "name": "[Custom] Ronin's Gauntlets",
           "changes": [
             {
               "field": "residentSpEffectId3",
@@ -43776,7 +44328,7 @@
         {
           "id": 8190300,
           "donor": 5000300,
-          "name": "[Custom] Ronin\u0027s Greaves",
+          "name": "[Custom] Ronin's Greaves",
           "changes": [
             {
               "field": "residentSpEffectId3",
@@ -43823,7 +44375,7 @@
         {
           "id": 8191100,
           "donor": 5000100,
-          "name": "[Custom] Ronin\u0027s Armor (Altered)",
+          "name": "[Custom] Ronin's Armor (Altered)",
           "changes": [
             {
               "field": "equipModelId",
@@ -45762,7 +46314,7 @@
         {
           "id": 8240100,
           "donor": 5000100,
-          "name": "[Custom] Corhyn\u0027s Robe",
+          "name": "[Custom] Corhyn's Robe",
           "changes": [
             {
               "field": "equipModelId",
@@ -46561,7 +47113,7 @@
         {
           "id": 8260000,
           "donor": 5000000,
-          "name": "[Custom] Lionel\u0027s Helm",
+          "name": "[Custom] Lionel's Helm",
           "changes": [
             {
               "field": "equipModelId",
@@ -46656,7 +47208,7 @@
         {
           "id": 8260100,
           "donor": 5000100,
-          "name": "[Custom] Lionel\u0027s Armor",
+          "name": "[Custom] Lionel's Armor",
           "changes": [
             {
               "field": "equipModelId",
@@ -46835,7 +47387,7 @@
         {
           "id": 8260200,
           "donor": 5000200,
-          "name": "[Custom] Lionel\u0027s Gauntlets",
+          "name": "[Custom] Lionel's Gauntlets",
           "changes": [
             {
               "field": "residentSpEffectId3",
@@ -46886,7 +47438,7 @@
         {
           "id": 8260300,
           "donor": 5000300,
-          "name": "[Custom] Lionel\u0027s Greaves",
+          "name": "[Custom] Lionel's Greaves",
           "changes": [
             {
               "field": "residentSpEffectId3",
@@ -46933,7 +47485,7 @@
         {
           "id": 8261100,
           "donor": 5000100,
-          "name": "[Custom] Lionel\u0027s Armor (Altered)",
+          "name": "[Custom] Lionel's Armor (Altered)",
           "changes": [
             {
               "field": "equipModelId",
@@ -47112,7 +47664,7 @@
         {
           "id": 8270000,
           "donor": 5000000,
-          "name": "[Custom] Hoslow\u0027s Helm",
+          "name": "[Custom] Hoslow's Helm",
           "changes": [
             {
               "field": "equipModelId",
@@ -47227,7 +47779,7 @@
         {
           "id": 8270100,
           "donor": 5000100,
-          "name": "[Custom] Hoslow\u0027s Armor",
+          "name": "[Custom] Hoslow's Armor",
           "changes": [
             {
               "field": "equipModelId",
@@ -47398,7 +47950,7 @@
         {
           "id": 8270200,
           "donor": 5000200,
-          "name": "[Custom] Hoslow\u0027s Gauntlets",
+          "name": "[Custom] Hoslow's Gauntlets",
           "changes": [
             {
               "field": "residentSpEffectId3",
@@ -47449,7 +48001,7 @@
         {
           "id": 8270300,
           "donor": 5000300,
-          "name": "[Custom] Hoslow\u0027s Greaves",
+          "name": "[Custom] Hoslow's Greaves",
           "changes": [
             {
               "field": "residentSpEffectId3",
@@ -47496,7 +48048,7 @@
         {
           "id": 8271100,
           "donor": 5000100,
-          "name": "[Custom] Hoslow\u0027s Armor (Altered)",
+          "name": "[Custom] Hoslow's Armor (Altered)",
           "changes": [
             {
               "field": "equipModelId",
@@ -47611,7 +48163,7 @@
         {
           "id": 8275000,
           "donor": 5000000,
-          "name": "[Custom] Diallos\u0027s Mask",
+          "name": "[Custom] Diallos's Mask",
           "changes": [
             {
               "field": "equipModelId",
@@ -49380,7 +49932,7 @@
         {
           "id": 8320000,
           "donor": 5000000,
-          "name": "[Custom] Brave\u0027s Cord Circlet",
+          "name": "[Custom] Brave's Cord Circlet",
           "changes": [
             {
               "field": "equipModelId",
@@ -49435,7 +49987,7 @@
         {
           "id": 8320100,
           "donor": 5000100,
-          "name": "[Custom] Brave\u0027s Battlewear",
+          "name": "[Custom] Brave's Battlewear",
           "changes": [
             {
               "field": "equipModelId",
@@ -49594,7 +50146,7 @@
         {
           "id": 8320200,
           "donor": 5000200,
-          "name": "[Custom] Brave\u0027s Bracer",
+          "name": "[Custom] Brave's Bracer",
           "changes": [
             {
               "field": "residentSpEffectId3",
@@ -49637,7 +50189,7 @@
         {
           "id": 8320300,
           "donor": 5000300,
-          "name": "[Custom] Brave\u0027s Legwraps",
+          "name": "[Custom] Brave's Legwraps",
           "changes": [
             {
               "field": "residentSpEffectId3",
@@ -49676,7 +50228,7 @@
         {
           "id": 8321100,
           "donor": 5000100,
-          "name": "[Custom] Brave\u0027s Battlewear (Altered)",
+          "name": "[Custom] Brave's Battlewear (Altered)",
           "changes": [
             {
               "field": "equipModelId",
@@ -49779,7 +50331,7 @@
         {
           "id": 8325000,
           "donor": 5000000,
-          "name": "[Custom] Brave\u0027s Leather Helm",
+          "name": "[Custom] Brave's Leather Helm",
           "changes": [
             {
               "field": "equipModelId",
@@ -51982,7 +52534,7 @@
         {
           "id": 8390100,
           "donor": 5000100,
-          "name": "[Custom] Noble\u0027s Traveling Garb",
+          "name": "[Custom] Noble's Traveling Garb",
           "changes": [
             {
               "field": "equipModelId",
@@ -52105,7 +52657,7 @@
         {
           "id": 8390200,
           "donor": 5000200,
-          "name": "[Custom] Noble\u0027s Gloves",
+          "name": "[Custom] Noble's Gloves",
           "changes": [
             {
               "field": "residentSpEffectId3",
@@ -52156,7 +52708,7 @@
         {
           "id": 8390300,
           "donor": 5000300,
-          "name": "[Custom] Noble\u0027s Trousers",
+          "name": "[Custom] Noble's Trousers",
           "changes": [
             {
               "field": "residentSpEffectId3",
@@ -53289,7 +53841,7 @@
         {
           "id": 8415000,
           "donor": 5000000,
-          "name": "[Custom] Blackguard\u0027s Iron Mask",
+          "name": "[Custom] Blackguard's Iron Mask",
           "changes": [
             {
               "field": "equipModelId",
@@ -54299,7 +54851,7 @@
         {
           "id": 8430000,
           "donor": 5000000,
-          "name": "[Custom] Preceptor\u0027s Big Hat",
+          "name": "[Custom] Preceptor's Big Hat",
           "changes": [
             {
               "field": "equipModelId",
@@ -54414,7 +54966,7 @@
         {
           "id": 8430100,
           "donor": 5000100,
-          "name": "[Custom] Preceptor\u0027s Long Gown",
+          "name": "[Custom] Preceptor's Long Gown",
           "changes": [
             {
               "field": "equipModelId",
@@ -54593,7 +55145,7 @@
         {
           "id": 8430200,
           "donor": 5000200,
-          "name": "[Custom] Preceptor\u0027s Gloves",
+          "name": "[Custom] Preceptor's Gloves",
           "changes": [
             {
               "field": "residentSpEffectId3",
@@ -54644,7 +55196,7 @@
         {
           "id": 8430300,
           "donor": 5000300,
-          "name": "[Custom] Preceptor\u0027s Trousers",
+          "name": "[Custom] Preceptor's Trousers",
           "changes": [
             {
               "field": "residentSpEffectId3",
@@ -54802,7 +55354,7 @@
         {
           "id": 8431100,
           "donor": 5000100,
-          "name": "[Custom] Preceptor\u0027s Long Gown (Altered)",
+          "name": "[Custom] Preceptor's Long Gown (Altered)",
           "changes": [
             {
               "field": "equipModelId",
@@ -55075,7 +55627,7 @@
         {
           "id": 8450100,
           "donor": 5000100,
-          "name": "[Custom] Raptor\u0027s Black Feathers",
+          "name": "[Custom] Raptor's Black Feathers",
           "changes": [
             {
               "field": "equipModelId",
@@ -55415,7 +55967,7 @@
         {
           "id": 8460000,
           "donor": 5000000,
-          "name": "[Custom] Eccentric\u0027s Hood",
+          "name": "[Custom] Eccentric's Hood",
           "changes": [
             {
               "field": "equipModelId",
@@ -55530,7 +56082,7 @@
         {
           "id": 8460100,
           "donor": 5000100,
-          "name": "[Custom] Eccentric\u0027s Armor",
+          "name": "[Custom] Eccentric's Armor",
           "changes": [
             {
               "field": "equipModelId",
@@ -55645,7 +56197,7 @@
         {
           "id": 8460200,
           "donor": 5000200,
-          "name": "[Custom] Eccentric\u0027s Manchettes",
+          "name": "[Custom] Eccentric's Manchettes",
           "changes": [
             {
               "field": "residentSpEffectId3",
@@ -55696,7 +56248,7 @@
         {
           "id": 8460300,
           "donor": 5000300,
-          "name": "[Custom] Eccentric\u0027s Breeches",
+          "name": "[Custom] Eccentric's Breeches",
           "changes": [
             {
               "field": "residentSpEffectId3",
@@ -55743,7 +56295,7 @@
         {
           "id": 8461000,
           "donor": 5000000,
-          "name": "[Custom] Eccentric\u0027s Hood (Altered)",
+          "name": "[Custom] Eccentric's Hood (Altered)",
           "changes": [
             {
               "field": "equipModelId",
@@ -56365,7 +56917,7 @@
         {
           "id": 8480000,
           "donor": 5000000,
-          "name": "[Custom] Consort\u0027s Mask",
+          "name": "[Custom] Consort's Mask",
           "changes": [
             {
               "field": "equipModelId",
@@ -56480,7 +57032,7 @@
         {
           "id": 8480100,
           "donor": 5000100,
-          "name": "[Custom] Consort\u0027s Robe",
+          "name": "[Custom] Consort's Robe",
           "changes": [
             {
               "field": "equipModelId",
@@ -56603,7 +57155,7 @@
         {
           "id": 8480300,
           "donor": 5000300,
-          "name": "[Custom] Consort\u0027s Trousers",
+          "name": "[Custom] Consort's Trousers",
           "changes": [
             {
               "field": "residentSpEffectId3",
@@ -57054,7 +57606,7 @@
         {
           "id": 8486100,
           "donor": 5000100,
-          "name": "[Custom] Official\u0027s Attire",
+          "name": "[Custom] Official's Attire",
           "changes": [
             {
               "field": "equipModelId",
@@ -59001,7 +59553,7 @@
         {
           "id": 8530000,
           "donor": 5000000,
-          "name": "[Custom] Ruler\u0027s Mask",
+          "name": "[Custom] Ruler's Mask",
           "changes": [
             {
               "field": "equipModelId",
@@ -59116,7 +59668,7 @@
         {
           "id": 8530100,
           "donor": 5000100,
-          "name": "[Custom] Ruler\u0027s Robe",
+          "name": "[Custom] Ruler's Robe",
           "changes": [
             {
               "field": "equipModelId",
@@ -60138,7 +60690,7 @@
         {
           "id": 8555000,
           "donor": 5000000,
-          "name": "[Custom] Iji\u0027s Mirrorhelm",
+          "name": "[Custom] Iji's Mirrorhelm",
           "changes": [
             {
               "field": "equipModelId",
@@ -61313,7 +61865,7 @@
         {
           "id": 8595000,
           "donor": 5000000,
-          "name": "[Custom] Fia\u0027s Hood",
+          "name": "[Custom] Fia's Hood",
           "changes": [
             {
               "field": "equipModelId",
@@ -61384,7 +61936,7 @@
         {
           "id": 8595100,
           "donor": 5000100,
-          "name": "[Custom] Fia\u0027s Robe",
+          "name": "[Custom] Fia's Robe",
           "changes": [
             {
               "field": "equipModelId",
@@ -61559,7 +62111,7 @@
         {
           "id": 8596100,
           "donor": 5000100,
-          "name": "[Custom] Fia\u0027s Robe (Altered)",
+          "name": "[Custom] Fia's Robe (Altered)",
           "changes": [
             {
               "field": "equipModelId",
@@ -61821,7 +62373,7 @@
         {
           "id": 8600100,
           "donor": 5000100,
-          "name": "[Custom] Blaidd\u0027s Armor",
+          "name": "[Custom] Blaidd's Armor",
           "changes": [
             {
               "field": "equipModelId",
@@ -62004,7 +62556,7 @@
         {
           "id": 8600200,
           "donor": 5000200,
-          "name": "[Custom] Blaidd\u0027s Gauntlets",
+          "name": "[Custom] Blaidd's Gauntlets",
           "changes": [
             {
               "field": "residentSpEffectId3",
@@ -62059,7 +62611,7 @@
         {
           "id": 8600300,
           "donor": 5000300,
-          "name": "[Custom] Blaidd\u0027s Greaves",
+          "name": "[Custom] Blaidd's Greaves",
           "changes": [
             {
               "field": "residentSpEffectId3",
@@ -62106,7 +62658,7 @@
         {
           "id": 8601100,
           "donor": 5000100,
-          "name": "[Custom] Blaidd\u0027s Armor (Altered)",
+          "name": "[Custom] Blaidd's Armor (Altered)",
           "changes": [
             {
               "field": "equipModelId",
@@ -62732,7 +63284,7 @@
         {
           "id": 8620000,
           "donor": 5000000,
-          "name": "[Custom] Maliketh\u0027s Helm",
+          "name": "[Custom] Maliketh's Helm",
           "changes": [
             {
               "field": "equipModelId",
@@ -62823,7 +63375,7 @@
         {
           "id": 8620100,
           "donor": 5000100,
-          "name": "[Custom] Maliketh\u0027s Armor",
+          "name": "[Custom] Maliketh's Armor",
           "changes": [
             {
               "field": "equipModelId",
@@ -63002,7 +63554,7 @@
         {
           "id": 8620200,
           "donor": 5000200,
-          "name": "[Custom] Maliketh\u0027s Gauntlets",
+          "name": "[Custom] Maliketh's Gauntlets",
           "changes": [
             {
               "field": "residentSpEffectId3",
@@ -63057,7 +63609,7 @@
         {
           "id": 8620300,
           "donor": 5000300,
-          "name": "[Custom] Maliketh\u0027s Greaves",
+          "name": "[Custom] Maliketh's Greaves",
           "changes": [
             {
               "field": "residentSpEffectId3",
@@ -63104,7 +63656,7 @@
         {
           "id": 8621100,
           "donor": 5000100,
-          "name": "[Custom] Maliketh\u0027s Armor (Altered)",
+          "name": "[Custom] Maliketh's Armor (Altered)",
           "changes": [
             {
               "field": "equipModelId",
@@ -63227,7 +63779,7 @@
         {
           "id": 8630000,
           "donor": 5000000,
-          "name": "[Custom] Malenia\u0027s Winged Helm",
+          "name": "[Custom] Malenia's Winged Helm",
           "changes": [
             {
               "field": "equipModelId",
@@ -63314,7 +63866,7 @@
         {
           "id": 8630100,
           "donor": 5000100,
-          "name": "[Custom] Malenia\u0027s Armor",
+          "name": "[Custom] Malenia's Armor",
           "changes": [
             {
               "field": "equipModelId",
@@ -63481,7 +64033,7 @@
         {
           "id": 8630200,
           "donor": 5000200,
-          "name": "[Custom] Malenia\u0027s Gauntlet",
+          "name": "[Custom] Malenia's Gauntlet",
           "changes": [
             {
               "field": "residentSpEffectId3",
@@ -63536,7 +64088,7 @@
         {
           "id": 8630300,
           "donor": 5000300,
-          "name": "[Custom] Malenia\u0027s Greaves",
+          "name": "[Custom] Malenia's Greaves",
           "changes": [
             {
               "field": "residentSpEffectId3",
@@ -63579,7 +64131,7 @@
         {
           "id": 8631100,
           "donor": 5000100,
-          "name": "[Custom] Malenia\u0027s Armor (Altered)",
+          "name": "[Custom] Malenia's Armor (Altered)",
           "changes": [
             {
               "field": "equipModelId",
@@ -64616,7 +65168,7 @@
         {
           "id": 8660000,
           "donor": 5000000,
-          "name": "[Custom] Veteran\u0027s Helm",
+          "name": "[Custom] Veteran's Helm",
           "changes": [
             {
               "field": "equipModelId",
@@ -64671,7 +65223,7 @@
         {
           "id": 8660100,
           "donor": 5000100,
-          "name": "[Custom] Veteran\u0027s Armor",
+          "name": "[Custom] Veteran's Armor",
           "changes": [
             {
               "field": "equipModelId",
@@ -64850,7 +65402,7 @@
         {
           "id": 8660200,
           "donor": 5000200,
-          "name": "[Custom] Veteran\u0027s Gauntlets",
+          "name": "[Custom] Veteran's Gauntlets",
           "changes": [
             {
               "field": "residentSpEffectId3",
@@ -64901,7 +65453,7 @@
         {
           "id": 8660300,
           "donor": 5000300,
-          "name": "[Custom] Veteran\u0027s Greaves",
+          "name": "[Custom] Veteran's Greaves",
           "changes": [
             {
               "field": "residentSpEffectId3",
@@ -64948,7 +65500,7 @@
         {
           "id": 8661100,
           "donor": 5000100,
-          "name": "[Custom] Veteran\u0027s Armor (Altered)",
+          "name": "[Custom] Veteran's Armor (Altered)",
           "changes": [
             {
               "field": "equipModelId",
@@ -66383,7 +66935,7 @@
         {
           "id": 8690000,
           "donor": 5000000,
-          "name": "[Custom] Night\u0027s Cavalry Helm",
+          "name": "[Custom] Night's Cavalry Helm",
           "changes": [
             {
               "field": "equipModelId",
@@ -66502,7 +67054,7 @@
         {
           "id": 8690100,
           "donor": 5000100,
-          "name": "[Custom] Night\u0027s Cavalry Armor",
+          "name": "[Custom] Night's Cavalry Armor",
           "changes": [
             {
               "field": "equipModelId",
@@ -66685,7 +67237,7 @@
         {
           "id": 8690200,
           "donor": 5000200,
-          "name": "[Custom] Night\u0027s Cavalry Gauntlets",
+          "name": "[Custom] Night's Cavalry Gauntlets",
           "changes": [
             {
               "field": "residentSpEffectId3",
@@ -66736,7 +67288,7 @@
         {
           "id": 8690300,
           "donor": 5000300,
-          "name": "[Custom] Night\u0027s Cavalry Greaves",
+          "name": "[Custom] Night's Cavalry Greaves",
           "changes": [
             {
               "field": "residentSpEffectId3",
@@ -66783,7 +67335,7 @@
         {
           "id": 8691000,
           "donor": 5000000,
-          "name": "[Custom] Night\u0027s Cavalry Helm (Altered)",
+          "name": "[Custom] Night's Cavalry Helm (Altered)",
           "changes": [
             {
               "field": "equipModelId",
@@ -66898,7 +67450,7 @@
         {
           "id": 8691100,
           "donor": 5000100,
-          "name": "[Custom] Night\u0027s Cavalry Armor (Altered)",
+          "name": "[Custom] Night's Cavalry Armor (Altered)",
           "changes": [
             {
               "field": "equipModelId",
@@ -67588,7 +68140,7 @@
         {
           "id": 8710000,
           "donor": 5000000,
-          "name": "[Custom] Nomadic Merchant\u0027s Chapeau",
+          "name": "[Custom] Nomadic Merchant's Chapeau",
           "changes": [
             {
               "field": "equipModelId",
@@ -67713,7 +68265,7 @@
         {
           "id": 8710100,
           "donor": 5000100,
-          "name": "[Custom] Nomadic Merchant\u0027s Finery",
+          "name": "[Custom] Nomadic Merchant's Finery",
           "changes": [
             {
               "field": "equipModelId",
@@ -67914,7 +68466,7 @@
         {
           "id": 8710300,
           "donor": 5000300,
-          "name": "[Custom] Nomadic Merchant\u0027s Trousers",
+          "name": "[Custom] Nomadic Merchant's Trousers",
           "changes": [
             {
               "field": "residentSpEffectId3",
@@ -67979,7 +68531,7 @@
         {
           "id": 8711100,
           "donor": 5000100,
-          "name": "[Custom] Nomadic Merchant\u0027s Finery (Altered)",
+          "name": "[Custom] Nomadic Merchant's Finery (Altered)",
           "changes": [
             {
               "field": "equipModelId",
@@ -78472,7 +79024,7 @@
         {
           "id": 9010000,
           "donor": 5000000,
-          "name": "[Custom] Radahn\u0027s Redmane Helm",
+          "name": "[Custom] Radahn's Redmane Helm",
           "changes": [
             {
               "field": "equipModelId",
@@ -78597,7 +79149,7 @@
         {
           "id": 9010100,
           "donor": 5000100,
-          "name": "[Custom] Radahn\u0027s Lion Armor",
+          "name": "[Custom] Radahn's Lion Armor",
           "changes": [
             {
               "field": "equipModelId",
@@ -78780,7 +79332,7 @@
         {
           "id": 9010200,
           "donor": 5000200,
-          "name": "[Custom] Radahn\u0027s Gauntlets",
+          "name": "[Custom] Radahn's Gauntlets",
           "changes": [
             {
               "field": "residentSpEffectId3",
@@ -78835,7 +79387,7 @@
         {
           "id": 9010300,
           "donor": 5000300,
-          "name": "[Custom] Radahn\u0027s Greaves",
+          "name": "[Custom] Radahn's Greaves",
           "changes": [
             {
               "field": "residentSpEffectId3",
@@ -78882,7 +79434,7 @@
         {
           "id": 9011100,
           "donor": 5000100,
-          "name": "[Custom] Radahn\u0027s Lion Armor (Altered)",
+          "name": "[Custom] Radahn's Lion Armor (Altered)",
           "changes": [
             {
               "field": "equipModelId",
@@ -79009,7 +79561,7 @@
         {
           "id": 9020100,
           "donor": 5000100,
-          "name": "[Custom] Lord of Blood\u0027s Robe",
+          "name": "[Custom] Lord of Blood's Robe",
           "changes": [
             {
               "field": "equipModelId",
@@ -79196,7 +79748,7 @@
         {
           "id": 9021100,
           "donor": 5000100,
-          "name": "[Custom] Lord of Blood\u0027s Robe (Altered)",
+          "name": "[Custom] Lord of Blood's Robe (Altered)",
           "changes": [
             {
               "field": "equipModelId",
@@ -79327,7 +79879,7 @@
         {
           "id": 9050000,
           "donor": 5000000,
-          "name": "[Custom] Queen\u0027s Crescent Crown",
+          "name": "[Custom] Queen's Crescent Crown",
           "changes": [
             {
               "field": "equipModelId",
@@ -79378,7 +79930,7 @@
         {
           "id": 9050100,
           "donor": 5000100,
-          "name": "[Custom] Queen\u0027s Robe",
+          "name": "[Custom] Queen's Robe",
           "changes": [
             {
               "field": "equipModelId",
@@ -79549,7 +80101,7 @@
         {
           "id": 9050200,
           "donor": 5000200,
-          "name": "[Custom] Queen\u0027s Bracelets",
+          "name": "[Custom] Queen's Bracelets",
           "changes": [
             {
               "field": "residentSpEffectId3",
@@ -79592,7 +80144,7 @@
         {
           "id": 9050300,
           "donor": 5000300,
-          "name": "[Custom] Queen\u0027s Leggings",
+          "name": "[Custom] Queen's Leggings",
           "changes": [
             {
               "field": "residentSpEffectId3",
@@ -81714,7 +82266,7 @@
         {
           "id": 9120000,
           "donor": 5000000,
-          "name": "[Custom] Lusat\u0027s Glintstone Crown",
+          "name": "[Custom] Lusat's Glintstone Crown",
           "changes": [
             {
               "field": "equipModelId",
@@ -81813,7 +82365,7 @@
         {
           "id": 9120100,
           "donor": 5000100,
-          "name": "[Custom] Lusat\u0027s Robe",
+          "name": "[Custom] Lusat's Robe",
           "changes": [
             {
               "field": "equipModelId",
@@ -81988,7 +82540,7 @@
         {
           "id": 9120200,
           "donor": 5000200,
-          "name": "[Custom] Lusat\u0027s Manchettes",
+          "name": "[Custom] Lusat's Manchettes",
           "changes": [
             {
               "field": "residentSpEffectId3",
@@ -82027,7 +82579,7 @@
         {
           "id": 9120300,
           "donor": 5000300,
-          "name": "[Custom] Old Sorcerer\u0027s Legwraps",
+          "name": "[Custom] Old Sorcerer's Legwraps",
           "changes": [
             {
               "field": "residentSpEffectId3",
@@ -82058,7 +82610,7 @@
         {
           "id": 9125000,
           "donor": 5000000,
-          "name": "[Custom] Azur\u0027s Glintstone Crown",
+          "name": "[Custom] Azur's Glintstone Crown",
           "changes": [
             {
               "field": "equipModelId",
@@ -82153,7 +82705,7 @@
         {
           "id": 9125100,
           "donor": 5000100,
-          "name": "[Custom] Azur\u0027s Glintstone Robe",
+          "name": "[Custom] Azur's Glintstone Robe",
           "changes": [
             {
               "field": "equipModelId",
@@ -82328,7 +82880,7 @@
         {
           "id": 9125200,
           "donor": 5000200,
-          "name": "[Custom] Azur\u0027s Manchettes",
+          "name": "[Custom] Azur's Manchettes",
           "changes": [
             {
               "field": "residentSpEffectId3",
@@ -83081,7 +83633,7 @@
         {
           "id": 9140000,
           "donor": 5000000,
-          "name": "[Custom] Commoner\u0027s Headband",
+          "name": "[Custom] Commoner's Headband",
           "changes": [
             {
               "field": "equipModelId",
@@ -83148,7 +83700,7 @@
         {
           "id": 9140100,
           "donor": 5000100,
-          "name": "[Custom] Commoner\u0027s Garb",
+          "name": "[Custom] Commoner's Garb",
           "changes": [
             {
               "field": "equipModelId",
@@ -83311,7 +83863,7 @@
         {
           "id": 9140300,
           "donor": 5000300,
-          "name": "[Custom] Commoner\u0027s Shoes",
+          "name": "[Custom] Commoner's Shoes",
           "changes": [
             {
               "field": "residentSpEffectId3",
@@ -83346,7 +83898,7 @@
         {
           "id": 9141000,
           "donor": 5000000,
-          "name": "[Custom] Commoner\u0027s Headband (Altered)",
+          "name": "[Custom] Commoner's Headband (Altered)",
           "changes": [
             {
               "field": "equipModelId",
@@ -83409,7 +83961,7 @@
         {
           "id": 9141100,
           "donor": 5000100,
-          "name": "[Custom] Commoner\u0027s Garb (Altered)",
+          "name": "[Custom] Commoner's Garb (Altered)",
           "changes": [
             {
               "field": "equipModelId",
@@ -83516,7 +84068,7 @@
         {
           "id": 9145100,
           "donor": 5000100,
-          "name": "[Custom] Commoner\u0027s Simple Garb",
+          "name": "[Custom] Commoner's Simple Garb",
           "changes": [
             {
               "field": "equipModelId",
@@ -83679,7 +84231,7 @@
         {
           "id": 9146100,
           "donor": 5000100,
-          "name": "[Custom] Commoner\u0027s Simple Garb (Altered)",
+          "name": "[Custom] Commoner's Simple Garb (Altered)",
           "changes": [
             {
               "field": "equipModelId",
@@ -85303,7 +85855,7 @@
         {
           "id": 9210100,
           "donor": 5000100,
-          "name": "[Custom] Traveler\u0027s Clothes",
+          "name": "[Custom] Traveler's Clothes",
           "changes": [
             {
               "field": "equipModelId",
@@ -85422,7 +85974,7 @@
         {
           "id": 9210200,
           "donor": 5000200,
-          "name": "[Custom] Traveler\u0027s Manchettes",
+          "name": "[Custom] Traveler's Manchettes",
           "changes": [
             {
               "field": "residentSpEffectId3",
@@ -85469,7 +86021,7 @@
         {
           "id": 9210300,
           "donor": 5000300,
-          "name": "[Custom] Traveler\u0027s Boots",
+          "name": "[Custom] Traveler's Boots",
           "changes": [
             {
               "field": "residentSpEffectId3",
@@ -85817,7 +86369,7 @@
         {
           "id": 9230100,
           "donor": 5000100,
-          "name": "[Custom] Goldmask\u0027s Rags",
+          "name": "[Custom] Goldmask's Rags",
           "changes": [
             {
               "field": "equipModelId",
@@ -94752,7 +95304,7 @@
         {
           "id": 9540000,
           "donor": 5000000,
-          "name": "[Custom] Witch\u0027s Glintstone Crown",
+          "name": "[Custom] Witch's Glintstone Crown",
           "changes": [
             {
               "field": "equipModelId",
@@ -95747,7 +96299,7 @@
         {
           "id": 9590100,
           "donor": 5000100,
-          "name": "[Custom] Millicent\u0027s Robe",
+          "name": "[Custom] Millicent's Robe",
           "changes": [
             {
               "field": "equipModelId",
@@ -95878,7 +96430,7 @@
         {
           "id": 9590200,
           "donor": 5000200,
-          "name": "[Custom] Millicent\u0027s Gloves",
+          "name": "[Custom] Millicent's Gloves",
           "changes": [
             {
               "field": "residentSpEffectId3",
@@ -95933,7 +96485,7 @@
         {
           "id": 9590300,
           "donor": 5000300,
-          "name": "[Custom] Millicent\u0027s Boots",
+          "name": "[Custom] Millicent's Boots",
           "changes": [
             {
               "field": "residentSpEffectId3",
@@ -95988,7 +96540,7 @@
         {
           "id": 9600100,
           "donor": 5000100,
-          "name": "[Custom] Millicent\u0027s Tunic",
+          "name": "[Custom] Millicent's Tunic",
           "changes": [
             {
               "field": "equipModelId",
@@ -96777,7 +97329,7 @@
         {
           "id": 9700000,
           "donor": 5000000,
-          "name": "[Custom] Dane\u0027s Hat",
+          "name": "[Custom] Dane's Hat",
           "changes": [
             {
               "field": "equipModelId",
@@ -97942,7 +98494,7 @@
         {
           "id": 9730100,
           "donor": 5000100,
-          "name": "[Custom] Leda\u0027s Armor",
+          "name": "[Custom] Leda's Armor",
           "changes": [
             {
               "field": "equipModelId",
@@ -98346,7 +98898,7 @@
         {
           "id": 9750000,
           "donor": 5000000,
-          "name": "[Custom] Thiollier\u0027s Mask",
+          "name": "[Custom] Thiollier's Mask",
           "changes": [
             {
               "field": "equipModelId",
@@ -98465,7 +99017,7 @@
         {
           "id": 9750100,
           "donor": 5000100,
-          "name": "[Custom] Thiollier\u0027s Garb",
+          "name": "[Custom] Thiollier's Garb",
           "changes": [
             {
               "field": "equipModelId",
@@ -98640,7 +99192,7 @@
         {
           "id": 9750200,
           "donor": 5000200,
-          "name": "[Custom] Thiollier\u0027s Gloves",
+          "name": "[Custom] Thiollier's Gloves",
           "changes": [
             {
               "field": "residentSpEffectId3",
@@ -98695,7 +99247,7 @@
         {
           "id": 9750300,
           "donor": 5000300,
-          "name": "[Custom] Thiollier\u0027s Trousers",
+          "name": "[Custom] Thiollier's Trousers",
           "changes": [
             {
               "field": "residentSpEffectId3",
@@ -98742,7 +99294,7 @@
         {
           "id": 9751100,
           "donor": 5000100,
-          "name": "[Custom] Thiollier\u0027s Garb (Altered)",
+          "name": "[Custom] Thiollier's Garb (Altered)",
           "changes": [
             {
               "field": "equipModelId",
@@ -98857,7 +99409,7 @@
         {
           "id": 9760000,
           "donor": 5000000,
-          "name": "[Custom] Dancer\u0027s Hood",
+          "name": "[Custom] Dancer's Hood",
           "changes": [
             {
               "field": "equipModelId",
@@ -98932,7 +99484,7 @@
         {
           "id": 9760100,
           "donor": 5000100,
-          "name": "[Custom] Dancer\u0027s Dress",
+          "name": "[Custom] Dancer's Dress",
           "changes": [
             {
               "field": "equipModelId",
@@ -99099,7 +99651,7 @@
         {
           "id": 9760200,
           "donor": 5000200,
-          "name": "[Custom] Dancer\u0027s Bracer",
+          "name": "[Custom] Dancer's Bracer",
           "changes": [
             {
               "field": "residentSpEffectId3",
@@ -99134,7 +99686,7 @@
         {
           "id": 9760300,
           "donor": 5000300,
-          "name": "[Custom] Dancer\u0027s Trousers",
+          "name": "[Custom] Dancer's Trousers",
           "changes": [
             {
               "field": "residentSpEffectId3",
@@ -99165,7 +99717,7 @@
         {
           "id": 9761100,
           "donor": 5000100,
-          "name": "[Custom] Dancer\u0027s Dress (Altered)",
+          "name": "[Custom] Dancer's Dress (Altered)",
           "changes": [
             {
               "field": "equipModelId",
@@ -100463,7 +101015,7 @@
         {
           "id": 9800000,
           "donor": 5000000,
-          "name": "[Custom] Wise Man\u0027s Mask",
+          "name": "[Custom] Wise Man's Mask",
           "changes": [
             {
               "field": "equipModelId",
@@ -100582,7 +101134,7 @@
         {
           "id": 9800100,
           "donor": 5000100,
-          "name": "[Custom] Ansbach\u0027s Attire",
+          "name": "[Custom] Ansbach's Attire",
           "changes": [
             {
               "field": "equipModelId",
@@ -100765,7 +101317,7 @@
         {
           "id": 9800200,
           "donor": 5000200,
-          "name": "[Custom] Ansbach\u0027s Manchettes",
+          "name": "[Custom] Ansbach's Manchettes",
           "changes": [
             {
               "field": "residentSpEffectId3",
@@ -100808,7 +101360,7 @@
         {
           "id": 9800300,
           "donor": 5000300,
-          "name": "[Custom] Ansbach\u0027s Boots",
+          "name": "[Custom] Ansbach's Boots",
           "changes": [
             {
               "field": "residentSpEffectId3",
@@ -100855,7 +101407,7 @@
         {
           "id": 9801100,
           "donor": 5000100,
-          "name": "[Custom] Ansbach\u0027s Attire (Altered)",
+          "name": "[Custom] Ansbach's Attire (Altered)",
           "changes": [
             {
               "field": "equipModelId",
@@ -100974,7 +101526,7 @@
         {
           "id": 9810000,
           "donor": 5000000,
-          "name": "[Custom] Freyja\u0027s Helm",
+          "name": "[Custom] Freyja's Helm",
           "changes": [
             {
               "field": "equipModelId",
@@ -101089,7 +101641,7 @@
         {
           "id": 9810100,
           "donor": 5000100,
-          "name": "[Custom] Freyja\u0027s Armor",
+          "name": "[Custom] Freyja's Armor",
           "changes": [
             {
               "field": "equipModelId",
@@ -101244,7 +101796,7 @@
         {
           "id": 9810200,
           "donor": 5000200,
-          "name": "[Custom] Freyja\u0027s Gauntlets",
+          "name": "[Custom] Freyja's Gauntlets",
           "changes": [
             {
               "field": "residentSpEffectId3",
@@ -101299,7 +101851,7 @@
         {
           "id": 9810300,
           "donor": 5000300,
-          "name": "[Custom] Freyja\u0027s Greaves",
+          "name": "[Custom] Freyja's Greaves",
           "changes": [
             {
               "field": "residentSpEffectId3",
@@ -101330,7 +101882,7 @@
         {
           "id": 9811100,
           "donor": 5000100,
-          "name": "[Custom] Freyja\u0027s Armor (Altered)",
+          "name": "[Custom] Freyja's Armor (Altered)",
           "changes": [
             {
               "field": "equipModelId",
@@ -102288,7 +102840,7 @@
         {
           "id": 9850000,
           "donor": 5000000,
-          "name": "[Custom] Igon\u0027s Helm",
+          "name": "[Custom] Igon's Helm",
           "changes": [
             {
               "field": "equipModelId",
@@ -102399,7 +102951,7 @@
         {
           "id": 9850100,
           "donor": 5000100,
-          "name": "[Custom] Igon\u0027s Armor",
+          "name": "[Custom] Igon's Armor",
           "changes": [
             {
               "field": "equipModelId",
@@ -102550,7 +103102,7 @@
         {
           "id": 9850200,
           "donor": 5000200,
-          "name": "[Custom] Igon\u0027s Gauntlets",
+          "name": "[Custom] Igon's Gauntlets",
           "changes": [
             {
               "field": "residentSpEffectId3",
@@ -102601,7 +103153,7 @@
         {
           "id": 9850300,
           "donor": 5000300,
-          "name": "[Custom] Igon\u0027s Loincloth",
+          "name": "[Custom] Igon's Loincloth",
           "changes": [
             {
               "field": "residentSpEffectId3",
@@ -102636,7 +103188,7 @@
         {
           "id": 9851000,
           "donor": 5000000,
-          "name": "[Custom] Igon\u0027s Helm (Altered)",
+          "name": "[Custom] Igon's Helm (Altered)",
           "changes": [
             {
               "field": "equipModelId",
@@ -102747,7 +103299,7 @@
         {
           "id": 9851100,
           "donor": 5000100,
-          "name": "[Custom] Igon\u0027s Armor (Altered)",
+          "name": "[Custom] Igon's Armor (Altered)",
           "changes": [
             {
               "field": "equipModelId",
@@ -103312,7 +103864,7 @@
         {
           "id": 9870000,
           "donor": 5000000,
-          "name": "[Custom] St. Trina\u0027s Blossom",
+          "name": "[Custom] St. Trina's Blossom",
           "changes": [
             {
               "field": "equipModelId",
@@ -103367,7 +103919,7 @@
         {
           "id": 10000000,
           "donor": 5000000,
-          "name": "[Custom] Gaius\u0027s Helm",
+          "name": "[Custom] Gaius's Helm",
           "changes": [
             {
               "field": "equipModelId",
@@ -103510,7 +104062,7 @@
         {
           "id": 10000100,
           "donor": 5000100,
-          "name": "[Custom] Gaius\u0027s Armor",
+          "name": "[Custom] Gaius's Armor",
           "changes": [
             {
               "field": "equipModelId",
@@ -103765,7 +104317,7 @@
         {
           "id": 10000200,
           "donor": 5000200,
-          "name": "[Custom] Gaius\u0027s Gauntlets",
+          "name": "[Custom] Gaius's Gauntlets",
           "changes": [
             {
               "field": "residentSpEffectId3",
@@ -103836,7 +104388,7 @@
         {
           "id": 10000300,
           "donor": 5000300,
-          "name": "[Custom] Gaius\u0027s Greaves",
+          "name": "[Custom] Gaius's Greaves",
           "changes": [
             {
               "field": "residentSpEffectId3",
@@ -104584,7 +105136,7 @@
         {
           "id": 10020100,
           "donor": 5000100,
-          "name": "[Custom] Ascetic\u0027s Loincloth",
+          "name": "[Custom] Ascetic's Loincloth",
           "changes": [
             {
               "field": "equipModelId",
@@ -104683,7 +105235,7 @@
         {
           "id": 10020200,
           "donor": 5000200,
-          "name": "[Custom] Ascetic\u0027s Wrist Guards",
+          "name": "[Custom] Ascetic's Wrist Guards",
           "changes": [
             {
               "field": "residentSpEffectId3",
@@ -104718,7 +105270,7 @@
         {
           "id": 10020300,
           "donor": 5000300,
-          "name": "[Custom] Ascetic\u0027s Ankle Guards",
+          "name": "[Custom] Ascetic's Ankle Guards",
           "changes": [
             {
               "field": "residentSpEffectId3",
@@ -104749,7 +105301,7 @@
         {
           "id": 10030000,
           "donor": 5000000,
-          "name": "[Custom] Messmer\u0027s Helm",
+          "name": "[Custom] Messmer's Helm",
           "changes": [
             {
               "field": "equipModelId",
@@ -104840,7 +105392,7 @@
         {
           "id": 10030100,
           "donor": 5000100,
-          "name": "[Custom] Messmer\u0027s Armor",
+          "name": "[Custom] Messmer's Armor",
           "changes": [
             {
               "field": "equipModelId",
@@ -104995,7 +105547,7 @@
         {
           "id": 10030200,
           "donor": 5000200,
-          "name": "[Custom] Messmer\u0027s Gauntlets",
+          "name": "[Custom] Messmer's Gauntlets",
           "changes": [
             {
               "field": "residentSpEffectId3",
@@ -105030,7 +105582,7 @@
         {
           "id": 10030300,
           "donor": 5000300,
-          "name": "[Custom] Messmer\u0027s Greaves",
+          "name": "[Custom] Messmer's Greaves",
           "changes": [
             {
               "field": "residentSpEffectId3",
@@ -105065,7 +105617,7 @@
         {
           "id": 10031000,
           "donor": 5000000,
-          "name": "[Custom] Messmer\u0027s Helm (Altered)",
+          "name": "[Custom] Messmer's Helm (Altered)",
           "changes": [
             {
               "field": "equipModelId",
@@ -105231,7 +105783,7 @@
         {
           "id": 10040100,
           "donor": 5000100,
-          "name": "[Custom] Gravebird\u0027s Blackquill Armor",
+          "name": "[Custom] Gravebird's Blackquill Armor",
           "changes": [
             {
               "field": "equipModelId",
@@ -107504,7 +108056,7 @@
         {
           "id": 10090000,
           "donor": 5000000,
-          "name": "[Custom] Rellana\u0027s Helm",
+          "name": "[Custom] Rellana's Helm",
           "changes": [
             {
               "field": "equipModelId",
@@ -107619,7 +108171,7 @@
         {
           "id": 10090100,
           "donor": 5000100,
-          "name": "[Custom] Rellana\u0027s Armor",
+          "name": "[Custom] Rellana's Armor",
           "changes": [
             {
               "field": "equipModelId",
@@ -107746,7 +108298,7 @@
         {
           "id": 10090200,
           "donor": 5000200,
-          "name": "[Custom] Rellana\u0027s Gloves",
+          "name": "[Custom] Rellana's Gloves",
           "changes": [
             {
               "field": "residentSpEffectId3",
@@ -107797,7 +108349,7 @@
         {
           "id": 10090300,
           "donor": 5000300,
-          "name": "[Custom] Rellana\u0027s Greaves",
+          "name": "[Custom] Rellana's Greaves",
           "changes": [
             {
               "field": "residentSpEffectId3",
@@ -108549,7 +109101,7 @@
         {
           "id": 10107000,
           "donor": 5000000,
-          "name": "[Custom] Salza\u0027s Hood",
+          "name": "[Custom] Salza's Hood",
           "changes": [
             {
               "field": "equipModelId",
@@ -108644,7 +109196,7 @@
         {
           "id": 10110000,
           "donor": 5000000,
-          "name": "[Custom] Young Lion\u0027s Helm",
+          "name": "[Custom] Young Lion's Helm",
           "changes": [
             {
               "field": "equipModelId",
@@ -108735,7 +109287,7 @@
         {
           "id": 10110100,
           "donor": 5000100,
-          "name": "[Custom] Young Lion\u0027s Armor",
+          "name": "[Custom] Young Lion's Armor",
           "changes": [
             {
               "field": "equipModelId",
@@ -108894,7 +109446,7 @@
         {
           "id": 10110200,
           "donor": 5000200,
-          "name": "[Custom] Young Lion\u0027s Gauntlets",
+          "name": "[Custom] Young Lion's Gauntlets",
           "changes": [
             {
               "field": "residentSpEffectId3",
@@ -108945,7 +109497,7 @@
         {
           "id": 10110300,
           "donor": 5000300,
-          "name": "[Custom] Young Lion\u0027s Greaves",
+          "name": "[Custom] Young Lion's Greaves",
           "changes": [
             {
               "field": "residentSpEffectId3",
@@ -108996,7 +109548,7 @@
         {
           "id": 10111100,
           "donor": 5000100,
-          "name": "[Custom] Young Lion\u0027s Armor (Altered)",
+          "name": "[Custom] Young Lion's Armor (Altered)",
           "changes": [
             {
               "field": "equipModelId",
@@ -116069,6 +116621,595 @@
         9999
       ],
       "remove": []
+    },
+    {
+      "name": "AntiqueStandParam",
+      "typed": false,
+      "definitionSha256": "224824524c642ca82b4a8f4a915cbded687cb51573d4de0d9f65d46455025c9a",
+      "sha256": "42b7d6d6532a749c4c1924578040994d9281228a254a5de235c490d85a4c13b9",
+      "rows": [
+        {
+          "id": 19011,
+          "donor": 19010,
+          "name": "[Tarnished] White Chalice",
+          "changes": [
+            {
+              "offset": 9,
+              "value": 4
+            },
+            {
+              "offset": 10,
+              "value": 4
+            },
+            {
+              "offset": 11,
+              "value": 4
+            },
+            {
+              "offset": 12,
+              "value": 0
+            },
+            {
+              "offset": 13,
+              "value": 0
+            },
+            {
+              "offset": 16,
+              "value": 164
+            },
+            {
+              "offset": 17,
+              "value": 84
+            },
+            {
+              "offset": 18,
+              "value": 137
+            },
+            {
+              "offset": 20,
+              "value": 4
+            },
+            {
+              "offset": 21,
+              "value": 4
+            },
+            {
+              "offset": 22,
+              "value": 4
+            }
+          ]
+        }
+      ],
+      "order": [
+        1000,
+        1001,
+        1002,
+        1003,
+        1004,
+        1005,
+        1006,
+        2000,
+        2001,
+        2002,
+        2003,
+        2004,
+        2005,
+        2006,
+        3000,
+        3001,
+        3002,
+        3003,
+        3004,
+        3005,
+        3006,
+        4000,
+        4001,
+        4002,
+        4003,
+        4004,
+        4005,
+        4006,
+        5000,
+        5001,
+        5002,
+        5003,
+        5004,
+        5005,
+        5006,
+        6000,
+        6001,
+        6002,
+        6003,
+        6004,
+        6005,
+        6006,
+        7000,
+        7001,
+        7002,
+        7003,
+        7004,
+        7005,
+        7006,
+        8000,
+        8001,
+        8002,
+        8003,
+        8004,
+        8005,
+        8006,
+        9000,
+        9001,
+        9002,
+        9003,
+        9004,
+        9005,
+        9006,
+        10000,
+        10001,
+        10002,
+        10003,
+        10004,
+        10005,
+        10006,
+        19000,
+        19001,
+        19002,
+        19010,
+        19011
+      ],
+      "remove": []
+    },
+    {
+      "name": "EquipParamGoods",
+      "typed": false,
+      "definitionSha256": "c4bd63486daac1211a1763b787579ed5649981bf40cc9fa2f3bb66254e2d1c53",
+      "sha256": "7ceec96abd488c0005b026ba3951a343f4589d285f9edf48a8182777b2634775",
+      "rows": [
+        {
+          "id": 9000100,
+          "donor": 9660,
+          "name": "[Tarnished] White Chalice",
+          "changes": []
+        }
+      ],
+      "order": [
+        0,
+        2,
+        11,
+        12,
+        51,
+        52,
+        60,
+        61,
+        62,
+        63,
+        64,
+        65,
+        66,
+        67,
+        68,
+        69,
+        300,
+        320,
+        330,
+        340,
+        350,
+        360,
+        370,
+        390,
+        391,
+        600,
+        640,
+        650,
+        660,
+        670,
+        700,
+        820,
+        830,
+        900,
+        910,
+        920,
+        930,
+        940,
+        950,
+        960,
+        1000,
+        1001,
+        1002,
+        1003,
+        1004,
+        1005,
+        1006,
+        1007,
+        1008,
+        1009,
+        1010,
+        1011,
+        1012,
+        1013,
+        1014,
+        1015,
+        1016,
+        1017,
+        1018,
+        1019,
+        1020,
+        1021,
+        1022,
+        1023,
+        1024,
+        1025,
+        1100,
+        1190,
+        1200,
+        1210,
+        1290,
+        1400,
+        1410,
+        1420,
+        1430,
+        1440,
+        1450,
+        1460,
+        1470,
+        1480,
+        1490,
+        1690,
+        1700,
+        1720,
+        1730,
+        1740,
+        1750,
+        3000,
+        3010,
+        3011,
+        3030,
+        3050,
+        3051,
+        3060,
+        3070,
+        3080,
+        3310,
+        3350,
+        3500,
+        3510,
+        3520,
+        3550,
+        3580,
+        3610,
+        8000,
+        8005,
+        8500,
+        9000,
+        9001,
+        9002,
+        9003,
+        9004,
+        9005,
+        9006,
+        9007,
+        9008,
+        9009,
+        9010,
+        9011,
+        9012,
+        9013,
+        9014,
+        9015,
+        9016,
+        9017,
+        9018,
+        9019,
+        9020,
+        9021,
+        9022,
+        9023,
+        9024,
+        9026,
+        9027,
+        9028,
+        9029,
+        9030,
+        9031,
+        9032,
+        9033,
+        9034,
+        9035,
+        9036,
+        9037,
+        9039,
+        9040,
+        9041,
+        9042,
+        9043,
+        9045,
+        9046,
+        9047,
+        9048,
+        9060,
+        9061,
+        9062,
+        9063,
+        9064,
+        9065,
+        9066,
+        9067,
+        9070,
+        9600,
+        9601,
+        9602,
+        9603,
+        9604,
+        9605,
+        9606,
+        9607,
+        9608,
+        9609,
+        9610,
+        9611,
+        9612,
+        9613,
+        9614,
+        9615,
+        9616,
+        9617,
+        9618,
+        9619,
+        9620,
+        9621,
+        9622,
+        9623,
+        9650,
+        9651,
+        9652,
+        9660,
+        9700,
+        9703,
+        9706,
+        9709,
+        9712,
+        9715,
+        9718,
+        9721,
+        9800,
+        9803,
+        9806,
+        9809,
+        9812,
+        9815,
+        9818,
+        9821,
+        9900,
+        9901,
+        9902,
+        9903,
+        9904,
+        9905,
+        9906,
+        9910,
+        9911,
+        9912,
+        9913,
+        9914,
+        9915,
+        9916,
+        9920,
+        9921,
+        9925,
+        9926,
+        9930,
+        9931,
+        9935,
+        9936,
+        9940,
+        9941,
+        9945,
+        9946,
+        9950,
+        9951,
+        9955,
+        9956,
+        10050,
+        10055,
+        10060,
+        10100,
+        10101,
+        10102,
+        11000,
+        11001,
+        11002,
+        11004,
+        11006,
+        11007,
+        11008,
+        11009,
+        11010,
+        11011,
+        11013,
+        11014,
+        11015,
+        11016,
+        11018,
+        11019,
+        11020,
+        11025,
+        11026,
+        11027,
+        11028,
+        11029,
+        11030,
+        11031,
+        40000,
+        40010,
+        40020,
+        40030,
+        40050,
+        40060,
+        40100,
+        40110,
+        40120,
+        40130,
+        40150,
+        40160,
+        40200,
+        40210,
+        40220,
+        40230,
+        40250,
+        40260,
+        40300,
+        40310,
+        40320,
+        40330,
+        40350,
+        40360,
+        40400,
+        40410,
+        40420,
+        40430,
+        40450,
+        40460,
+        40500,
+        40510,
+        40520,
+        40530,
+        40550,
+        40560,
+        40600,
+        40610,
+        40620,
+        40630,
+        40650,
+        40660,
+        40700,
+        40710,
+        40720,
+        40730,
+        40750,
+        40760,
+        40800,
+        40810,
+        40820,
+        40830,
+        40850,
+        40860,
+        40900,
+        40910,
+        40920,
+        40930,
+        40950,
+        40960,
+        45000,
+        45001,
+        45002,
+        45003,
+        45004,
+        45006,
+        45007,
+        45008,
+        45010,
+        45011,
+        45013,
+        45014,
+        45015,
+        45016,
+        45018,
+        45019,
+        45020,
+        45021,
+        45022,
+        45023,
+        45024,
+        45026,
+        45027,
+        45028,
+        45029,
+        45030,
+        45031,
+        45032,
+        45033,
+        45034,
+        45035,
+        45036,
+        45037,
+        45100,
+        45101,
+        45102,
+        45103,
+        45104,
+        45105,
+        45106,
+        45107,
+        45108,
+        50200,
+        50201,
+        50202,
+        50203,
+        6000500,
+        8000000,
+        8000001,
+        8010000,
+        8010001,
+        8010100,
+        8010101,
+        8020000,
+        8020001,
+        8020200,
+        8020201,
+        8100000,
+        8100001,
+        8100500,
+        8100501,
+        8120000,
+        8120001,
+        8200000,
+        8200001,
+        8200500,
+        8200501,
+        8210700,
+        8210701,
+        8230000,
+        8230001,
+        8330103,
+        8330104,
+        8330500,
+        8330700,
+        8350400,
+        8360000,
+        8370000,
+        8410000,
+        8410100,
+        8420100,
+        8420200,
+        8430000,
+        8440000,
+        8440001,
+        8440200,
+        8450100,
+        8460200,
+        8460400,
+        8500000,
+        8500100,
+        8500101,
+        8500102,
+        8530200,
+        8600300,
+        8610000,
+        8610100,
+        8640000,
+        8640100,
+        8642000,
+        8650000,
+        8650100,
+        8660200,
+        8660300,
+        8700002,
+        8710002,
+        9000100,
+        999999999
+      ],
+      "remove": []
     }
-  ]
+  ],
+  "additionalErRegulationSha256": ["b8cdab84c0772f66811fdc5176a381877ca6657b37d420cc2c1562a90d63870e"]
 }
