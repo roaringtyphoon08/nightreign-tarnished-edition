@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "version": "0.2.0-rc037",
+  "version": "0.3.8",
   "catalog": "armor004-loadout015",
   "compatibility": "tested-with-sote",
   "sources": {
@@ -10848,12 +10848,12 @@
     {
       "path": "natives/chr_face_render.dll",
       "size": 1068032,
-      "sha256": "57078079c888a510c9eb63c148e6747b3fc01ef963d8dc02cda921b5659b21fb"
+      "sha256": "f0f3f78099fe1edc5ef05066aa8f1390ad337a7aade6675116fc2f327657da0d"
     },
     {
       "path": "natives/chr_hero11.dll",
-      "size": 306176,
-      "sha256": "214023ba67fe92979797f6483600929ebebb0f525c10e2493c41b389600be54a"
+      "size": 307200,
+      "sha256": "5d3000cbe040e5d7bcbc26010bdca59c06d7448c0cfb941e79e8006e9faa61e8"
     },
     {
       "path": "natives/chr_preview.dll",
@@ -11152,8 +11152,8 @@
     },
     {
       "path": "Launch.ps1",
-      "size": 3978,
-      "sha256": "4b3e0b6de0a0677e79461db86dc23842f0095500464095a6f7ba81e714efdd59"
+      "size": 3975,
+      "sha256": "946266e3066c5d6bb624a8b729ada4b5d2f3e5f49b516237c9efb27e64dbf137"
     },
     {
       "path": "licenses/me3-LICENSE-APACHE.txt",
@@ -11187,8 +11187,8 @@
     },
     {
       "path": "README.txt",
-      "size": 5660,
-      "sha256": "616296377b85c4a1b011fbe0fad2a81163d0b9cae9489919a301d79c5711fec2"
+      "size": 5686,
+      "sha256": "8960f4d99b09b2f9a98d994a338aac7ca40d0f108e1e688ca35dbfae50ae722e"
     }
   ],
   "additionalEldenRingBuilds": [

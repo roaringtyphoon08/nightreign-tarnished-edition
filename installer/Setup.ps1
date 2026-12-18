@@ -10,7 +10,7 @@ function Check-Prerequisites([string]$ER,[string]$NR){
     try{$null=Test-SupportedGames $ER $NR (Join-Path $PSScriptRoot 'supported-games.json');$script:preflightPassed=$true;'Supported game files found.'}
     catch{$_.Exception.Message}
     'Developed with Shadow of the Erdtree installed. Base-only installations and Tarnished DLC items/weapons are untested. Offline single-player; co-op untested.'
-    if(-not(Release-Ready)){'Source package check failed. Installation remains disabled.'}
+    if(-not(Release-Ready)){'Installer package check failed. Installation remains disabled.'}
 }
 if(-not $EldenRing -or -not $Nightreign){
     Import-Module (Join-Path $PSScriptRoot 'SteamFolders.psm1') -Force
@@ -22,11 +22,11 @@ if($CheckOnly){Check-Prerequisites $EldenRing $Nightreign;if($script:preflightPa
 Add-Type -AssemblyName System.Windows.Forms
 Add-Type -AssemblyName System.Drawing
 [Windows.Forms.Application]::EnableVisualStyles()
-$form=[Windows.Forms.Form]::new();$form.Text='Tarnished 037 - Source test';$form.ClientSize=[Drawing.Size]::new(740,570)
+$form=[Windows.Forms.Form]::new();$form.Text='Tarnished 0.3.8 Setup';$form.ClientSize=[Drawing.Size]::new(740,570)
 $form.StartPosition='CenterScreen';$form.FormBorderStyle='FixedDialog';$form.MaximizeBox=$false;$form.Font=[Drawing.Font]::new('Segoe UI',10)
 $intro=[Windows.Forms.Label]::new();$intro.Text='Reconstruct Tarnished from both installed games. Games, saves and existing installations are preserved.';$intro.SetBounds(20,15,700,48);$form.Controls.Add($intro)
 $boxes=@()
-$defaultDestination=Join-Path ([Environment]::GetFolderPath('LocalApplicationData')) 'Tarnished-037-Test'
+$defaultDestination=Join-Path ([Environment]::GetFolderPath('LocalApplicationData')) 'Tarnished-0.3.8'
 if($Destination){$defaultDestination=$Destination}
 foreach($i in 0..2){
     $caption=[Windows.Forms.Label]::new();$caption.Text=@('Elden Ring Game folder','Nightreign Game folder','New mod installation folder')[$i];$caption.SetBounds(20,(70+$i*72),620,24)
@@ -37,7 +37,7 @@ foreach($i in 0..2){
         $dialog=[Windows.Forms.FolderBrowserDialog]::new();$dialog.ShowNewFolderButton=$false
         $dialog.Description=if($this.Name -eq 'DestinationParent'){'Choose the parent folder for a new Tarnished installation'}else{'Choose the game folder'}
         if($dialog.ShowDialog() -eq 'OK'){
-            $this.Tag.Text=if($this.Name -eq 'DestinationParent'){Join-Path $dialog.SelectedPath 'Tarnished-037-Test'}else{$dialog.SelectedPath}
+            $this.Tag.Text=if($this.Name -eq 'DestinationParent'){Join-Path $dialog.SelectedPath 'Tarnished-0.3.8'}else{$dialog.SelectedPath}
         }
         $dialog.Dispose()
     })

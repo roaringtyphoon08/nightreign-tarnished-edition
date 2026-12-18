@@ -42,12 +42,12 @@ function Resolve-ChildFile([string]$Root, [string]$Relative) {
 }
 
 function Test-SourcePackage([string]$Release) {
-    $marker = Resolve-ChildFile $Release 'source-test.json'
+    $marker = Resolve-ChildFile $Release 'release-ready.json'
     $manifest = Resolve-ChildFile $Release 'payload-manifest.json'
     if (-not (Test-Path -LiteralPath $marker -PathType Leaf) -or
         -not (Test-Path -LiteralPath $manifest -PathType Leaf)) { return $false }
     $ready = Get-Content -LiteralPath $marker -Raw | ConvertFrom-Json
-    if ($ready.status -cne 'source-test' -or $ready.manifestSha256 -cne 'f27ca8c43ed75ce24df6d6cf22cc8ca3202045d75e539135a3072bd49cc11203' -or
+    if ($ready.status -cne 'verified' -or $ready.manifestSha256 -cne '6c99b1b0006143cecfd36db682a1123a62eb2f5b80e4698999a1a46eaa4e39cb' -or
         $ready.manifestSha256 -cne (Get-FileHash -LiteralPath $manifest).Hash.ToLowerInvariant()) { return $false }
     return $ready.version -ceq (Get-Content -LiteralPath $manifest -Raw | ConvertFrom-Json).version
 }

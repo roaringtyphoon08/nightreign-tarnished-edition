@@ -56,7 +56,7 @@ $oldAccount = $env:CHR_TARNISHED_ACCOUNT; $oldSave = $env:CHR_TARNISHED_SAVEFILE
 try {
     $env:CHR_TARNISHED_ACCOUNT = $account
     $env:CHR_TARNISHED_SAVEFILE = $save
-    & $me3 launch -g nightreign --exe $gameExe -p $profile --online=false --savefile $save -d
+    & $me3 launch -g nightreign --exe $gameExe -p $profile --online=false --savefile $save
     if ($LASTEXITCODE) { throw "Mod loader exited with code $LASTEXITCODE" }
 } finally {
     $env:CHR_TARNISHED_ACCOUNT = $oldAccount

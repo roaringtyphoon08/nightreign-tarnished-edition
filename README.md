@@ -1,6 +1,6 @@
 # Tarnished for Elden Ring Nightreign
 
-**Build 037 · Windows · Offline single-player**
+**Version 0.3.8**
 
 Create a Tarnished at the Roundtable. Choose your appearance, armor, stats, starting weapon, passive, skill and ultimate. Save up to eight character builds at **Change Garb** and switch between them before expeditions.
 
@@ -8,17 +8,22 @@ Create a Tarnished at the Roundtable. Choose your appearance, armor, stats, star
 
 ## What's included
 
-- Weapons, Ashes of War, sorceries and incantations from *Shadow of the Erdtree*, including Light Greatswords and Throwing Blades.
-- Starter weapons and Dormant Powers for the new weapon classes.
-- Ironeye's bow moveset and Guardian's guard counters through their respective passives.
-- An all-white relic vessel for the Tarnished and offline Deep of Night progression.
+- Adds new Tarnished character to the game. Change character, select Tarnished, and go to the Change Garb menu to customize
+- Includes the full customization menu of Elden Ring, including facial morphing, skin/hair color, and body hair
+- All armor and weapons from Elden Ring and SoTE included, including new incantations, sorceries, and ashes of war
+- Change tarnished stats, default is 26 in all stats at lv 15
+- Starter weapons (the white common weapons are starter weapons) for all weapons classes and Dormant Powers for all weapon classes
+- Change the passive, skill, and ultimate of your tarnished to those of the nightfarers in Nightreign
+- An all-white relic vessel for the Tarnished so you may equip and customize relic combinations however you please
+- Offline Deep of Night progression
+
 
 ## Before you install
 
 - Use 64-bit Windows 10 or 11 and sign in to Steam with the account you use to play.
-- Install **Elden Ring with Shadow of the Erdtree** and **Elden Ring Nightreign 1.3.3.0**. Setup checks both games against supported file versions.
+- Install **Elden Ring with Shadow of the Erdtree** and **Elden Ring Nightreign 1.3.3.0**. `Setup.cmd` checks for both games.
 - Start unmodded Nightreign once, then close it.
-- Keep **at least 12 GiB free** on the destination drive. Allow time for conversion. The base conversion alone took about 32 minutes on the development machine.
+- Keep **at least 12 GiB free** on the install drive. Allow time for conversion. The base conversion alone took about 32 minutes on the development machine.
 
 Setup reconstructs game assets locally from your installations. The ZIP includes the mod, ME3 and the required installer runtimes. You don't need to install Python, .NET or a compiler separately.
 
@@ -26,16 +31,15 @@ Setup reconstructs game assets locally from your installations. The ZIP includes
 
 1. Extract the entire ZIP into a short, local path outside both games. Keep the extracted files together.
 2. Open `Setup.cmd` in the extracted folder. Check the two Steam paths. If either is wrong, use **Browse** to select that game's `Game` folder, then click **Check folders**.
-3. Choose a **new mod folder** such as `D:\Mods\Tarnished`. Its parent folder must already exist. Keep it separate from both games, the extracted installer and your saves.
+3. Choose a **new mod folder** such as `D:\Mods\Tarnished-0.3.8`. Its parent folder must already exist. Keep it separate from both games, the extracted installer and your saves.
 4. Click **Install**. Leave the window open while setup converts and verifies files. Wait for **Installation complete**.
-5. With Steam running, open the destination folder from step 3 and double-click `Launch.cmd`. For the example above, that's `D:\Mods\Tarnished\Launch.cmd`.
+5. With Steam running, open the destination folder from step 3 and double-click `Launch.cmd`. For the example above, that's `D:\Mods\Tarnished-0.3.8\Launch.cmd`.
 
 Setup never starts the game automatically. For easier access, create a desktop shortcut to the installed `Launch.cmd`. Keep the extracted installer if you plan to use its uninstall script.
 
 ## Saves and offline play
 
-The launcher uses the active Steam account and the separate save file `CHR_TARNISHED.sl2`. A fresh installation can load existing progress for that account. Back up your save and its companion files before updating or troubleshooting. Keep account-bound files together.
-
+The launcher uses the active Steam account and the separate save file `CHR_TARNISHED.sl2` (default %APPDATA%\Nightreign\<SteamID64>\CHR_TARNISHED.sl2) A fresh installation can load existing progress for that account. Back up your save and its companion files before updating or troubleshooting. 
 Always use the installed launcher for offline play. Leave online play disabled and keep the mod out of the original game folders. Co-op and compatibility with other mods are untested.
 
 ## Troubleshooting
@@ -49,7 +53,7 @@ Always use the installed launcher for offline play. Leave online play disabled a
 | No active Steam account | Sign in to Steam, launch unmodded Nightreign once, close it and try again. |
 | Appearance stops refreshing or a preset fails | Save and restart after a long editing session. Reload and reapply the preset if needed. |
 
-If you report a problem, include build 037, your game versions and the exact error. Review logs for account information and local paths before sharing. Avoid uploading the staging folder or generated installation, which contain game assets. Runtime logs are stored beside the mod's native DLLs.
+If you report a problem, include version 0.3.8, your game versions and the exact error. Review logs for account information and local paths before sharing. Avoid uploading the staging folder or generated installation, which contain game assets. Runtime logs are stored beside the mod's native DLLs.
 
 ## Update or uninstall
 
@@ -58,7 +62,7 @@ For updates, install into a new folder and keep the old installation until you'v
 To uninstall, close Nightreign. Open PowerShell in the extracted installer folder and replace the example path below with your installed mod folder.
 
 ```powershell
-powershell.exe -NoProfile -ExecutionPolicy Bypass -File .\installer\Uninstall.ps1 -Installation "D:\Mods\Tarnished"
+powershell.exe -NoProfile -ExecutionPolicy Bypass -File .\installer\Uninstall.ps1 -Installation "D:\Mods\Tarnished-0.3.8"
 ```
 
 The uninstaller removes unchanged files listed in the installation receipt. It preserves saves, presets, modified or unknown files, logs, folders and the receipt.

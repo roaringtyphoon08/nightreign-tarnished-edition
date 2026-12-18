@@ -1,10 +1,14 @@
-Tarnished 037 | Source installer test | Offline only
+Tarnished 0.3.8 | Installer | Offline only
 
-Extract the whole ZIP to a short local folder outside both games.
-Close Nightreign. Keep at least 12 GiB free on the installation drive.
-Run Setup.cmd. Check the two Steam Game folders and choose a fresh destination.
-Click Install. Asset conversion takes time. Keep the window open until Installation complete.
-With Steam running, use Launch.cmd in your installed mod folder to play offline.
-The offline profile uses CHR_TARNISHED.sl2. Existing saves on that profile may load.
-Troubleshooting: save the setup message and the .tarnished-stage logs beside your destination.
-The original games and Shadow of the Erdtree are required. No development workspace is needed.
+INSTALL INSTRUCTIONS:
+
+1. Extract the whole ZIP.
+2. Ensure Nightreign and Elden Ring are closed. Keep at least 12 GiB free on the installation drive.
+3. Run Setup.cmd.
+4. Ensure both Elden Ring and Nightreign are installed and the installer has the correct folder for both installs.
+5. Select a folder for the install of the mod. The folder should be outside of the Elden Ring and Nightreign directories. For example, D:\Games\Tarnished-0.3.8
+6. Click Install. Asset conversion takes a while. It took me around 30 minutes or so. Keep the window open until the installation is complete.
+7. With Steam running, use Launch.cmd in your installed mod folder to play offline.
+
+The offline profile uses CHR_TARNISHED.sl2 as a save file. Default location is %APPDATA%\Nightreign\<SteamID64>\CHR_TARNISHED.sl2. The installer copies your existing Nightreign save data, so existing saves on that profile may load. Changes you save in the mod edition of the file are not saved to your Nightreign save and are also not uploaded to the steam cloud.
+If you encounter an error, save the setup message and the .tarnished-stage logs beside your destination. If you encounter no errors, you can delete the logs after installation.
