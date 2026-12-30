@@ -1,4 +1,4 @@
-﻿"""Reconstruct the fixed release from owned game archives, in bounded batches.
+"""Reconstruct the fixed release from owned game archives, in bounded batches.
 
 Only a fresh staging directory is accepted. It is not playable until the caller
 verifies the final inventory and publishes it. No saves or profiles are read.
@@ -63,7 +63,7 @@ def check_game(root, name, builds):
 
 
 class Builder:
-    def __init__(self, er, nr, output, toolchain):
+    def __init__(self, er, nr, output, toolchain, previous=None):
         manifest=json.loads((ROOT/'payload-manifest.json').read_text(encoding='utf-8'))
         if sha(ROOT/'data/content-update.json')!=manifest['recipeSha256']:
             raise ValueError('Content recipe mismatch. Extract a fresh copy of the ZIP.')
@@ -111,6 +111,19 @@ class Builder:
         self.sequence = 0
         self.sequence_lock = Lock()
         self.published = set()
+        sys.path.insert(0,str(ROOT/'installer'))
+        from reuse import AssetCache
+        self.cache=AssetCache(self,previous,manifest,plain,child,sha)
+        self.finished=set()
+
+    def cached_group(self, names, label):
+        # Update recipes read only their own baseline output. All members of
+        # a conversion batch must match before we can skip the whole batch.
+        if not names or not self.cache.reuse(names):return False
+        self.published.update(names)
+        self.finished.update(names)
+        print(f'Reused {label} ({len(names)} files)',flush=True)
+        return True
 
     def new(self, label):
         with self.sequence_lock:
@@ -198,7 +211,8 @@ class Builder:
         nr, er = self.games['NR'], self.games['ER']
         native = self.extract('NR', ['parts/bd_m_5000.partsbnd.dcx', 'parts/bd_m_5070.partsbnd.dcx', 'material/allmaterial.matbinbnd.dcx'])
         template, executor = native/'parts/bd_m_5000.partsbnd.dcx', native/'parts/bd_m_5070.partsbnd.dcx'
-        pieces = plan('armor')['pieces']
+        pieces = [r for r in plan('armor')['pieces'] if not self.cache.reuse(['mod/'+out['path'] for out in r['outputs']],baseline=True)]
+        print(f'Armor pairs to convert: {len(pieces)}',flush=True)
         for start in range(0, len(pieces), 20):
             batch = pieces[start:start+20]
             originals = self.extract('ER', [r['source'] for r in batch])
@@ -207,7 +221,7 @@ class Builder:
             self.clean(originals)
             print(f'Armor: {min(start+20, len(pieces))}/{len(pieces)} verified', flush=True)
 
-        copies = plan('original-copies')['files']
+        copies = [r for r in plan('original-copies')['files'] if not self.cache.reuse(['mod/'+r['target']],baseline=True)]
         for game in ('ER', 'NR'):
             rows = [r for r in copies if r['game'] == game]
             for start in range(0, len(rows), 20):
@@ -223,27 +237,31 @@ class Builder:
         nr, er = self.games['NR'], self.games['ER']
         template, executor = native/'parts/bd_m_5000.partsbnd.dcx', native/'parts/bd_m_5070.partsbnd.dcx'
 
-        body_names = [r['source'] for r in plan('bodies')['sourceRecords']]
-        originals = self.extract('ER', body_names+['parts/lg_m_0000.partsbnd.dcx','parts/hd_m_1570.partsbnd.dcx','parts/common_body.tpf.dcx','material/allmaterial.matbinbnd.dcx'])
-        male = self.new('male-body')
-        self.run('port-armor', nr, originals, native, male, '--tarnished-base-body')
-        self.convert('release-bodies', nr, originals, template, male/'mod/parts/fc_m_0000.partsbnd.dcx', originals/'parts/common_body.tpf.dcx', tool='bodies')
-        donor = self.new('torso-donor')
-        self.run('port-armor', nr, originals, native, donor, '--tarnished-body')
-        current = self.new('torso')
-        self.run('release-torso', nr, donor/'mod/parts/bd_m_9100.partsbnd.dcx', current)
-        current = self.repair(current, 'add-dummies', nr, template, output_before_input=True)
-        current = self.repair(current, 'executor-attachment', nr, executor)
-        self.publish(current)
-        for folder in (current, donor, male, originals, native): self.clean(folder)
-        originals = self.extract('ER', ['parts/hr_a_0113.partsbnd.dcx'])
-        self.convert('release-convert', nr, originals/'parts/hr_a_0113.partsbnd.dcx', tool='hair')
-        self.clean(originals)
+        if not self.cached_group(['mod/parts/'+r['part']+'.partsbnd.dcx' for r in plan('bodies')['sourceRecords']]+[n for n in self.expected if re.fullmatch(r'mod/parts/bd_[mf]_910[01](_l)?[.]partsbnd[.]dcx',n)],'bodies and attachments'):
+            body_names = [r['source'] for r in plan('bodies')['sourceRecords']]
+            originals = self.extract('ER', body_names+['parts/lg_m_0000.partsbnd.dcx','parts/hd_m_1570.partsbnd.dcx','parts/common_body.tpf.dcx','material/allmaterial.matbinbnd.dcx'])
+            male = self.new('male-body')
+            self.run('port-armor', nr, originals, native, male, '--tarnished-base-body')
+            self.convert('release-bodies', nr, originals, template, male/'mod/parts/fc_m_0000.partsbnd.dcx', originals/'parts/common_body.tpf.dcx', tool='bodies')
+            donor = self.new('torso-donor')
+            self.run('port-armor', nr, originals, native, donor, '--tarnished-body')
+            current = self.new('torso')
+            self.run('release-torso', nr, donor/'mod/parts/bd_m_9100.partsbnd.dcx', current)
+            current = self.repair(current, 'add-dummies', nr, template, output_before_input=True)
+            current = self.repair(current, 'executor-attachment', nr, executor)
+            self.publish(current)
+            for folder in (current, donor, male, originals, native): self.clean(folder)
+        else:self.clean(native)
+        if not self.cached_group(['mod/parts/hr_a_0113.partsbnd.dcx'],'hair'):
+            originals = self.extract('ER', ['parts/hr_a_0113.partsbnd.dcx'])
+            self.convert('release-convert', nr, originals/'parts/hr_a_0113.partsbnd.dcx', tool='hair')
+            self.clean(originals)
         print('Bodies, attachment carriers and hair verified', flush=True)
 
-        originals = {g:self.extract(g, list(plan('ui')[g.lower()])) for g in ('ER','NR')}
-        self.convert('release-ui', nr, originals['ER'], originals['NR'])
-        for folder in originals.values(): self.clean(folder)
+        if not self.cached_group(['mod/'+n for n in plan('ui')['outputs']],'menu textures'):
+            originals = {g:self.extract(g, list(plan('ui')[g.lower()])) for g in ('ER','NR')}
+            self.convert('release-ui', nr, originals['ER'], originals['NR'])
+            for folder in originals.values(): self.clean(folder)
         for label, command in [('materials','release-materials'), ('menu-messages','release-messages'), ('item-messages','release-messages')]:
             rows = plan(label)['sources']
             originals = {g:self.extract(g, [r['path'] for r in rows if r['game']==g]) for g in ('ER','NR')}
@@ -283,27 +301,30 @@ class Builder:
         self.publish_file(current/relative,relative)
         for folder in (current,original_nr,original_er):self.clean(folder)
         self.convert('release-regulation',nr,nr/'regulation.bin',self.defs['NR'],er/'regulation.bin',self.defs['ER'])
-        originals=self.extract('NR',[r['source'] for r in plan('duchess')['files']])
-        self.convert('release-duchess-assets',nr,originals)
-        self.clean(originals)
+        if not self.cached_group([r['path'] for r in plan('duchess')['files']],'character meshes'):
+            originals=self.extract('NR',[r['source'] for r in plan('duchess')['files']])
+            self.convert('release-duchess-assets',nr,originals)
+            self.clean(originals)
         print('Menus, materials, parameters and combat scripts verified',flush=True)
 
-        originals=self.extract('ER',[r['source'] for r in plan('geometry')['records']]+['facegen/facegen.fgbnd.dcx'])
-        morphs=self.new('morphs')
-        self.run('release-morph-inputs',nr,originals,originals/'facegen/facegen.fgbnd.dcx',er/'regulation.bin',self.defs['ER'],morphs)
-        self.clean(originals)
-        sys.path.insert(0,str(ROOT/'tools'))
-        from build_release_runtime_data import build
-        geometry=self.new('geometry');build(morphs,geometry)
-        self.publish(geometry,'natives');self.clean(geometry);self.clean(morphs)
-        originals=self.extract('NR',['chr/c0000.chrbnd.dcx'])
-        self.convert('release-appearance-reference',nr,er/'regulation.bin',self.defs['ER'],originals/'chr/c0000.chrbnd.dcx',prefix='natives')
-        self.clean(originals)
+        if not self.cached_group([n for n in self.expected if n.startswith('natives/')],'appearance data'):
+            originals=self.extract('ER',[r['source'] for r in plan('geometry')['records']]+['facegen/facegen.fgbnd.dcx'])
+            morphs=self.new('morphs')
+            self.run('release-morph-inputs',nr,originals,originals/'facegen/facegen.fgbnd.dcx',er/'regulation.bin',self.defs['ER'],morphs)
+            self.clean(originals)
+            sys.path.insert(0,str(ROOT/'tools'))
+            from build_release_runtime_data import build
+            geometry=self.new('geometry');build(morphs,geometry)
+            self.publish(geometry,'natives');self.clean(geometry);self.clean(morphs)
+            originals=self.extract('NR',['chr/c0000.chrbnd.dcx'])
+            self.convert('release-appearance-reference',nr,er/'regulation.bin',self.defs['ER'],originals/'chr/c0000.chrbnd.dcx',prefix='natives')
+            self.clean(originals)
         if self.published != set(self.expected):raise ValueError('Incomplete generated installation')
         for name,row in self.expected.items():
+            if name in self.finished:row=self.cache.inventory[name]
             p=child(self.output,name)
             if p.stat().st_size!=row['size'] or sha(p)!=row['sha256']:raise ValueError('Final verification failed: '+name)
-        print('PASS: all 1,918 mod files and 56 renderer inputs reconstructed and verified',flush=True)
+        print('Verified all 1,918 base mod files and 56 renderer inputs',flush=True)
 
 
 def update(builder):
@@ -311,25 +332,35 @@ def update(builder):
     print('Checking original assets for content update', flush=True)
     plan=json.loads((ROOT/'data/content-update.json').read_text(encoding='utf-8'))
     dest=builder.output/'mod'
+    missing={n:r for n,r in plan['outputs'].items() if r['path'] not in builder.finished and not builder.cache.reuse([r['path']])}
+    print(f'Content updates to build: {len(missing)} of {len(plan["outputs"])}',flush=True)
+    if not missing:return
+    recipe=builder.new('patches')
+    recipe.mkdir()
+    required=set()
+    for name,row in missing.items():
+        leaf=name.replace('/','_')+'.diff'
+        source=child(ROOT/'data/patches',leaf)
+        if sha(source)!=plan['patches'][leaf]:raise ValueError('Recipe mismatch '+name)
+        shutil.copyfile(source,child(recipe,leaf))
+        required.update(plan['inputs'][name])
     orig=builder.new('originals')
     orig.mkdir()
     for game in ['NR','ER']:
+        rows=[r for r in plan['sources'][game] if game+'/'+r['path'] in required]
+        if not rows:continue
         request=builder.new('update-request').with_suffix('.json')
-        request.write_text(json.dumps(plan['sources'][game]))
+        request.write_text(json.dumps(rows))
         builder.run('release-extract',game,builder.games[game],request,orig/game)
         print('Verified original '+game+' inputs',flush=True)
-    recipe=ROOT/'data/patches'
-    for name,digest in plan['patches'].items():
-        if sha(child(recipe,name))!=digest:
-            raise ValueError('Invalid recipe '+name)
     stage=builder.new('reconstructed')
     command=[builder.tools['data'][0],str(ROOT/'support/tools/Update.dll'),str(recipe),str(orig),str(dest),str(stage),str(builder.games['NR'])]
     subprocess.run(command,cwd=ROOT,check=True,creationflags=getattr(subprocess,'CREATE_NO_WINDOW',0))
-    for key,row in plan['outputs'].items():
+    for key,row in missing.items():
         p=child(stage,key)
         if p.stat().st_size!=row['size'] or sha(p)!=row['sha256']:
             raise ValueError('Update output mismatch '+key)
-    for key in plan['outputs']:
+    for key in missing:
         target=child(dest,key)
         target.parent.mkdir(parents=True,exist_ok=True)
         child(stage,key).replace(target)
@@ -343,7 +374,9 @@ if __name__=='__main__':
     parser.add_argument('--nightreign',required=True,type=Path)
     parser.add_argument('--output',required=True,type=Path)
     parser.add_argument('--toolchain',required=True,type=Path)
+    parser.add_argument('--previous',type=Path)
     a=parser.parse_args()
-    builder=Builder(a.elden_ring,a.nightreign,a.output,a.toolchain)
+    builder=Builder(a.elden_ring,a.nightreign,a.output,a.toolchain,a.previous)
+    if builder.cache.full():sys.exit(0)
     builder.build()
     update(builder)

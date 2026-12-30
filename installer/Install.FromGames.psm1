@@ -1,4 +1,4 @@
-﻿Set-StrictMode -Version Latest
+Set-StrictMode -Version Latest
 $ErrorActionPreference='Stop'
 Import-Module (Join-Path $PSScriptRoot 'Installer.Core.psm1') -Force
 function Invoke-ReconstructionProcess {
@@ -60,7 +60,7 @@ function Invoke-ReconstructionProcess {
     }
 }
 function Complete-GeneratedInstallation {
-    param([string]$Stage,[string]$Destination,[string]$Release,[string]$Nightreign)
+    param([string]$Stage,[string]$Destination,[string]$Release,[string]$Nightreign,[switch]$Remember)
     $stage=Assert-PlainPath $Stage
     $target=Assert-PlainPath $Destination
     if(-not(Test-Path -LiteralPath $stage -PathType Container) -or (Test-Path -LiteralPath $target)){throw 'Finalization requires generated staging and a fresh destination.'}
@@ -94,11 +94,21 @@ function Complete-GeneratedInstallation {
     $null=Assert-PlainPath $stage;$null=Assert-PlainPath $target
     if(Get-Process nightreign -ErrorAction SilentlyContinue){throw 'Close Nightreign before installation.'}
     [IO.Directory]::Move($stage,$target)
-    Write-Output "Installed and verified: $target"
+    if(-not $Remember){Write-Output "Installed and verified: $target";return}
+    try{
+        $prefs=Assert-PlainPath (Join-Path ([Environment]::GetFolderPath('LocalApplicationData')) 'Tarnished')
+        $null=[IO.Directory]::CreateDirectory($prefs)
+        $last=Assert-PlainPath (Join-Path $prefs 'last-install.txt')
+        $temp=Join-Path $prefs ([Guid]::NewGuid().ToString('N')+'.tmp')
+        [IO.File]::WriteAllText($temp,$target)
+        if([IO.File]::Exists($last)){[IO.File]::Replace($temp,$last,$temp+'.previous');[IO.File]::Delete($temp+'.previous')}
+        else{[IO.File]::Move($temp,$last)}
+    }catch{Write-Output 'Next time, select this folder manually to reuse its assets.'}
+    Write-Output "Installed and verified: $target" 
 }
 function Install-FromGames {
     [CmdletBinding()]
-    param([Parameter(Mandatory)][string]$EldenRing,[Parameter(Mandatory)][string]$Nightreign,[Parameter(Mandatory)][string]$Destination)
+    param([Parameter(Mandatory)][string]$EldenRing,[Parameter(Mandatory)][string]$Nightreign,[Parameter(Mandatory)][string]$Destination,[string]$Previous,[switch]$Remember)
     if(Get-Process nightreign -ErrorAction SilentlyContinue){throw 'Save and quit Nightreign before installing.'}
     $release=Split-Path $PSScriptRoot -Parent
     if(-not (Test-SourcePackage $release)){throw 'Release validation is incomplete.'}
@@ -119,8 +129,14 @@ function Install-FromGames {
     $stage=Join-Path $parent ('.tarnished-stage-'+[Guid]::NewGuid().ToString('N'))
     Write-Output 'Reconstructing assets from your original games. This can take several minutes.'
     Write-Output "Diagnostic staging: $stage"
-    Invoke-ReconstructionProcess -Python $python -Arguments @('-u','-B',(Join-Path $PSScriptRoot 'reconstruct.py'),'--elden-ring',$EldenRing,'--nightreign',$Nightreign,'--output',$stage,'--toolchain',(Join-Path $release 'toolchain.json')) -LogBase $stage
+    $arguments=@('-u','-B',(Join-Path $PSScriptRoot 'reconstruct.py'),'--elden-ring',$EldenRing,'--nightreign',$Nightreign,'--output',$stage,'--toolchain',(Join-Path $release 'toolchain.json'))
+    if($Previous){
+        $prior=Assert-PlainPath $Previous
+        if($target.StartsWith($prior.TrimEnd('\')+'\',[StringComparison]::OrdinalIgnoreCase)){throw 'Choose a new destination outside the previous installation.'}
+        $arguments+=@('--previous',$prior)
+    }
+    Invoke-ReconstructionProcess -Python $python -Arguments $arguments -LogBase $stage
     Write-Output 'Final verification and installation...'
-    Complete-GeneratedInstallation -Stage $stage -Destination $target -Release $release -Nightreign $Nightreign
+    Complete-GeneratedInstallation -Stage $stage -Destination $target -Release $release -Nightreign $Nightreign -Remember:$Remember
 }
 Export-ModuleMember -Function Install-FromGames

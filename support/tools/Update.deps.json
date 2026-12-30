@@ -78,13 +78,6 @@
             "assemblyVersion": "1.5.7.0",
             "fileVersion": "1.5.7.0"
           }
-        },
-        "runtimeTargets": {
-          "runtimes/win-x64/native/libzstd.dll": {
-            "rid": "win-x64",
-            "assetType": "native",
-            "fileVersion": "1.5.7.0"
-          }
         }
       },
       "BouncyCastle.Cryptography/2.0.0.0": {

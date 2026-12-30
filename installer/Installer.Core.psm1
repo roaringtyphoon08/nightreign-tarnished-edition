@@ -1,4 +1,4 @@
-﻿Set-StrictMode -Version Latest
+Set-StrictMode -Version Latest
 $ErrorActionPreference = 'Stop'
 
 function Assert-PlainPath([string]$Path) {
@@ -47,7 +47,7 @@ function Test-SourcePackage([string]$Release) {
     if (-not (Test-Path -LiteralPath $marker -PathType Leaf) -or
         -not (Test-Path -LiteralPath $manifest -PathType Leaf)) { return $false }
     $ready = Get-Content -LiteralPath $marker -Raw | ConvertFrom-Json
-    if ($ready.status -cne 'verified' -or $ready.manifestSha256 -cne '6c99b1b0006143cecfd36db682a1123a62eb2f5b80e4698999a1a46eaa4e39cb' -or
+    if ($ready.status -cne 'verified' -or $ready.manifestSha256 -cne '857e0dea096b0cd65072a4bfa0804c1303872dda299a4eb66eb72a080a9268ac' -or
         $ready.manifestSha256 -cne (Get-FileHash -LiteralPath $manifest).Hash.ToLowerInvariant()) { return $false }
     return $ready.version -ceq (Get-Content -LiteralPath $manifest -Raw | ConvertFrom-Json).version
 }
@@ -67,7 +67,7 @@ function Read-InstallManifest([string]$Path) {
         Assert-RelativePath $entry.path
         if (-not $seen.Add($entry.path) -or $entry.sha256 -notmatch '^[a-f0-9]{64}$' -or
             $entry.size -lt 0 -or $entry.size -gt 2GB) { throw 'Invalid payload inventory.' }
-        if ($entry.path -notmatch '^(mod/|natives/|loader/|chr-preview\.me3$|README\.txt$|Launch\.(ps1|cmd)$|licenses/)' -or
+        if ($entry.path -notmatch '^(mod/|natives/|loader/|chr-preview\.me3$|README\.txt$|Launch\.(ps1|cmd)$|licenses/|SteamFolders\.psm1$|ui/Tarnished\.exe$)' -or
             $entry.path -match '(?i)(^|/)(profiles|logs|local|research|\.git)(/|$)|\.(sl2|bak|co2|nr2|log|pdb|dmp)$') {
             throw 'File is outside the functional payload allowlist.'
         }
@@ -255,7 +255,7 @@ function Uninstall-PreparedPayload {
     foreach ($entry in $receipt.files) {
         $file = Resolve-ChildFile $root $entry.path
         if (-not $paths.Add($file) -or $entry.sha256 -notmatch '^[a-f0-9]{64}$' -or
-            $entry.path -notmatch '^(mod/|natives/|loader/|chr-preview\.me3$|README\.txt$|Launch\.(ps1|cmd)$|licenses/)' -or
+            $entry.path -notmatch '^(mod/|natives/|loader/|chr-preview\.me3$|README\.txt$|Launch\.(ps1|cmd)$|licenses/|SteamFolders\.psm1$|ui/Tarnished\.exe$)' -or
             $entry.path -match '(?i)(^|/)(profiles|logs|local|research|\.git)(/|$)|\.(sl2|bak|co2|nr2|log|pdb|dmp)$') {
             throw 'Invalid installation receipt entry.'
         }

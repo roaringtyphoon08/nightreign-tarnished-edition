@@ -1,74 +1,35 @@
-# Tarnished for Elden Ring Nightreign
+Tarnished Edition 0.4.0   /   Native Change Garb gallery
 
-**Version 0.3.8 · Windows · Offline single-player**
+Open Launch.cmd and choose Play offline. With the game in English, visit
+Change Garb at the Roundtable and choose Equipment or Attributes.
 
-Create a Tarnished at the Roundtable. Choose your appearance, armor, stats, starting weapon, passive, skill and ultimate. Save up to eight character builds at **Change Garb** and switch between them before expeditions.
+Select an equipment slot to see all of its icons. For armor, weapons and
+dormant powers, move up or down to highlight a row, then confirm to see
+the larger icons, names and descriptions. Long rows have a Next items
+button. Skills, ultimates and passives open directly on the item grid.
+Use the normal Change Garb controls to move in order, select or go back.
+Back from the main Equipment or Attributes page cancels all pending edits.
 
-**Run `Setup.cmd` once from the extracted ZIP. To play, run `Launch.cmd` from the folder you chose during setup.**
+Equipment has both hands, armor, passive, skill, ultimate and dormant power.
+Use the bottom entries to switch pages or Apply changes. Your selections
+carry across pages until you apply or cancel. Leave Change Garb fully for
+the Roundtable to refresh after a weapon or passive change.
 
-## What's included
+Select an attribute to adjust it in steps of 1, 5 or 10. Reallocate lets
+you refund the points, undo attribute edits, or reset to 26 each. Choose
+Level preview to compare levels 1 to 15. Levels 1, 2, 12 and 15 use game
+checkpoints. Other levels are estimates.
 
-- Weapons, Ashes of War, sorceries and incantations from *Shadow of the Erdtree*, including Light Greatswords and Throwing Blades.
-- Starter weapons and Dormant Powers for the new weapon classes.
-- Ironeye's bow moveset and Guardian's guard counters through their respective passives.
-- An all-white relic vessel for the Tarnished and offline Deep of Night progression.
+The normal character creator, presets and classic menus are still available.
+The launcher handles startup and updates only. There is no extra input mode
+or overlay to activate. If you see a plain list, the same choices still work.
 
-## Before you install
+For a standalone copy, extract the complete folder to a writable location
+outside the games, then start Launch.cmd. Keep Steam running. If Steam
+cannot locate Nightreign, create NightreignPath.txt beside Launch.cmd
+and put the full path to the Game folder containing nightreign.exe in it.
 
-- Use 64-bit Windows 10 or 11 and sign in to Steam with the account you use to play.
-- Install **Elden Ring with Shadow of the Erdtree** and **Elden Ring Nightreign 1.3.3.0**. Setup checks both games against supported file versions.
-- Start unmodded Nightreign once, then close it.
-- Keep **at least 12 GiB free** on the destination drive. Allow time for conversion. The base conversion alone took about 32 minutes on the development machine.
-
-Setup reconstructs game assets locally from your installations. The ZIP includes the mod, ME3 and the required installer runtimes. You don't need to install Python, .NET or a compiler separately.
-
-## Install
-
-1. Extract the entire ZIP into a short, local path outside both games. Keep the extracted files together.
-2. Open `Setup.cmd` in the extracted folder. Check the two Steam paths. If either is wrong, use **Browse** to select that game's `Game` folder, then click **Check folders**.
-3. Choose a **new mod folder** such as `D:\Mods\Tarnished-0.3.8`. Its parent folder must already exist. Keep it separate from both games, the extracted installer and your saves.
-4. Click **Install**. Leave the window open while setup converts and verifies files. Wait for **Installation complete**.
-5. With Steam running, open the destination folder from step 3 and double-click `Launch.cmd`. For the example above, that's `D:\Mods\Tarnished-0.3.8\Launch.cmd`.
-
-Setup never starts the game automatically. For easier access, create a desktop shortcut to the installed `Launch.cmd`. Keep the extracted installer if you plan to use its uninstall script.
-
-## Saves and offline play
-
-The launcher uses the active Steam account and the separate save file `CHR_TARNISHED.sl2`. A fresh installation can load existing progress for that account. Back up your save and its companion files before updating or troubleshooting. Keep account-bound files together.
-
-Always use the installed launcher for offline play. Leave online play disabled and keep the mod out of the original game folders. Co-op and compatibility with other mods are untested.
-
-## Troubleshooting
-
-| Problem | What to do |
-| --- | --- |
-| Setup can't find a game | Select the folder containing that game's executable. If you moved Steam libraries, check both paths. |
-| Unsupported files or a missing asset | Check that Shadow of the Erdtree is installed and both games have supported, unmodified files. A new game update may require a compatible mod release. |
-| Setup stops during conversion | Check free space and save the error message. Look beside the destination for `.tarnished-stage-*.stderr.log` and `.tarnished-stage-*.stdout.log`. A staging folder may also contain conversion logs under `_work`. |
-| No `Launch.cmd` in the extracted folder | Open the mod destination shown when setup finished. If setup failed, resolve the error and run setup again with a fresh destination. |
-| No active Steam account | Sign in to Steam, launch unmodded Nightreign once, close it and try again. |
-| Appearance stops refreshing or a preset fails | Save and restart after a long editing session. Reload and reapply the preset if needed. |
-
-If you report a problem, include version 0.3.8, your game versions and the exact error. Review logs for account information and local paths before sharing. Avoid uploading the staging folder or generated installation, which contain game assets. Runtime logs are stored beside the mod's native DLLs.
-
-## Update or uninstall
-
-For updates, install into a new folder and keep the old installation until you've checked the new one. Update any desktop shortcut to use the new folder's `Launch.cmd`.
-
-To uninstall, close Nightreign. Open PowerShell in the extracted installer folder and replace the example path below with your installed mod folder.
-
-```powershell
-powershell.exe -NoProfile -ExecutionPolicy Bypass -File .\installer\Uninstall.ps1 -Installation "D:\Mods\Tarnished-0.3.8"
-```
-
-The uninstaller removes unchanged files listed in the installation receipt. It preserves saves, presets, modified or unknown files, logs, folders and the receipt.
-
-## Credits and licenses
-
-Tarnished is an unofficial mod unaffiliated with FromSoftware or Bandai Namco. Developed with assistance from OpenAI Codex.
-
-- [ME3](https://github.com/garyttierney/me3) under MIT / Apache-2.0
-- [Smithbox / Andre](https://github.com/vawser/Smithbox) and [SoulsFormats](https://github.com/JKAnderson/SoulsFormats) under MIT and GPL-3.0 respectively
-- [Python](https://www.python.org/) and [.NET](https://github.com/dotnet/runtime) under their respective licenses
-
-See `LICENSE.txt`, `DEPENDENCIES.md` and `licenses/` in the extracted installer. The MIT license covers original mod code. Game content, trademarks and third-party components retain their respective rights.
+The offline profile uses CHR_TARNISHED.sl2. Back up your offline save
+before switching versions. Use a separate folder for each version.
+Daybreak and legacy MMV require their own matching compatibility installer.
+Do not copy an older patch into this folder.

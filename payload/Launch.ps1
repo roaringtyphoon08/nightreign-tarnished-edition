@@ -1,5 +1,5 @@
 [CmdletBinding()]
-param([switch]$CheckOnly)
+param([switch]$CheckOnly,[switch]$ReportGame)
 $ErrorActionPreference = 'Stop'
 Set-StrictMode -Version Latest
 # Installed beside the profile; identity is selected at launch, never packaged.
@@ -19,7 +19,20 @@ $receiptPath=Join-Path $PSScriptRoot 'install-receipt.json'
 Plain $receiptPath
 if(-not(Test-Path -LiteralPath $receiptPath -PathType Leaf) -or (Get-Item -LiteralPath $receiptPath).Length -gt 4MB){throw 'Installation receipt is missing or invalid. Reinstall Tarnished.'}
 $receipt=Get-Content -LiteralPath $receiptPath -Raw|ConvertFrom-Json
-$game=[IO.Path]::GetFullPath([string]$receipt.nightreign.path)
+$pathField=$receipt.nightreign.PSObject.Properties['path']
+if($pathField -and $pathField.Value){
+    $game=[IO.Path]::GetFullPath([string]$pathField.Value)
+}else{
+    Import-Module (Join-Path $PSScriptRoot 'SteamFolders.psm1') -Force
+    $nr=(Find-TarnishedGameFolders).Nightreign
+    $choice=Join-Path $PSScriptRoot 'NightreignPath.txt'
+    if(Test-Path -LiteralPath $choice -PathType Leaf){
+        Plain $choice
+        $nr=([IO.File]::ReadAllText($choice)).Trim().Trim('"')
+    }
+    if(!$nr -or $nr -notmatch '^[a-zA-Z]:[\\/]'){throw 'Nightreign was not found. Put its full Game folder path in NightreignPath.txt beside Launch.cmd.'}
+    $game=[IO.Path]::GetFullPath($nr)
+}
 Plain $game
 if(@($receipt.nightreign.files).Count -eq 0){throw 'Installation has no supported-game fingerprints.'}
 foreach($row in $receipt.nightreign.files){
@@ -28,6 +41,7 @@ foreach($row in $receipt.nightreign.files){
     if(-not(Test-Path -LiteralPath $file -PathType Leaf) -or (Get-Item -LiteralPath $file).Length -ne $row.size -or (Get-FileHash -LiteralPath $file).Hash.ToLowerInvariant() -cne $row.sha256){throw 'Nightreign has changed since setup. This release supports only its tested game version; install a compatible mod release before playing.'}
 }
 $gameExe=Join-Path $game 'nightreign.exe'
+if($ReportGame){Write-Output $game;exit 0}
 if($CheckOnly){Write-Output 'Installed Nightreign files still match the supported release.';exit 0}
 $steam = Get-ItemProperty -LiteralPath 'HKCU:\Software\Valve\Steam\ActiveProcess'
 $rawActive = [int64]$steam.ActiveUser
